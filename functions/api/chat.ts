@@ -85,11 +85,14 @@ export const onRequestPost = async (context: {
     return json({ error: "last_message_must_be_user" }, 400);
   }
 
-  const model = env.GEMINI_MODEL || "gemini-2.5-flash";
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+  const models = [...new Set([env.GEMINI_MODEL, "gemini-2.0-flash", "gemini-1.5-flash", "gemini-2.5-flash"].filter(Boolean) as string[])];
+  let model = models[0];
+  let url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
 
-  let upstream: Response;
-  try {
+  let upstream: Response | null = null;
+  for (model of models) {
+   url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
+   try {
     upstream = await fetch(url, {
       method: "POST",
       headers: {
@@ -105,7 +108,13 @@ export const onRequestPost = async (context: {
         generationConfig: { maxOutputTokens: 512, temperature: 0.7 },
       }),
     });
-  } catch {
+   } catch {
+    upstream = null;
+   }
+   if (upstream && upstream.status !== 404) break;
+   if (upstream) console.error("gemini_upstream_status", upstream.status, "model", model);
+  }
+  if (!upstream) {
     return json({ error: "upstream_unreachable", reply: FALLBACK }, 502);
   }
 
