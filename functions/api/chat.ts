@@ -85,7 +85,7 @@ export const onRequestPost = async (context: {
     return json({ error: "last_message_must_be_user" }, 400);
   }
 
-  const models = [...new Set([env.GEMINI_MODEL, "gemini-2.0-flash", "gemini-1.5-flash", "gemini-2.5-flash"].filter(Boolean) as string[])];
+  const models = [...new Set([env.GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash"].filter(Boolean) as string[])];
   let model = models[0];
   let url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`;
 
