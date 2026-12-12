@@ -1,384 +1,302 @@
-/* ============================================================
-   THE / COACH — edit everything important right here.
-   ============================================================ */
-const CONFIG = {
+/* ===== CONFIG (edit offer/contact here) ===== */
+var CONFIG = {
   coachName: "Dahlia",
-  // Contact details (leave empty or as placeholder until Dahlia confirms them)
-  whatsappNumber: "000000",        // placeholder — replace with real number, digits only, incl. country code
-  instagramUrl: "",                // e.g. "https://instagram.com/username"
-  email: "",                       // e.g. "hello@example.com"
-  // 24-hour welcome offer
-  offerHours: 24,
-  discountLabel: "24-hour welcome offer",
-  offerText: "A special welcome offer for new clients — ask Dahlia for today's details.",
-  offerExpiredText: "The welcome offer window has ended — message Dahlia and ask what's available now.",
-  // Live AI chat endpoint (Cloudflare Pages Function). On static hosting
-  // without the function, MOTI falls back to the guided questionnaire.
-  chatEndpoint: "/api/chat"
+  snapchat: "pricilladegrant",
+  snapchatUrl: "https://www.snapchat.com/add/pricilladegrant",
+  offerHours: 8,
+  offerLabel: "A special welcome offer for new clients — ask Dahlia for today's details."
 };
 
-const $ = (s, c = document) => c.querySelector(s);
-const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-const store = {
-  get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
-  set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
-};
-const isPlaceholderNumber = n => !n || /^0+$/.test(String(n).replace(/\D/g, "")) || String(n).replace(/\D/g, "").length < 7;
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.getElementById("year").textContent = new Date().getFullYear();
 
-/* ---------- Theme ---------- */
-const themeToggle = $("#themeToggle");
-function syncThemeButton() {
-  const dark = document.documentElement.dataset.theme === "dark";
-  themeToggle.setAttribute("aria-pressed", String(dark));
-  themeToggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-}
-themeToggle.addEventListener("click", () => {
-  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  document.documentElement.dataset.theme = next;
-  store.set("coach_theme", next);
-  syncThemeButton();
-});
-syncThemeButton();
+  /* marquee content (duplicated for seamless loop) */
+  var words = ["Strength","Confidence","Routine","Movement","Your pace","Your strong"];
+  var half = words.map(function(w){ return "<span>"+w+"<i>✦</i></span>"; }).join("");
+  document.getElementById("mq").innerHTML = half + half;
 
-/* ---------- Mobile menu ---------- */
-const burger = $("#navBurger"), mobileMenu = $("#mobileMenu");
-burger.addEventListener("click", () => {
-  const open = mobileMenu.hidden;
-  mobileMenu.hidden = !open;
-  burger.setAttribute("aria-expanded", String(open));
-  burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-});
-$$("a", mobileMenu).forEach(a => a.addEventListener("click", () => {
-  mobileMenu.hidden = true; burger.setAttribute("aria-expanded", "false");
-}));
-
-/* ---------- 24-hour welcome offer ---------- */
-(function offer() {
-  const KEY = "coach_offer_deadline";
-  let deadline = Number(store.get(KEY));
-  if (!deadline || Number.isNaN(deadline)) {
-    deadline = Date.now() + CONFIG.offerHours * 60 * 60 * 1000;
-    store.set(KEY, String(deadline));
-  }
-  const banner = $("#offerBanner"), hero = $("#heroOffer");
-  const counts = [$("#offerCountdown"), $("#heroCountdown")];
-  if (store.get("coach_offer_dismissed") !== "1") banner.hidden = false;
-  hero.hidden = false;
-  $("#offerBannerText").textContent = CONFIG.discountLabel + " for new clients";
-  $("#heroOfferNote").textContent = CONFIG.offerText;
-  $("#offerClose").addEventListener("click", () => {
-    banner.hidden = true; store.set("coach_offer_dismissed", "1");
-  });
-  const pad = n => String(n).padStart(2, "0");
-  function tick() {
-    const left = deadline - Date.now();
-    if (left <= 0) {
-      counts.forEach(el => el.textContent = "00:00:00");
-      $("#offerBannerText").textContent = CONFIG.offerExpiredText;
-      $("#heroOfferNote").textContent = CONFIG.offerExpiredText;
-      $(".hero-offer-badge").textContent = "Welcome offer";
-      clearInterval(timer);
-      return;
+  /* nav state + hero parallax */
+  var nav = document.getElementById("nav"), heroImg = document.getElementById("heroImg");
+  function onScroll(){
+    nav.classList.toggle("scrolled", window.scrollY > window.innerHeight * 0.72);
+    if(!reduced && window.scrollY < window.innerHeight){
+      heroImg.style.transform = "translateY(" + (window.scrollY * -0.06) + "px)";
     }
-    const s = Math.floor(left / 1000);
-    const text = pad(Math.floor(s / 3600)) + ":" + pad(Math.floor(s % 3600 / 60)) + ":" + pad(s % 60);
-    counts.forEach(el => el.textContent = text);
   }
-  tick();
-  const timer = setInterval(tick, 1000);
-})();
+  window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
 
-/* ---------- Contact details from CONFIG ---------- */
-(function contact() {
-  const wa = $("#contactWhatsapp"), waPending = $("#contactWhatsappPending");
-  if (isPlaceholderNumber(CONFIG.whatsappNumber)) {
-    waPending.textContent = CONFIG.whatsappNumber || "Details coming soon";
-  } else {
-    wa.href = "https://wa.me/" + CONFIG.whatsappNumber.replace(/\D/g, "");
-    wa.textContent = "+" + CONFIG.whatsappNumber.replace(/\D/g, "");
-    wa.hidden = false; waPending.hidden = true;
+  /* mobile menu */
+  var burger = document.getElementById("burger"), menu = document.getElementById("menu");
+  function setMenu(open){
+    menu.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", open);
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.body.style.overflow = open ? "hidden" : "";
+    if(open) nav.classList.remove("scrolled");
   }
-  if (CONFIG.instagramUrl) {
-    const ig = $("#contactInstagram");
-    ig.href = CONFIG.instagramUrl; ig.hidden = false; $("#contactInstagramPending").hidden = true;
-  }
-  if (CONFIG.email) {
-    const em = $("#contactEmail");
-    em.href = "mailto:" + CONFIG.email; em.textContent = CONFIG.email;
-    em.hidden = false; $("#contactEmailPending").hidden = true;
-  }
-})();
+  burger.addEventListener("click", function(){ setMenu(!menu.classList.contains("open")); });
+  menu.querySelectorAll("a").forEach(function(a){ a.addEventListener("click", function(){ setMenu(false); }); });
 
-/* ---------- Accordions (Method + FAQ) ---------- */
-$$(".accordion").forEach(acc => {
-  $$(".acc-btn", acc).forEach(btn => {
-    btn.addEventListener("click", () => {
-      const item = btn.closest(".acc-item");
-      const wasOpen = item.classList.contains("is-open");
-      $$(".acc-item", acc).forEach(i => {
-        i.classList.remove("is-open");
-        $(".acc-btn", i).setAttribute("aria-expanded", "false");
-        $(".acc-panel", i).hidden = true;
+  /* scroll reveal */
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, {threshold:.14, rootMargin:"0px 0px -6% 0px"});
+  document.querySelectorAll(".rv:not(.in)").forEach(function(el){ io.observe(el); });
+
+  /* accordions (method steps + FAQ) */
+  function accordion(rootSel, itemSel, single){
+    var items = document.querySelectorAll(rootSel + " " + itemSel);
+    function setBody(item, open){
+      var body = item.querySelector(".step-body, .faq-body");
+      item.classList.toggle("open", open);
+      item.querySelector("button").setAttribute("aria-expanded", open);
+      body.style.maxHeight = open ? body.scrollHeight + "px" : "0px";
+    }
+    items.forEach(function(item){
+      if(item.classList.contains("open")) setBody(item, true);
+      item.querySelector("button").addEventListener("click", function(){
+        var willOpen = !item.classList.contains("open");
+        if(single) items.forEach(function(i){ if(i !== item) setBody(i, false); });
+        setBody(item, willOpen);
       });
-      if (!wasOpen) {
-        item.classList.add("is-open");
-        btn.setAttribute("aria-expanded", "true");
-        $(".acc-panel", item).hidden = false;
-      }
+    });
+    window.addEventListener("resize", function(){
+      items.forEach(function(i){ if(i.classList.contains("open")) setBody(i, true); });
+    });
+  }
+  accordion("#steps", ".step", true);
+  accordion("#faqList", ".faq-item", true);
+
+  /* stories paths */
+  var paths = [
+    {t:'Starting <span class="serif-i">out</span>',
+     p:"New to training, or the gym has never quite felt like your place. We begin with the fundamentals, build confidence in every movement, and let momentum do the rest — no experience needed, no judgement, ever."},
+    {t:'Coming <span class="serif-i">back</span>',
+     p:"Life got busy and the routine slipped — it happens to everyone. We rebuild steadily from where you are now, not where you left off, so progress feels encouraging instead of punishing."},
+    {t:'Levelling <span class="serif-i">up</span>',
+     p:"Already training but plateaued, or chasing a specific goal. Considered programming, honest feedback and small refinements that compound into strength you can measure."}
+  ];
+  var panel = document.getElementById("pathPanel"),
+      pTitle = document.getElementById("pathTitle"),
+      pText = document.getElementById("pathText");
+  function showPath(i){
+    pTitle.innerHTML = paths[i].t; pText.textContent = paths[i].p;
+    panel.classList.remove("swap"); void panel.offsetWidth; panel.classList.add("swap");
+    document.querySelectorAll(".path-btn").forEach(function(b, j){
+      b.classList.toggle("active", i === j);
+      b.setAttribute("aria-selected", i === j);
+    });
+  }
+  document.querySelectorAll(".path-btn").forEach(function(b){
+    b.addEventListener("click", function(){ showPath(+b.dataset.path); });
+  });
+  showPath(0);
+
+  /* ---------- MOTI ---------- */
+  var goals = [
+    {t:"Build strength", s:"Feel capable, in and out of the gym"},
+    {t:"Move with more confidence", s:"Trust your body in everyday movement"},
+    {t:"Find a steadier routine", s:"Training that fits your real life"},
+    {t:"Improve everyday movement", s:"Energy, posture and ease, day to day"},
+    {t:"Explore personal coaching", s:"Not sure yet — and that is fine"}
+  ];
+  var overlay = document.getElementById("overlay"),
+      optsBox = document.getElementById("opts"),
+      toStep2 = document.getElementById("toStep2"),
+      speech = document.getElementById("motiSpeech"),
+      selected = null, lastFocus = null;
+
+  goals.forEach(function(g){
+    var b = document.createElement("button");
+    b.className = "opt"; b.setAttribute("role","radio"); b.setAttribute("aria-checked","false");
+    b.innerHTML = '<span class="radio"></span><span>' + g.t + "<small>" + g.s + "</small></span>";
+    b.addEventListener("click", function(){ selectGoal(g.t); });
+    b.dataset.goal = g.t;
+    optsBox.appendChild(b);
+  });
+  function selectGoal(t){
+    selected = t;
+    optsBox.querySelectorAll(".opt").forEach(function(o){
+      var on = o.dataset.goal === t;
+      o.classList.toggle("sel", on); o.setAttribute("aria-checked", on);
+    });
+    toStep2.disabled = false;
+    speech.innerHTML = "<b>“" + t + "”</b> — a great place to start. " +
+      "Add anything else you would like the coach to know, or skip straight ahead.";
+  }
+  function showStep(n){
+    [1,2,3].forEach(function(i){
+      document.getElementById("motiStep"+i).classList.toggle("hidden", i !== n);
+    });
+    if(n === 2) speech.innerHTML = "Almost there. A line or two helps the coach " +
+      "understand your world — but <b>only if you feel like it</b>.";
+    if(n === 3) speech.innerHTML = "That is your starting point, ready to send. " +
+      "<b>Stronger starts here</b> — whenever you are ready.";
+  }
+  function openMoti(goal){
+    lastFocus = document.activeElement;
+    if(goal) selectGoal(goal);
+    showStep(1);
+    overlay.classList.add("open");
+    overlay.setAttribute("aria-hidden","false");
+    document.body.style.overflow = "hidden";
+    document.getElementById("modalClose").focus();
+  }
+  function closeMoti(){
+    overlay.classList.remove("open");
+    overlay.setAttribute("aria-hidden","true");
+    document.body.style.overflow = "";
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll("[data-open-moti]").forEach(function(el){
+    el.addEventListener("click", function(e){
+      e.preventDefault(); setMenu(false); openMoti(el.dataset.goal || null);
     });
   });
-});
-
-/* ---------- Stories tabs ---------- */
-(function tabs() {
-  const tabEls = $$('[role="tab"]');
-  function select(tab, focus) {
-    tabEls.forEach(t => {
-      const active = t === tab;
-      t.setAttribute("aria-selected", String(active));
-      t.tabIndex = active ? 0 : -1;
-      document.getElementById(t.getAttribute("aria-controls")).hidden = !active;
-    });
-    if (focus) tab.focus();
-  }
-  tabEls.forEach((tab, i) => {
-    tab.addEventListener("click", () => select(tab, false));
-    tab.addEventListener("keydown", e => {
-      let next = null;
-      if (e.key === "ArrowRight") next = tabEls[(i + 1) % tabEls.length];
-      if (e.key === "ArrowLeft") next = tabEls[(i - 1 + tabEls.length) % tabEls.length];
-      if (e.key === "Home") next = tabEls[0];
-      if (e.key === "End") next = tabEls[tabEls.length - 1];
-      if (next) { e.preventDefault(); select(next, true); }
-    });
+  document.getElementById("modalClose").addEventListener("click", closeMoti);
+  overlay.addEventListener("click", function(e){ if(e.target === overlay) closeMoti(); });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){ closeMoti(); setMenu(false); }
   });
-})();
-
-/* ---------- Reveal on scroll ---------- */
-if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
-  }, { threshold: 0.12 });
-  $$(".reveal").forEach(el => io.observe(el));
-} else {
-  $$(".reveal").forEach(el => el.classList.add("in"));
-}
-
-$("#year").textContent = new Date().getFullYear();
-
-/* ============================================================
-   MOTI — guided questionnaire + optional live AI chat
-   ============================================================ */
-const STEPS = [
-  { id: "goal", q: "What would you like more room for?", hint: "Pick the one that feels closest — there is no wrong answer.",
-    options: ["Build strength", "Lose weight / feel leaner", "Get consistent with training", "More energy & confidence", "Return after a break", "Prepare for a specific goal"] },
-  { id: "experience", q: "How would you describe your experience?", hint: "This helps Dahlia pitch your first sessions at the right level.",
-    options: ["Complete beginner", "Some experience, on and off", "Training regularly already", "Experienced — want to level up"] },
-  { id: "days", q: "How many days a week can you train?", hint: "Be honest rather than optimistic — a plan you can keep beats a perfect one you can't.",
-    options: ["2 days", "3 days", "4 days", "5+ days", "Not sure yet"] },
-  { id: "equipment", q: "What equipment can you use?", hint: "Your plan is built around what you actually have access to.",
-    options: ["Full gym", "Dumbbells / bands at home", "Bodyweight only", "A mix of gym and home"] },
-  { id: "timeline", q: "When would you like to start?", hint: "No pressure — this just helps Dahlia plan her schedule.",
-    options: ["As soon as possible", "Within the next few weeks", "Just exploring for now"] },
-  { id: "limitations", q: "Anything Dahlia should know?", hint: "Injuries, limitations, or things that held you back before. Optional.",
-    options: ["Nothing to mention", "Prefer not to say"], text: "Or write a sentence or two (optional)…" },
-  { id: "contact", q: "Almost done — who is this from?", hint: "Optional, but a name makes the first message feel human.",
-    fields: [
-      { id: "name", label: "Your name (optional)", placeholder: "e.g. Sara" },
-      { id: "preferredContact", label: "Preferred contact (optional)", placeholder: "e.g. WhatsApp, Instagram, email…" }
-    ] }
-];
-
-const dialog = $("#motiDialog"), body = $("#motiBody");
-const backBtn = $("#motiBack"), nextBtn = $("#motiNext");
-const progressBar = $("#motiProgressBar"), stepLabel = $("#motiStepLabel");
-let step = 0, answers = {}, chatHistory = [], mode = "quiz";
-let lastFocus = null;
-
-function openMoti(presetGoal) {
-  lastFocus = document.activeElement;
-  if (presetGoal) answers.programme = presetGoal;
-  mode = "quiz"; step = 0;
-  renderStep();
-  if (typeof dialog.showModal === "function") dialog.showModal();
-  else dialog.setAttribute("open", "");
-}
-function closeMoti() {
-  if (dialog.open) dialog.close();
-  if (lastFocus) lastFocus.focus();
-}
-$("#motiFab").addEventListener("click", () => openMoti());
-$$("[data-open-moti]").forEach(b => b.addEventListener("click", () => openMoti(b.dataset.goal)));
-$("#motiClose").addEventListener("click", closeMoti);
-dialog.addEventListener("click", e => { if (e.target === dialog) closeMoti(); });
-
-function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
-
-function renderStep() {
-  nextBtn.onclick = null;
-  backBtn.textContent = "Back";
-  const total = STEPS.length;
-  if (step >= total) return renderSummary();
-  const s = STEPS[step];
-  progressBar.style.width = ((step) / total * 100) + "%";
-  stepLabel.textContent = "Step " + (step + 1) + " of " + total;
-  backBtn.disabled = step === 0;
-  nextBtn.innerHTML = step === total - 1 ? "See my summary &rarr;" : "Continue &rarr;";
-  let html = '<p class="moti-question">' + esc(s.q) + '</p><p class="moti-hint">' + esc(s.hint) + "</p>";
-  if (s.options) {
-    html += '<div class="moti-options" role="group" aria-label="' + esc(s.q) + '">';
-    s.options.forEach(opt => {
-      const pressed = answers[s.id] === opt;
-      html += '<button type="button" class="moti-option" data-value="' + esc(opt) + '" aria-pressed="' + pressed + '">' +
-        esc(opt) + '<span class="opt-check" aria-hidden="true">&#10003;</span></button>';
-    });
-    html += "</div>";
-  }
-  if (s.text) {
-    html += '<textarea class="moti-textarea" id="motiText" maxlength="500" placeholder="' + esc(s.text) + '">' +
-      esc(answers[s.id + "Text"] || "") + "</textarea>";
-  }
-  if (s.fields) {
-    s.fields.forEach(f => {
-      html += '<label class="visually-hidden" for="field-' + f.id + '">' + esc(f.label) + "</label>" +
-        '<input class="moti-input" id="field-' + f.id + '" data-field="' + f.id + '" maxlength="120" placeholder="' +
-        esc(f.placeholder) + '" value="' + esc(answers[f.id] || "") + '">';
-    });
-  }
-  body.innerHTML = html;
-  $$(".moti-option", body).forEach(btn => btn.addEventListener("click", () => {
-    answers[s.id] = btn.dataset.value;
-    $$(".moti-option", body).forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
-    setTimeout(() => { if (step < STEPS.length) { step++; renderStep(); } }, 220);
-  }));
-  const first = $(".moti-option, .moti-input", body);
-  if (first) first.focus({ preventScroll: true });
-}
-
-function collectStep() {
-  const s = STEPS[step];
-  if (!s) return;
-  const ta = $("#motiText", body);
-  if (ta) answers[s.id + "Text"] = ta.value.trim();
-  $$("[data-field]", body).forEach(inp => answers[inp.dataset.field] = inp.value.trim());
-}
-nextBtn.addEventListener("click", () => {
-  if (mode !== "quiz") { mode = "quiz"; step = 0; renderStep(); return; }
-  collectStep();
-  if (step < STEPS.length) { step++; renderStep(); }
-});
-backBtn.addEventListener("click", () => {
-  if (mode !== "quiz") { mode = "quiz"; renderStep(); return; }
-  collectStep();
-  if (step > 0) { step--; renderStep(); }
-});
-
-function buildMessage() {
-  const lines = ["Hi " + CONFIG.coachName + ", I'd like to talk about online coaching with THE / COACH."];
-  if (answers.programme) lines.push("I'm interested in: " + answers.programme + ".");
-  if (answers.goal) lines.push("My main goal: " + answers.goal + ".");
-  if (answers.experience) lines.push("Experience: " + answers.experience + ".");
-  if (answers.days) lines.push("I can train: " + answers.days + " per week.");
-  if (answers.equipment) lines.push("Equipment: " + answers.equipment + ".");
-  if (answers.timeline) lines.push("I'd like to start: " + answers.timeline + ".");
-  const lim = answers.limitationsText || (answers.limitations && answers.limitations !== "Nothing to mention" ? answers.limitations : "");
-  if (lim) lines.push("Good to know: " + lim);
-  lines.push("I saw the 24-hour welcome offer on your website — could you share today's details?");
-  if (answers.name) lines.push("— " + answers.name);
-  if (answers.preferredContact) lines.push("(Best way to reach me: " + answers.preferredContact + ")");
-  return lines.join("\n");
-}
-
-function renderSummary() {
-  progressBar.style.width = "100%";
-  stepLabel.textContent = "Your starting point";
-  backBtn.disabled = false;
-  nextBtn.innerHTML = "Start again";
-  const rows = [
-    ["Programme", answers.programme], ["Goal", answers.goal], ["Experience", answers.experience],
-    ["Training days", answers.days], ["Equipment", answers.equipment], ["Start", answers.timeline],
-    ["Name", answers.name]
-  ].filter(r => r[1]);
-  const msg = buildMessage();
-  body.innerHTML =
-    '<p class="moti-question">Ready when you are.</p>' +
-    '<p class="moti-hint">Here is your first message to ' + esc(CONFIG.coachName) + ' — everything she needs, nothing she doesn&rsquo;t.</p>' +
-    '<div class="moti-summary"><h3>Your answers</h3><ul>' +
-    rows.map(r => "<li><span>" + esc(r[0]) + "</span><strong>" + esc(r[1]) + "</strong></li>").join("") +
-    '</ul><div class="moti-message" id="motiMessage">' + esc(msg) + "</div>" +
-    '<div class="moti-actions">' +
-    '<button class="btn btn-primary btn-small" type="button" id="motiCopy">Copy my message</button>' +
-    '<button class="btn btn-ghost btn-small" type="button" id="motiSend">Send to ' + esc(CONFIG.coachName) + "</button></div>" +
-    '<p class="moti-note" id="motiNote" aria-live="polite"></p></div>';
-  $("#motiCopy").addEventListener("click", async () => {
-    const ok = await copyText(msg);
-    $("#motiNote").textContent = ok ? "Copied — paste it into WhatsApp, Instagram or email." : "Copy failed — select the message text and copy it manually.";
+  toStep2.addEventListener("click", function(){ showStep(2); });
+  document.getElementById("backStep1").addEventListener("click", function(){ showStep(1); });
+  document.getElementById("toStep3").addEventListener("click", function(){
+    var note = document.getElementById("motiNote").value.trim();
+    function q(id){ return document.getElementById(id).value.trim(); }
+    var answers = [];
+    if(q("qExperience")) answers.push("Experience: " + q("qExperience"));
+    if(q("qDays")) answers.push("Training days: " + q("qDays") + " per week");
+    if(q("qEquipment")) answers.push("Equipment: " + q("qEquipment"));
+    if(q("qTimeline")) answers.push("Timeline: " + q("qTimeline"));
+    if(q("qLimitations")) answers.push("Limitations: " + q("qLimitations"));
+    if(q("qName")) answers.push("Name: " + q("qName"));
+    if(q("qContact")) answers.push("Preferred contact: " + q("qContact"));
+    var offerLeft = window.__offerLeft && window.__offerLeft();
+    var msg = "Hi Dahlia! I would like to make more room for: " + selected.toLowerCase() + "." +
+      (answers.length ? "\n" + answers.join("\n") : "") +
+      (note ? "\n" + note : "") +
+      (offerLeft ? "\nI saw the welcome offer (ends in " + offerLeft + ") and would love today's details." : "") +
+      "\nI would love to talk about whether coaching together is the right fit.";
+    document.getElementById("summaryText").innerHTML =
+      "Hi Dahlia! I would like to make more room for <span class=\"serif-i\">" +
+      selected.toLowerCase() + "</span>." +
+      (answers.length ? "<br/>" + answers.join("<br/>").replace(/</g,"&lt;") : "") +
+      (note ? "<br/>" + note.replace(/</g,"&lt;") : "") +
+      (offerLeft ? "<br/>Welcome offer ends in " + offerLeft + "." : "");
+    document.getElementById("copyBtn").dataset.msg = msg;
+    showStep(3);
   });
-  $("#motiSend").addEventListener("click", async () => {
-    if (!isPlaceholderNumber(CONFIG.whatsappNumber)) {
-      window.open("https://wa.me/" + CONFIG.whatsappNumber.replace(/\D/g, "") + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
-    } else {
-      const ok = await copyText(msg);
-      $("#motiNote").textContent = ok
-        ? "Dahlia's WhatsApp number isn't published yet (" + CONFIG.whatsappNumber + " is a placeholder), so I copied your message — it's ready to paste the moment her details go live."
-        : "Dahlia's contact details aren't published yet — copy the message above so it's ready to send.";
+  document.getElementById("restartBtn").addEventListener("click", function(){
+    selected = null; toStep2.disabled = true;
+    document.getElementById("motiNote").value = ""; ["qExperience","qDays","qEquipment","qTimeline","qLimitations","qName","qContact"].forEach(function(id){ document.getElementById(id).value=""; });
+    optsBox.querySelectorAll(".opt").forEach(function(o){
+      o.classList.remove("sel"); o.setAttribute("aria-checked","false");
+    });
+    speech.innerHTML = "Hi, I&rsquo;m <b>MOTI</b> — I help you find the words " +
+      "for your first message to the coach. It takes less than a minute.";
+    showStep(1);
+  });
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var btn = this, msg = btn.dataset.msg || "";
+    function done(){ btn.textContent = "Copied ✓"; setTimeout(function(){ btn.textContent = "Copy my message"; }, 2200); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(msg).then(done).catch(function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = msg; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); done(); }catch(e){}
+      ta.remove();
     }
   });
-  nextBtn.onclick = () => { answers = {}; step = 0; nextBtn.onclick = null; renderStep(); };
-}
 
-async function copyText(text) {
-  try { await navigator.clipboard.writeText(text); return true; }
-  catch (e) {
-    const ta = document.createElement("textarea");
-    ta.value = text; document.body.appendChild(ta); ta.select();
-    let ok = false;
-    try { ok = document.execCommand("copy"); } catch (err) {}
-    ta.remove(); return ok;
+  /* ---------- theme toggle ---------- */
+  var themeBtn = document.getElementById("themeToggle");
+  function paintTheme(){
+    var dark = document.documentElement.dataset.theme === "dark";
+    themeBtn.setAttribute("aria-pressed", dark);
+    themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
   }
-}
+  themeBtn.addEventListener("click", function(){
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try{ localStorage.setItem("coach_theme", next); }catch(e){}
+    paintTheme();
+  });
+  paintTheme();
 
-/* ---------- Free-text chat (Gemini via /api/chat, graceful fallback) ---------- */
-$("#motiChatForm").addEventListener("submit", async e => {
-  e.preventDefault();
-  const input = $("#motiChatInput");
-  const text = input.value.trim();
-  if (!text) return;
-  input.value = "";
-  if (mode !== "chat") {
-    mode = "chat";
-    stepLabel.textContent = "Chat with MOTI";
-    progressBar.style.width = "100%";
-    backBtn.disabled = false; backBtn.textContent = "Guided steps";
-    nextBtn.innerHTML = "Guided steps &rarr;";
-    body.innerHTML = '<div class="moti-bubble bot">Ask me anything about coaching with ' + esc(CONFIG.coachName) +
-      ' — or use the guided steps and I&rsquo;ll prepare your first message for you.</div><div id="motiChatLog" aria-live="polite"></div>';
+  /* ---------- 8-hour welcome offer ---------- */
+  var offerEl = document.getElementById("offer"), offerClock = document.getElementById("offerClock");
+  document.getElementById("offerText").textContent = CONFIG.offerLabel;
+  var deadline = null;
+  try{
+    deadline = +localStorage.getItem("coach_offer_deadline") || null;
+    if(!deadline){ deadline = Date.now() + CONFIG.offerHours*3600*1000; localStorage.setItem("coach_offer_deadline", deadline); }
+    if(localStorage.getItem("coach_offer_dismissed") === "1") offerEl.classList.add("hidden");
+  }catch(e){ deadline = Date.now() + CONFIG.offerHours*3600*1000; }
+  function pad(n){ return (n<10?"0":"")+n; }
+  function tickOffer(){
+    var left = deadline - Date.now();
+    if(left <= 0){ offerClock.textContent = "00:00:00"; document.getElementById("offerText").textContent = "This welcome offer window has ended — message Dahlia on Snapchat and ask about current offers."; return; }
+    var h = Math.floor(left/3600000), m = Math.floor(left%3600000/60000), sec = Math.floor(left%60000/1000);
+    offerClock.textContent = pad(h)+":"+pad(m)+":"+pad(sec);
+    setTimeout(tickOffer, 1000);
   }
-  const log = $("#motiChatLog");
-  log.insertAdjacentHTML("beforeend", '<div class="moti-bubble user">' + esc(text) + "</div>");
-  const typing = document.createElement("div");
-  typing.className = "moti-bubble bot moti-typing";
-  typing.innerHTML = "<i></i><i></i><i></i>";
-  log.appendChild(typing);
-  log.scrollIntoView({ block: "end" });
-  chatHistory.push({ role: "user", content: text });
-  try {
-    const res = await fetch(CONFIG.chatEndpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ messages: chatHistory.slice(-12) })
-    });
-    if (!res.ok) throw new Error("chat unavailable");
-    const data = await res.json();
-    if (!data.reply) throw new Error("empty reply");
-    chatHistory.push({ role: "assistant", content: data.reply });
-    typing.outerHTML = '<div class="moti-bubble bot">' + esc(data.reply) + "</div>";
-  } catch (err) {
-    chatHistory.pop();
-    typing.outerHTML = '<div class="moti-bubble bot">Live chat isn&rsquo;t switched on just yet — but the guided steps work beautifully. ' +
-      'Answer a few quick questions and I&rsquo;ll prepare your first message to ' + esc(CONFIG.coachName) + '.</div>' +
-      '<div class="moti-actions"><button class="btn btn-primary btn-small" type="button" id="motiToQuiz">Start guided steps</button></div>';
-    const btn = $("#motiToQuiz");
-    if (btn) btn.addEventListener("click", () => { mode = "quiz"; step = 0; backBtn.textContent = "Back"; renderStep(); });
+  tickOffer();
+  document.getElementById("offerDismiss").addEventListener("click", function(){
+    offerEl.classList.add("hidden");
+    try{ localStorage.setItem("coach_offer_dismissed","1"); }catch(e){}
+  });
+  window.__offerLeft = function(){
+    var left = deadline - Date.now();
+    if(left <= 0) return null;
+    return pad(Math.floor(left/3600000))+":"+pad(Math.floor(left%3600000/60000))+":"+pad(Math.floor(left%60000/1000));
+  };
+
+  /* ---------- MOTI free-text chat (Gemini via /api/chat, graceful fallback) ---------- */
+  var chatForm = document.getElementById("chatForm"), chatInput = document.getElementById("chatInput"),
+      chatLog = document.getElementById("chatLog"), chatHistory = [];
+  function esc(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function bubble(text, who){
+    var d = document.createElement("div"); d.className = "bubble " + who; d.textContent = text;
+    chatLog.appendChild(d); return d;
   }
-});
+  chatForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var text = chatInput.value.trim(); if(!text) return;
+    chatInput.value = ""; bubble(text, "user");
+    chatHistory.push({role:"user", content:text});
+    var typing = bubble("MOTI is typing…", "bot");
+    fetch("/api/chat", {method:"POST", headers:{"Content-Type":"application/json"},
+      body: JSON.stringify({messages: chatHistory.slice(-12)})})
+      .then(function(r){ return r.json().then(function(d){ return {ok:r.ok, d:d}; }); })
+      .then(function(res){
+        typing.remove();
+        if(res.ok && res.d && res.d.reply){
+          bubble(res.d.reply, "bot");
+          chatHistory.push({role:"assistant", content:res.d.reply});
+        } else {
+          bubble("Live chat isn't switched on just yet — but the guided steps work beautifully. Pick a goal above and I'll prepare your first message to Dahlia.", "bot");
+        }
+      })
+      .catch(function(){
+        typing.remove();
+        bubble("Live chat isn't switched on just yet — but the guided steps work beautifully. Pick a goal above and I'll prepare your first message to Dahlia.", "bot");
+      });
+  });
+
+  /* ---------- Snapchat send ---------- */
+  document.getElementById("snapBtn").addEventListener("click", function(){
+    var btn = this, msg = document.getElementById("copyBtn").dataset.msg || "";
+    function open(){ window.open(CONFIG.snapchatUrl, "_blank", "noopener"); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(msg).then(function(){
+        btn.textContent = "Copied — paste it in Snapchat ✓"; open();
+        setTimeout(function(){ btn.innerHTML = "Copy &amp; open Snapchat"; }, 3000);
+      }).catch(open);
+    } else open();
+  });
+
+})();
