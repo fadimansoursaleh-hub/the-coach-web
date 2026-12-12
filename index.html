@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE / COACH — Online Personal Training with Dahlia</title>
+<meta name="description" content="Online personal training with Dahlia. Coaching that meets you where you are — personal plans, regular check-ins, and progress you can feel. Stronger starts here.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="THE / COACH — Online Personal Training with Dahlia">
+<meta property="og:description" content="Coaching that meets you where you are, then helps you move toward the strongest version of yourself.">
+<meta property="og:image" content="images/img1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C85A32'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='28' fill='%23FBF8F2' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<script>
+/* Set theme before first paint to avoid a flash of the wrong theme. */
+(function(){try{var t=localStorage.getItem('coach_theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- 24-hour welcome offer banner (text/countdown wired in app.js) -->
+<div class="offer-banner" id="offerBanner" hidden>
+  <p class="offer-text"><span class="offer-dot" aria-hidden="true"></span><span id="offerBannerText">24-hour welcome offer for new clients</span>
+  <span class="offer-count" id="offerCountdown" role="timer" aria-label="Time left on the welcome offer">24:00:00</span></p>
+  <a class="offer-cta" href="#contact" id="offerBannerCta">Claim your offer</a>
+  <button class="offer-close" id="offerClose" type="button" aria-label="Dismiss offer banner">&times;</button>
+</div>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top" aria-label="THE / COACH — back to top">
+    <span class="brand-mark">THE <span class="brand-slash">/</span> COACH</span>
+    <span class="brand-sub">Online personal training</span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#about">About</a><a href="#training">Training</a><a href="#method">Method</a>
+    <a href="#stories">Stories</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme" aria-pressed="false">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+    </button>
+    <a class="btn btn-primary btn-nav" href="#contact">Let&rsquo;s talk</a>
+    <button class="nav-burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile" hidden>
+  <a href="#about">About</a><a href="#training">Training</a><a href="#method">Method</a>
+  <a href="#stories">Stories</a><a href="#faq">Questions</a><a href="#contact">Contact</a>
+</nav>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">Online personal training &middot; with Dahlia</p>
+      <h1>Stronger<br><em>starts here.</em></h1>
+      <p class="hero-lede">Coaching that meets you where you are, then helps you move toward the strongest version of yourself — from wherever you train.</p>
+      <div class="hero-offer" id="heroOffer" hidden>
+        <span class="hero-offer-badge">24-hour welcome offer</span>
+        <span class="hero-offer-count" id="heroCountdown" role="timer" aria-label="Time left on the welcome offer">24:00:00</span>
+        <span class="hero-offer-note" id="heroOfferNote">A special welcome offer for new clients — ask Dahlia for today&rsquo;s details.</span>
+      </div>
+      <div class="hero-ctas">
+        <button class="btn btn-primary" type="button" data-open-moti>Start your journey <span aria-hidden="true">&rarr;</span></button>
+        <a class="btn btn-ghost" href="#method">See how it works</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>1:1</strong><span>Every session shaped around you</span></li>
+        <li><strong>Online</strong><span>Coaching that fits your life, anywhere</span></li>
+        <li><strong>All levels</strong><span>Progress you can feel and measure</span></li>
+      </ul>
+    </div>
+    <div class="hero-media">
+      <img src="images/img1.jpg" alt="Coach Dahlia standing in a bright strength gym" width="1125" height="1500" fetchpriority="high">
+      <p class="hero-chip">Your pace. Your strong.</p>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Strength &#10022; Movement &#10022; Confidence &#10022; Consistency &#10022; Your goals &middot; Your pace &middot; Your strong &#10022;&nbsp;</span>
+      <span>Strength &#10022; Movement &#10022; Confidence &#10022; Consistency &#10022; Your goals &middot; Your pace &middot; Your strong &#10022;&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="about-media reveal">
+      <img class="about-img-main" src="images/img2.jpg" alt="Training with focus in the gym" width="975" height="1300" loading="lazy">
+      <img class="about-img-small" src="images/img5.jpg" alt="Training at home with a laptop for online coaching" width="1200" height="799" loading="lazy">
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="badgeCircle" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <text><textPath href="#badgeCircle">THE / COACH &middot; ONLINE TRAINING &middot; EST. WITH DAHLIA &middot; </textPath></text></svg>
+        <span class="badge-core">D</span>
+      </div>
+    </div>
+    <div class="about-copy reveal">
+      <p class="eyebrow">About the coach</p>
+      <h2>Strength looks <em>different</em> on everyone.</h2>
+      <p>Hi, I&rsquo;m <strong>Dahlia</strong>. Whatever brings you here — a goal you have carried for years, a routine that slipped, or simply the feeling that it is time — the work starts with where you actually are, not where a programme assumes you should be.</p>
+      <p>Your experience, your schedule and your life all shape the plan. Training is built to fit around them, then adjusted as you grow stronger, steadier and more confident in how you move — all online, wherever you are.</p>
+      <ul class="values">
+        <li><span>01</span><div><strong>Meet you where you are</strong><small>Starting point first</small></div></li>
+        <li><span>02</span><div><strong>Build at your pace</strong><small>Progress, not pressure</small></div></li>
+        <li><span>03</span><div><strong>Define strong your way</strong><small>Your goal, your terms</small></div></li>
+      </ul>
+      <blockquote class="pull-quote">&ldquo;Your goals, your pace. Your own definition of strong.&rdquo;</blockquote>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section class="section training" id="training">
+    <div class="section-head reveal">
+      <div><p class="eyebrow">Training</p><h2>Considered coaching.<br><em>Made personal.</em></h2></div>
+      <p class="section-lede">Three ways to work together — online-first, and each one shaped around your goals, your experience and the life your training has to fit into.</p>
+    </div>
+    <div class="cards">
+      <article class="card reveal">
+        <img src="images/img3.jpg" alt="One-on-one coaching session" width="1050" height="1400" loading="lazy">
+        <div class="card-body">
+          <p class="card-kicker">01 / Online 1:1</p>
+          <h3>One-on-one training</h3>
+          <p>Sessions built entirely around you — your movement, your energy on the day, and the next small step toward your goal. Full attention, honest feedback, nothing generic.</p>
+          <ul class="tags"><li>Personal plan</li><li>Technique coaching</li><li>Your pace</li></ul>
+          <button class="card-link" type="button" data-open-moti data-goal="One-on-one training">Ask about this <span aria-hidden="true">&rarr;</span></button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="images/img4.jpg" alt="Strength training with weights" width="1000" height="1000" loading="lazy">
+        <div class="card-body">
+          <p class="card-kicker">02 / Strength</p>
+          <h3>Strength training</h3>
+          <p>Progressive, considered strength work that builds capability you can feel everywhere — in the gym, at work, and in everyday life. Stronger, step by step.</p>
+          <ul class="tags"><li>Progressive load</li><li>Movement quality</li><li>Confidence</li></ul>
+          <button class="card-link" type="button" data-open-moti data-goal="Strength training">Ask about this <span aria-hidden="true">&rarr;</span></button>
+        </div>
+      </article>
+      <article class="card reveal">
+        <img src="images/img5.jpg" alt="Online coaching at home with a laptop" width="1200" height="799" loading="lazy">
+        <div class="card-body">
+          <p class="card-kicker">03 / Online</p>
+          <h3>Online coaching</h3>
+          <p>The same personal approach, wherever you are. A plan that travels with you, check-ins that keep you honest, and guidance that adapts as life changes.</p>
+          <ul class="tags"><li>Train anywhere</li><li>Regular check-ins</li><li>Flexible</li></ul>
+          <button class="card-link" type="button" data-open-moti data-goal="Online coaching">Ask about this <span aria-hidden="true">&rarr;</span></button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="method" id="method">
+    <div class="method-inner">
+      <div class="method-media reveal">
+        <img src="images/img6.jpg" alt="Athlete training with battle ropes" width="1600" height="693" loading="lazy">
+        <p class="method-chip">A practice that grows with you.</p>
+      </div>
+      <div class="method-copy reveal">
+        <p class="eyebrow eyebrow-light">The method</p>
+        <h2>Progress with <em>a purpose.</em></h2>
+        <p class="method-lede">No random workouts, no chasing exhaustion for its own sake. A simple cycle that repeats as you grow — tap each step to see how it works.</p>
+        <div class="accordion" id="methodAccordion">
+          <div class="acc-item is-open">
+            <h3><button class="acc-btn" type="button" aria-expanded="true"><span class="acc-num">01</span> Understand <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+            <div class="acc-panel"><p>We start with a real conversation: your goals, your history, what has worked before and what has not. Your starting point is the plan&rsquo;s foundation.</p></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">02</span> Build <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+            <div class="acc-panel" hidden><p>Training is built around your life — the time you have, the equipment you can reach, the energy you bring. A plan you can actually keep.</p></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">03</span> Progress <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+            <div class="acc-panel" hidden><p>As you adapt, the work evolves with you — a little more load, a little more skill, a little more confidence. Progress you can point to.</p></div>
+          </div>
+          <div class="acc-item">
+            <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">04</span> Refine <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+            <div class="acc-panel" hidden><p>Goals change, life changes. We review, adjust and refine — so the practice keeps fitting the person you are becoming.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section stories" id="stories">
+    <div class="stories-copy reveal">
+      <p class="eyebrow">Stories</p>
+      <h2>No two paths<br>look <em>the same.</em></h2>
+      <p>Some people arrive ready to chase a big goal. Others just want to move without second-guessing themselves. The coaching adapts — pick the starting point that sounds most like you.</p>
+      <p class="demo-note">Demo reviews — real Google Maps reviews coming soon.</p>
+      <!-- TODO: Replace these sample reviews with real Google Maps reviews. -->
+      <div class="tabs" role="tablist" aria-label="Sample client stories">
+        <button role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true" type="button">Starting out</button>
+        <button role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1" type="button">Coming back</button>
+        <button role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1" type="button">Levelling up</button>
+      </div>
+      <div class="tab-panel" role="tabpanel" id="panel-0" aria-labelledby="tab-0" tabindex="0">
+        <p class="stars" aria-label="Rated 5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <blockquote>&ldquo;Sample review text: a short demo review about starting training with clear, supportive guidance.&rdquo;</blockquote>
+        <p class="reviewer">Alex <span class="sample-badge">Sample review</span></p>
+      </div>
+      <div class="tab-panel" role="tabpanel" id="panel-1" aria-labelledby="tab-1" tabindex="0" hidden>
+        <p class="stars" aria-label="Rated 5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <blockquote>&ldquo;Sample review text: a short demo review about returning to training and feeling confident again.&rdquo;</blockquote>
+        <p class="reviewer">Maria <span class="sample-badge">Sample review</span></p>
+      </div>
+      <div class="tab-panel" role="tabpanel" id="panel-2" aria-labelledby="tab-2" tabindex="0" hidden>
+        <p class="stars" aria-label="Rated 5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <blockquote>&ldquo;Sample review text: a short demo review about building a steadier, sustainable routine.&rdquo;</blockquote>
+        <p class="reviewer">Omar <span class="sample-badge">Sample review</span></p>
+      </div>
+    </div>
+    <div class="stories-media reveal">
+      <img src="images/img7.jpg" alt="Client training with a coach" width="1050" height="1400" loading="lazy">
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <p class="eyebrow eyebrow-light">Every path is personal</p>
+    <h2>Make room for<br><em>your strength.</em></h2>
+    <p>It starts with one honest conversation about where you are and where you would like to be. No pressure, no obligation.</p>
+    <button class="btn btn-cream" type="button" data-open-moti>Let&rsquo;s start a conversation <span aria-hidden="true">&rarr;</span></button>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="faq-head reveal">
+      <p class="eyebrow">Questions</p>
+      <h2>Before we<br><em>get started.</em></h2>
+      <p>The things people usually ask first. Anything else on your mind? MOTI can help you shape your first message.</p>
+      <button class="btn btn-ghost" type="button" data-open-moti>Talk to MOTI <span aria-hidden="true">&rarr;</span></button>
+    </div>
+    <div class="accordion faq-accordion reveal" id="faqAccordion">
+      <div class="acc-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">01</span> Who is personal training for? <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+        <div class="acc-panel" hidden><p>Anyone who wants guidance that fits them personally — whether you are brand new to training, returning after a break, or working toward a specific goal. The coaching meets you where you are.</p></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">02</span> Do I need previous gym experience? <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+        <div class="acc-panel" hidden><p>Not at all. Many people start with no gym background. We begin with the fundamentals, build confidence in how you move, and progress at a pace that feels right for you.</p></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">03</span> How does online coaching work? <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+        <div class="acc-panel" hidden><p>You get a personal plan built around your goals, schedule and equipment, regular check-ins with Dahlia, and adjustments as you progress — all from wherever you train.</p></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">04</span> How do I get started? <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+        <div class="acc-panel" hidden><p>With a conversation. Tell MOTI a little about your goal and routine, and it prepares your first message to Dahlia in under a minute.</p></div>
+      </div>
+      <div class="acc-item">
+        <h3><button class="acc-btn" type="button" aria-expanded="false"><span class="acc-num">05</span> What equipment do I need? <span class="acc-icon" aria-hidden="true">+</span></button></h3>
+        <div class="acc-panel" hidden><p>Whatever you have access to — a full gym, dumbbells at home, or just your bodyweight. Your plan is built around your equipment, not the other way round.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="contact-copy reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Your goals deserve<br>a <em>real conversation.</em></h2>
+      <p>No forms that disappear into the void, no pressure to commit. Just a conversation about what you want, what is realistic, and whether coaching together is the right fit.</p>
+      <button class="btn btn-primary" type="button" data-open-moti>Prepare my first message <span aria-hidden="true">&rarr;</span></button>
+    </div>
+    <div class="contact-card reveal">
+      <h3>The details</h3>
+      <ul class="contact-list">
+        <li><span>Coach</span><strong>Dahlia — online coaching</strong></li>
+        <li><span>WhatsApp</span><a id="contactWhatsapp" href="#" hidden>Message Dahlia</a><strong id="contactWhatsappPending">Details coming soon</strong></li>
+        <li><span>Instagram</span><a id="contactInstagram" href="#" hidden target="_blank" rel="noopener">Follow along</a><strong id="contactInstagramPending">Details coming soon</strong></li>
+        <li><span>Email</span><a id="contactEmail" href="#" hidden>Email Dahlia</a><strong id="contactEmailPending">Details coming soon</strong></li>
+      </ul>
+      <p class="contact-note">Until contact details go live, MOTI can help you draft your first message so it is ready to send the moment they do.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <p class="brand-mark footer-brand">THE <span class="brand-slash">/</span> COACH</p>
+      <p>Online personal training with Dahlia that meets you where you are — and helps you move toward the strongest version of yourself.</p>
+    </div>
+    <nav aria-label="Footer">
+      <h3>Explore</h3>
+      <a href="#about">About</a><a href="#training">Training</a><a href="#method">Method</a>
+      <a href="#stories">Stories</a><a href="#faq">Questions</a>
+    </nav>
+    <div>
+      <h3>Start</h3>
+      <a href="#contact">Contact</a>
+      <button class="footer-link" type="button" data-open-moti>Talk to MOTI</button>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </div>
+  <p class="footer-giant" aria-hidden="true">THE / COACH</p>
+  <p class="footer-legal">&copy; <span id="year"></span> THE / COACH — Online Personal Training with Dahlia &middot; Your goals &middot; Your pace &middot; Your strong</p>
+</footer>
+
+<!-- MOTI -->
+<button class="moti-fab" id="motiFab" type="button" aria-haspopup="dialog">
+  <span class="moti-fab-dot" aria-hidden="true"></span> Talk to MOTI
+</button>
+
+<dialog class="moti-dialog" id="motiDialog" aria-labelledby="motiTitle">
+  <div class="moti-head">
+    <div class="moti-avatar" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><rect x="8" y="14" width="32" height="26" rx="9"/><circle cx="18" cy="27" r="3" class="moti-eye"/><circle cx="30" cy="27" r="3" class="moti-eye"/><path d="M18 34q6 4 12 0" class="moti-mouth"/><path d="M24 14V7"/><circle cx="24" cy="5" r="2.4" class="moti-eye"/></svg>
+    </div>
+    <div>
+      <h2 id="motiTitle">Hi, I&rsquo;m MOTI</h2>
+      <p>I help you prepare your first message to Dahlia — it takes less than a minute.</p>
+    </div>
+    <button class="moti-close" id="motiClose" type="button" aria-label="Close MOTI">&times;</button>
+  </div>
+
+  <div class="moti-progress" aria-hidden="true"><span id="motiProgressBar"></span></div>
+  <p class="moti-step-label" id="motiStepLabel" aria-live="polite"></p>
+
+  <div class="moti-body" id="motiBody"></div>
+
+  <div class="moti-nav">
+    <button class="btn btn-ghost btn-small" id="motiBack" type="button">Back</button>
+    <button class="btn btn-primary btn-small" id="motiNext" type="button">Continue <span aria-hidden="true">&rarr;</span></button>
+  </div>
+
+  <form class="moti-chat" id="motiChatForm">
+    <label class="visually-hidden" for="motiChatInput">Or ask MOTI anything</label>
+    <input id="motiChatInput" type="text" maxlength="1000" placeholder="Or ask MOTI anything…" autocomplete="off">
+    <button class="btn btn-ghost btn-small" type="submit">Ask</button>
+  </form>
+  <p class="moti-privacy">Guided answers stay in your browser. If live chat is enabled, questions are sent to Google Gemini — please don&rsquo;t share sensitive health details.</p>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
