@@ -856,3 +856,47 @@ body.moti-open .moti-teaser{opacity:0;pointer-events:none;
 @media(max-width:640px){
   body.teaser-on .offer{bottom:calc(238px + env(safe-area-inset-bottom,0px))}
 }
+
+/* ===== Gender-choice MOTI + lead capture ===== */
+.gender-toggle{position:absolute;top:16px;right:70px;z-index:7;display:flex;gap:4px;
+  padding:4px;border-radius:999px;background:var(--d-card);border:1.5px solid var(--d-line)}
+.gender-toggle button{display:flex;align-items:center;gap:3px;border:0;background:transparent;
+  color:var(--d-mut);font-family:inherit;font-size:15px;font-weight:800;cursor:pointer;
+  min-height:44px;padding:4px 10px 4px 4px;border-radius:999px;transition:.25s var(--ease)}
+.gender-toggle button img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:center 16%}
+.gender-toggle button.on{background:var(--terra);color:#fff}
+.gender-toggle button:focus-visible,.lead-open:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+.g-chip.gender{display:flex;align-items:center;gap:12px;flex:1 1 200px;border-radius:18px;padding:10px 16px 10px 10px}
+.g-chip.gender small{margin-left:0}
+.chip-ava{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center 16%;flex:none;border:2px solid var(--peach)}
+.chip-emoji{font-size:16px}
+.lead-open{align-self:flex-start;flex:none;margin-top:10px;background:none;border:0;cursor:pointer;
+  color:var(--d-accent);font-family:inherit;font-size:13.5px;font-weight:800;letter-spacing:.03em;
+  min-height:44px;padding:10px 6px;text-decoration:underline;text-underline-offset:4px}
+.lead-form{display:grid;gap:10px;justify-self:stretch;width:100%;max-width:520px;
+  background:var(--d-card);color:var(--d-ink);border:1.5px solid var(--d-line);
+  border-radius:18px;padding:16px;margin:6px 0}
+.lead-form.hidden{display:none!important}
+.lead-title{font-weight:800;font-size:16px;margin:0;color:var(--d-ink)}
+.lead-intro{margin:0;color:var(--d-mut);font-size:14px;line-height:1.5}
+.lead-form label{display:grid;gap:5px;font-size:13px;font-weight:700;color:var(--d-mut)}
+.lead-form input,.lead-form textarea{width:100%;box-sizing:border-box;border:1.5px solid var(--d-line);
+  border-radius:14px;background:var(--d-bg);color:var(--d-ink);font-family:inherit;
+  font-size:16px;min-height:50px;padding:12px 14px}
+.lead-form textarea{min-height:76px;resize:vertical}
+.lead-form input::placeholder,.lead-form textarea::placeholder{color:var(--d-mut);opacity:.85}
+.lead-form input:focus,.lead-form textarea:focus{outline:2px solid var(--terra);outline-offset:2px}
+.lead-error{margin:0;color:var(--d-sel);font-size:13.5px;font-weight:700;min-height:0}
+.lead-error:empty{display:none}
+.lead-actions{display:flex;flex-wrap:wrap;gap:9px}
+.lead-actions .btn{min-height:50px;flex:1 1 160px}
+@media(max-width:640px){
+  .gender-toggle{top:10px;right:62px}
+  .gender-toggle button{min-height:44px;padding-right:8px}
+  .g-chip.gender{flex:1 1 100%}
+  .lead-actions .btn{flex:1 1 100%}
+}
+/* gender toggle sits in flow (right-aligned above tabs) so it can never
+   overlap the tabs/close on narrow phones */
+.gender-toggle{position:static;align-self:flex-end;flex:none;margin:0 52px 10px 0}
+@media(max-width:640px){.gender-toggle{margin:0 50px 8px 0}}

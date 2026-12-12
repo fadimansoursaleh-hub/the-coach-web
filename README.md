@@ -1,7 +1,7 @@
 # THE / COACH — Online Personal Training with Dahlia
 
 A fast, dependency-free static website (vanilla HTML/CSS/JS — no frameworks,
-no build step) with light/dark themes, a 24-hour welcome-offer countdown,
+no build step) with light/dark themes, an 8-hour welcome-offer countdown,
 and MOTI, a guided assistant that prepares a visitor's first message to
 Dahlia. Optional live AI chat runs through a Cloudflare Pages Function
 backed by Google Gemini.
@@ -12,7 +12,8 @@ backed by Google Gemini.
 site/                  ← the website itself (deploy this folder)
   index.html
   styles.css
-  app.js               ← CONFIG at the top: contacts, offer, chat endpoint
+  config.js            ← EASY CONFIG: WhatsApp, Snapchat, offer, lead email
+  app.js               ← site logic (reads config.js)
   images/              ← site photos
 functions/api/chat.ts  ← Cloudflare Pages Function for MOTI live chat
 .dev.vars.example      ← placeholder env vars for local Gemini testing
@@ -31,7 +32,22 @@ python3 -m http.server 8000
 Opening `index.html` directly from disk also works for everything except
 live chat (which needs the function below).
 
-## Configure before launch (in `site/app.js`, top of file)
+## Change contact details (easy — one file)
+
+Edit **`site/config.js`** only, then re-upload that one file:
+
+- `whatsappNumber` — digits with country code, e.g. `"15551234567"`.
+  While empty, MOTI copies visitor questions and opens Snapchat instead;
+  once set, unknown questions from MOTI open WhatsApp with the visitor's
+  name, email and question prefilled.
+- `snapchatUsername` — without `@` (currently `pricilladegrant`).
+- `offerHours` — welcome-offer countdown length (currently `8`).
+- `discountLabel` — optional offer wording; empty uses the translated default.
+- `leadEmail` — optional, reserved for a future email route.
+
+Never put API keys in `config.js` — secrets stay in hosting secret settings.
+
+## Configure before launch (in `site/config.js`)
 
 | Setting | Current value | What to do |
 | --- | --- | --- |
@@ -39,7 +55,7 @@ live chat (which needs the function below).
 | `instagramUrl` | `""` | Set to Dahlia's Instagram URL, or leave empty to show "Details coming soon". |
 | `email` | `""` | Set to Dahlia's email, or leave empty. |
 | `discountLabel` / `offerText` | generic welcome-offer wording | Put the real offer here when decided (e.g. a percentage). Nothing on the site invents a price or discount. |
-| `offerHours` | `24` | Length of the welcome-offer window per visitor. |
+| `offerHours` | `8` | Length of the welcome-offer window per visitor. |
 
 The countdown starts on a visitor's first visit and is stored in their
 browser (`localStorage`), so returning visitors see their remaining time.
@@ -85,7 +101,7 @@ npx wrangler pages dev site
 
 - Light + dark themes (toggle in nav, respects system preference on first
   visit, remembered afterwards, no flash of wrong theme)
-- 24-hour welcome-offer banner + hero badge with live countdown
+- 8-hour welcome-offer card with live countdown
 - MOTI assistant: guided questionnaire (goal, experience, days/week,
   equipment, timeline, limitations, name/contact) producing a ready-to-send
   first message with copy + WhatsApp actions; free-text questions try the

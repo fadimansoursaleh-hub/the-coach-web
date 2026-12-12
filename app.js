@@ -1,11 +1,16 @@
-/* ===== CONFIG (edit offer/contact here) ===== */
-var CONFIG = {
+/* ===== CONFIG — edit site/config.js only (loaded before this file) ===== */
+var CONFIG = Object.assign({
   coachName: "Dahlia",
-  snapchat: "pricilladegrant",
-  snapchatUrl: "https://www.snapchat.com/add/pricilladegrant",
+  whatsappNumber: "",
+  snapchatUsername: "pricilladegrant",
   offerHours: 8,
-  offerLabel: "A special welcome offer for new clients — ask Dahlia for today's details."
-};
+  discountLabel: "",
+  leadEmail: ""
+}, (typeof window !== "undefined" && window.COACH_CONFIG) || {});
+CONFIG.snapchat = String(CONFIG.snapchatUsername || "pricilladegrant").replace(/^@/, "");
+CONFIG.snapchatUrl = "https://www.snapchat.com/add/" + CONFIG.snapchat;
+CONFIG.offerLabel = CONFIG.discountLabel || "";
+CONFIG.whatsappDigits = String(CONFIG.whatsappNumber || "").replace(/\D/g, "");
 
 /* ===== I18N (en default; es/fr/pt) ===== */
 var I18N = {
@@ -269,7 +274,31 @@ var I18N = {
   "gEncStart": "You’ve got this 💪",
   "gEncHalf": "Halfway there!",
   "gEncAlmost": "Almost there!",
-  "gEncDone": "You did it 🎉"
+  "gEncDone": "You did it 🎉",
+  "gQGender": "Quick one 😄 — who should guide you?",
+  "gGenderFemale": "Female MOTI",
+  "gGenderFemaleSub": "Warm, strong & motivating 💪",
+  "gGenderMale": "Male MOTI",
+  "gGenderMaleSub": "Calm, strong & motivating 💪",
+  "gReactGender": "Love it! 😊 I’ll be your guide from here.",
+  "genderToggleAria": "Choose your MOTI guide",
+  "genderFemaleAria": "Female MOTI guide",
+  "genderMaleAria": "Male MOTI guide",
+  "leadBtn": "📩 Leave your question",
+  "leadTitle": "Leave your question 📩",
+  "leadIntro": "I’ll pass it on and we’ll get back to you. Just your name, email and question:",
+  "leadName": "Your name",
+  "leadNamePh": "Your name",
+  "leadEmail": "Your email",
+  "leadEmailPh": "you@example.com",
+  "leadQuestion": "Your question",
+  "leadQuestionPh": "What would you like to know?",
+  "leadSend": "Send my question 🚀",
+  "leadCancel": "Cancel",
+  "leadPrivacy": "🔒 Your details are only used to reply to your question.",
+  "leadInvalid": "Please add your name, a valid email and your question 🙏",
+  "leadSuccessWhats": "Done! 🎉 Your question is ready in WhatsApp — just press send there and we’ll get back to you.",
+  "leadSuccessSnap": "Done! 🎉 I copied your question — paste it in Snapchat and we’ll get back to you."
  },
  "es": {
   "docTitle": "THE / COACH — Entrenamiento personal",
@@ -531,7 +560,31 @@ var I18N = {
   "gEncStart": "Tú puedes 💪",
   "gEncHalf": "¡Ya vas por la mitad!",
   "gEncAlmost": "¡Ya casi!",
-  "gEncDone": "¡Lo lograste 🎉"
+  "gEncDone": "¡Lo lograste 🎉",
+  "gQGender": "Una rápida 😄: ¿quién quieres que te guíe?",
+  "gGenderFemale": "MOTI femenina",
+  "gGenderFemaleSub": "Cercana, fuerte y motivadora 💪",
+  "gGenderMale": "MOTI masculino",
+  "gGenderMaleSub": "Tranquilo, fuerte y motivador 💪",
+  "gReactGender": "¡Me encanta! 😊 Yo te guiaré desde aquí.",
+  "genderToggleAria": "Elige tu guía MOTI",
+  "genderFemaleAria": "Guía MOTI femenina",
+  "genderMaleAria": "Guía MOTI masculino",
+  "leadBtn": "📩 Deja tu pregunta",
+  "leadTitle": "Deja tu pregunta 📩",
+  "leadIntro": "Se la pasaré al equipo y te responderemos. Solo tu nombre, correo y pregunta:",
+  "leadName": "Tu nombre",
+  "leadNamePh": "Tu nombre",
+  "leadEmail": "Tu correo",
+  "leadEmailPh": "tu@ejemplo.com",
+  "leadQuestion": "Tu pregunta",
+  "leadQuestionPh": "¿Qué quieres saber?",
+  "leadSend": "Enviar mi pregunta 🚀",
+  "leadCancel": "Cancelar",
+  "leadPrivacy": "🔒 Tus datos solo se usan para responder a tu pregunta.",
+  "leadInvalid": "Añade tu nombre, un correo válido y tu pregunta 🙏",
+  "leadSuccessWhats": "¡Listo! 🎉 Tu pregunta está preparada en WhatsApp: solo pulsa enviar allí y te responderemos.",
+  "leadSuccessSnap": "¡Listo! 🎉 Copié tu pregunta: pégala en Snapchat y te responderemos."
  },
  "fr": {
   "docTitle": "THE / COACH — Entraînement personnel",
@@ -793,7 +846,31 @@ var I18N = {
   "gEncStart": "Tu vas y arriver 💪",
   "gEncHalf": "À mi-chemin !",
   "gEncAlmost": "Presque fini !",
-  "gEncDone": "Tu l’as fait 🎉"
+  "gEncDone": "Tu l’as fait 🎉",
+  "gQGender": "Petite question 😄 — qui doit vous guider ?",
+  "gGenderFemale": "MOTI femme",
+  "gGenderFemaleSub": "Chaleureuse, forte et motivante 💪",
+  "gGenderMale": "MOTI homme",
+  "gGenderMaleSub": "Calme, fort et motivant 💪",
+  "gReactGender": "Parfait ! 😊 Je vous guide à partir d’ici.",
+  "genderToggleAria": "Choisissez votre guide MOTI",
+  "genderFemaleAria": "Guide MOTI femme",
+  "genderMaleAria": "Guide MOTI homme",
+  "leadBtn": "📩 Laisser votre question",
+  "leadTitle": "Laissez votre question 📩",
+  "leadIntro": "Je la transmettrai et nous vous répondrons. Juste votre nom, votre e-mail et votre question :",
+  "leadName": "Votre nom",
+  "leadNamePh": "Votre nom",
+  "leadEmail": "Votre e-mail",
+  "leadEmailPh": "vous@exemple.com",
+  "leadQuestion": "Votre question",
+  "leadQuestionPh": "Que souhaitez-vous savoir ?",
+  "leadSend": "Envoyer ma question 🚀",
+  "leadCancel": "Annuler",
+  "leadPrivacy": "🔒 Vos coordonnées servent uniquement à répondre à votre question.",
+  "leadInvalid": "Ajoutez votre nom, un e-mail valide et votre question 🙏",
+  "leadSuccessWhats": "C’est fait ! 🎉 Votre question est prête dans WhatsApp — appuyez sur envoyer là-bas et nous vous répondrons.",
+  "leadSuccessSnap": "C’est fait ! 🎉 J’ai copié votre question — collez-la dans Snapchat et nous vous répondrons."
  },
  "pt": {
   "docTitle": "THE / COACH — Treinamento pessoal",
@@ -1055,7 +1132,31 @@ var I18N = {
   "gEncStart": "Você consegue 💪",
   "gEncHalf": "Na metade do caminho!",
   "gEncAlmost": "Quase lá!",
-  "gEncDone": "Você conseguiu 🎉"
+  "gEncDone": "Você conseguiu 🎉",
+  "gQGender": "Rapidinho 😄 — quem você quer que te guie?",
+  "gGenderFemale": "MOTI feminina",
+  "gGenderFemaleSub": "Acolhedora, forte e motivadora 💪",
+  "gGenderMale": "MOTI masculino",
+  "gGenderMaleSub": "Calmo, forte e motivador 💪",
+  "gReactGender": "Adorei! 😊 Eu te guio daqui em diante.",
+  "genderToggleAria": "Escolha seu guia MOTI",
+  "genderFemaleAria": "Guia MOTI feminina",
+  "genderMaleAria": "Guia MOTI masculino",
+  "leadBtn": "📩 Deixe sua pergunta",
+  "leadTitle": "Deixe sua pergunta 📩",
+  "leadIntro": "Vou repassar e responderemos para você. Só seu nome, e-mail e pergunta:",
+  "leadName": "Seu nome",
+  "leadNamePh": "Seu nome",
+  "leadEmail": "Seu e-mail",
+  "leadEmailPh": "voce@exemplo.com",
+  "leadQuestion": "Sua pergunta",
+  "leadQuestionPh": "O que você quer saber?",
+  "leadSend": "Enviar minha pergunta 🚀",
+  "leadCancel": "Cancelar",
+  "leadPrivacy": "🔒 Seus dados são usados apenas para responder à sua pergunta.",
+  "leadInvalid": "Adicione seu nome, um e-mail válido e sua pergunta 🙏",
+  "leadSuccessWhats": "Pronto! 🎉 Sua pergunta está pronta no WhatsApp — é só apertar enviar lá e responderemos.",
+  "leadSuccessSnap": "Pronto! 🎉 Copiei sua pergunta — cole no Snapchat e responderemos."
  }
 };
 
@@ -1067,7 +1168,19 @@ var I18N = {
     else { var navLang = (navigator.language || "en").slice(0,2).toLowerCase();
       if(LANGS.indexOf(navLang) >= 0) LANG = navLang; }
   }catch(e){}
-  function t(key){ return (I18N[LANG] && I18N[LANG][key]) || I18N.en[key] || key; }
+  function t(key){
+    var s = (I18N[LANG] && I18N[LANG][key]) || I18N.en[key] || key;
+    return typeof s === "string" ? s.split("pricilladegrant").join(CONFIG.snapchat) : s;
+  }
+  function offerDisplayText(){ return CONFIG.discountLabel || t("offerText"); }
+  function applyContactConfig(){
+    document.querySelectorAll('a[href*="snapchat.com/add/"]').forEach(function(a){
+      a.href = CONFIG.snapchatUrl;
+    });
+    document.querySelectorAll(".detail-snap span").forEach(function(el){
+      el.textContent = "@" + CONFIG.snapchat;
+    });
+  }
   var rerenderDynamic = null;
   function applyLang(lang){
     if(LANGS.indexOf(lang) < 0) lang = "en";
@@ -1169,6 +1282,26 @@ var I18N = {
   });
   showPath(0);
 
+  /* ---------- MOTI guide gender (female default, persisted) ---------- */
+  var motiGender = "female";
+  try{ if(localStorage.getItem("coach_moti_gender") === "male") motiGender = "male"; }catch(e){}
+  function motiAvatarSrc(){ return motiGender === "male" ? "images/moti-male.jpg" : "images/moti.jpg"; }
+  function setMotiGender(g, persist){
+    motiGender = g === "male" ? "male" : "female";
+    if(persist !== false){ try{ localStorage.setItem("coach_moti_gender", motiGender); }catch(e){} }
+    document.querySelectorAll("img.moti-avatar-img, img.bubble-ava").forEach(function(img){
+      img.src = motiAvatarSrc();
+    });
+    document.querySelectorAll("[data-moti-gender]").forEach(function(b){
+      var on = b.dataset.motiGender === motiGender;
+      b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
+    });
+  }
+  document.querySelectorAll("[data-moti-gender]").forEach(function(b){
+    b.addEventListener("click", function(){ setMotiGender(b.dataset.motiGender); });
+  });
+  setMotiGender(motiGender, false);
+
   /* ---------- MOTI guided chat (one question at a time) ---------- */
   var goals = [
     {t:"Build strength", s:"Feel capable, in and out of the gym", p:"build strength"},
@@ -1191,6 +1324,9 @@ var I18N = {
       selected = null, lastFocus = null;
 
   var gSteps = [
+    {id:"gender", q:"gQGender", type:"chips", react:"gReactGender", required:true, options:[
+      {k:"gGenderFemale", sub:"gGenderFemaleSub", en:"Female MOTI", val:"female", img:"images/moti.jpg"},
+      {k:"gGenderMale", sub:"gGenderMaleSub", en:"Male MOTI", val:"male", img:"images/moti-male.jpg"}]},
     {id:"goal", q:"gQGoal", type:"chips", react:"gReactGoal", required:true,
      options: goals.map(function(g, i){
        return {k:"goal"+(i+1)+"t", sub:"goal"+(i+1)+"s", en:g.t, goal:true};
@@ -1225,7 +1361,7 @@ var I18N = {
      ph:"gNotePh", max:500}
   ];
   var gStarted = false, gDone = false, gBusy = false, gGen = 0,
-      gIdx = 0, gAnswers = {}, gTrail = [];
+      gIdx = 0, gAnswers = {}, gTrail = [], gPresetGoal = null;
 
   function gCurrent(){ return gSteps[gIdx]; }
   function gTotal(){
@@ -1253,7 +1389,7 @@ var I18N = {
       var row = document.createElement("div");
       row.className = "bubble-row";
       var img = document.createElement("img");
-      img.className = "bubble-ava"; img.src = "images/moti.jpg";
+      img.className = "bubble-ava"; img.src = motiAvatarSrc();
       img.alt = ""; img.setAttribute("aria-hidden","true");
       row.appendChild(img); row.appendChild(d);
       gLog.appendChild(row);
@@ -1270,7 +1406,7 @@ var I18N = {
     var row = document.createElement("div");
     row.className = "bubble-row";
     var img = document.createElement("img");
-    img.className = "bubble-ava"; img.src = "images/moti.jpg";
+    img.className = "bubble-ava"; img.src = motiAvatarSrc();
     img.alt = ""; img.setAttribute("aria-hidden","true");
     row.appendChild(img); row.appendChild(d);
     gLog.appendChild(row); gScroll();
@@ -1298,11 +1434,18 @@ var I18N = {
     gSkipBtn.disabled = false;
     if(step.type === "chips"){
       gForm.classList.add("hidden");
-      step.options.forEach(function(opt){
+      var chipEmoji = {goal:["💪","🧘","📅","🚶","🔥","✨"],
+        experience:["🌱","🌿","🏆"], days:["📅","📅","📅","🔥"],
+        equipment:["🏋️","🏠","🎗️","🤸"], timeline:["🚀","🗓️","👀"],
+        limitations:["✅","🤐","📝"]}[step.id] || [];
+      step.options.forEach(function(opt, oi){
         var b = document.createElement("button");
         b.type = "button";
-        b.className = "g-chip" + (opt.goal ? " goal" : "");
-        b.innerHTML = esc(t(opt.k)) +
+        b.className = "g-chip" + (opt.goal ? " goal" : "") + (opt.img ? " gender" : "");
+        b.innerHTML = (opt.img
+            ? '<img class="chip-ava" src="' + opt.img + '" alt="" aria-hidden="true" />'
+            : (chipEmoji[oi] ? '<span class="chip-emoji" aria-hidden="true">' + chipEmoji[oi] + "</span> " : "")) +
+          esc(t(opt.k)) +
           (opt.sub ? "<small>" + esc(t(opt.sub)) + "</small>" : "");
         b.addEventListener("click", function(){ gAnswer(opt); });
         gChips.appendChild(b);
@@ -1319,6 +1462,12 @@ var I18N = {
     }
     gProgress();
   }
+  function gQuestionText(step){
+    var e = {goal:"🎯 ",experience:"🌱 ",days:"📅 ",equipment:"🏋️ ",
+      timeline:"⏰ ",limitations:"❤️ ",limitNote:"📝 ",name:"😊 ",
+      contact:"📩 ",note:"💬 "}[step.id] || "";
+    return e + t(step.q);
+  }
   function gAsk(animate){
     if(gDone){ gFinish(false); return; }
     var step = gCurrent();
@@ -1327,11 +1476,11 @@ var I18N = {
       gBusy = true;
       gTyping(function(){
         gBusy = false;
-        gBubble(t(step.q), "bot");
+        gBubble(gQuestionText(step), "bot");
         gRenderControls();
       });
     } else {
-      gBubble(t(step.q), "bot");
+      gBubble(gQuestionText(step), "bot");
       gRenderControls();
     }
   }
@@ -1350,6 +1499,7 @@ var I18N = {
       : {en:opt.en || null, key:opt.k || null, val:opt.val || null,
          text:opt.text || null};
     gAnswers[step.id] = ans;
+    if(step.id === "gender" && ans.val) setMotiGender(ans.val);
     if(step.id === "goal") selected = ans.en;
     var reactKey = ans.skipped ? "gReactSkip"
       : (opt.react !== undefined ? opt.react : step.react);
@@ -1364,6 +1514,20 @@ var I18N = {
     gClearControls(); gProgress();
     gBusy = true;
     var proceed = function(){
+      if(step.id === "gender" && gPresetGoal){
+        var pg = gPresetGoal; gPresetGoal = null;
+        gIdx = gSteps.findIndex(function(s){ return s.id === "goal"; });
+        var opt = gSteps[gIdx].options.find(function(o){ return o.en === pg; });
+        if(opt){
+          gBusy = true;
+          gTyping(function(){
+            gBusy = false;
+            gBubble(gQuestionText(gSteps[gIdx]), "bot");
+            setTimeout(function(){ gAnswer(opt); }, reduced ? 60 : 350);
+          });
+          return;
+        }
+      }
       gIdx = gNextIdx(gIdx);
       if(gIdx >= gSteps.length){ gFinish(true); }
       else gAsk(true);
@@ -1477,7 +1641,7 @@ var I18N = {
     gBubble(t("gIntro"), "bot");
     gTrail.forEach(function(entry){
       var step = gSteps.find(function(s){ return s.id === entry.stepId; });
-      gBubble(t(step.q), "bot");
+      gBubble(gQuestionText(step), "bot");
       gBubble(entry.skipped ? t("gSkip")
         : (entry.displayKey ? t(entry.displayKey) : entry.displayText),
         "user", entry.skipped ? "skipped" : "");
@@ -1496,25 +1660,14 @@ var I18N = {
   }
   function startGuided(presetGoal){
     gGen++; gStarted = true; gDone = false; gBusy = false;
-    gIdx = 0; gAnswers = {}; gTrail = []; selected = null;
+    gIdx = 0; gAnswers = {}; gTrail = []; selected = null; gPresetGoal = null;
     gLog.innerHTML = "";
     gSummary.classList.add("hidden");
     gControls.classList.remove("hidden");
     speech.innerHTML = t("speechDefault");
     gBubble(t("gIntro"), "bot");
     gProgress();
-    if(presetGoal){
-      var opt = gSteps[0].options.find(function(o){ return o.en === presetGoal; });
-      if(opt){
-        gBusy = true;
-        gTyping(function(){
-          gBusy = false;
-          gBubble(t(gSteps[0].q), "bot");
-          setTimeout(function(){ gAnswer(opt); }, reduced ? 60 : 350);
-        });
-        return;
-      }
-    }
+    gPresetGoal = presetGoal || null;
     gAsk(true);
   }
   document.getElementById("restartBtn").addEventListener("click", function(){
@@ -1621,7 +1774,7 @@ var I18N = {
   /* ---------- 8-hour welcome offer ---------- */
   var offerEl = document.getElementById("offer"), offerClock = document.getElementById("offerClock");
   var offerExpired = false;
-  document.getElementById("offerText").textContent = t("offerText");
+  document.getElementById("offerText").textContent = offerDisplayText();
   var deadline = null;
   try{
     deadline = +localStorage.getItem("coach_offer_deadline_v2") || null;
@@ -1660,7 +1813,7 @@ var I18N = {
     if(who === "bot"){
       var row = document.createElement("div"); row.className = "bubble-row";
       var img = document.createElement("img");
-      img.className = "bubble-ava"; img.src = "images/moti.jpg";
+      img.className = "bubble-ava"; img.src = motiAvatarSrc();
       img.alt = ""; img.setAttribute("aria-hidden","true");
       row.appendChild(img); row.appendChild(d);
       chatLog.appendChild(row);
@@ -1671,10 +1824,58 @@ var I18N = {
     chatLog.scrollTop = chatLog.scrollHeight;
     return d;
   }
+  /* ----- unknown-question lead capture (never invent an answer) ----- */
+  var leadForm = document.getElementById("leadForm"),
+      leadName = document.getElementById("leadName"),
+      leadEmail = document.getElementById("leadEmail"),
+      leadQuestion = document.getElementById("leadQuestion"),
+      leadError = document.getElementById("leadError"),
+      lastQuestion = "";
+  function showLeadForm(question){
+    if(!leadForm) return;
+    if(question) leadQuestion.value = question;
+    leadError.textContent = "";
+    chatLog.appendChild(leadForm); /* inline, inside the chat */
+    leadForm.classList.remove("hidden");
+    chatLog.scrollTop = chatLog.scrollHeight;
+    if(window.matchMedia("(pointer:fine)").matches) leadName.focus({preventScroll:true});
+  }
+  function hideLeadForm(){ if(leadForm) leadForm.classList.add("hidden"); }
+  document.getElementById("leadOpen").addEventListener("click", function(){
+    showLeadForm(lastQuestion);
+  });
+  document.getElementById("leadCancel").addEventListener("click", hideLeadForm);
+  leadForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = leadName.value.trim(), email = leadEmail.value.trim(),
+        question = leadQuestion.value.trim();
+    if(!name || !question || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){
+      leadError.textContent = t("leadInvalid");
+      return;
+    }
+    var msg = "New question from THE / COACH website\nName: " + name +
+      "\nEmail: " + email + "\nQuestion: " + question;
+    var digits = CONFIG.whatsappDigits || "";
+    hideLeadForm();
+    if(digits.length >= 7 && !/^(\d)\1+$/.test(digits)){
+      window.open("https://wa.me/" + digits + "?text=" + encodeURIComponent(msg),
+        "_blank", "noopener");
+      bubble(t("leadSuccessWhats"), "bot");
+    } else {
+      var openSnap = function(){
+        window.open(CONFIG.snapchatUrl, "_blank", "noopener");
+        bubble(t("leadSuccessSnap"), "bot");
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(msg).then(openSnap).catch(openSnap);
+      } else openSnap();
+    }
+  });
   chatForm.addEventListener("submit", function(e){
     e.preventDefault();
     var text = chatInput.value.trim(); if(!text) return;
     chatInput.value = ""; bubble(text, "user");
+    lastQuestion = text;
     chatHistory.push({role:"user", content:text});
     var typing = bubble(t("typing"), "bot");
     fetch("/api/chat", {method:"POST", headers:{"Content-Type":"application/json"},
@@ -1683,8 +1884,13 @@ var I18N = {
       .then(function(res){
         typing.remove();
         if(res.ok && res.d && res.d.reply){
-          bubble(res.d.reply, "bot");
-          chatHistory.push({role:"assistant", content:res.d.reply});
+          var reply = String(res.d.reply);
+          var askLead = reply.indexOf("[[ASK_LEAD]]") >= 0;
+          var clean = reply.split("[[ASK_LEAD]]").join("")
+            .replace(/\n{3,}/g, "\n\n").trim();
+          if(clean) bubble(clean, "bot");
+          chatHistory.push({role:"assistant", content:clean || reply});
+          if(askLead) showLeadForm(text);
         } else {
           bubble(t("chatFallback"), "bot");
         }
@@ -1740,13 +1946,14 @@ var I18N = {
 
   /* ---------- language switcher ---------- */
   rerenderDynamic = function(){
+    applyContactConfig();
     renderMarquee();
     showPath(currentPath);
     paintTheme();
     burger.setAttribute("aria-label",
       menu.classList.contains("open") ? t("menuClose") : t("menuOpen"));
     document.getElementById("offerText").textContent =
-      offerExpired ? t("offerExpired") : t("offerText");
+      offerExpired ? t("offerExpired") : offerDisplayText();
     document.getElementById("copyBtn").textContent = t("copyBtn");
     document.getElementById("snapBtn").textContent = t("snapBtn");
     speech.innerHTML = gDone ? t("speechStep3") : t("speechDefault");
