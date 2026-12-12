@@ -110,8 +110,12 @@ export const onRequestPost = async (context: {
   }
 
   if (!upstream.ok) {
-    // Do not leak upstream details or the key.
-    return json({ error: "upstream_error", reply: FALLBACK }, 502);
+    // Log status only (never the key or upstream body) for diagnosis.
+    console.error("gemini_upstream_status", upstream.status, "model", model);
+    return json(
+      { error: "upstream_error", upstreamStatus: upstream.status, reply: FALLBACK },
+      502,
+    );
   }
 
   const data = (await upstream.json()) as {
