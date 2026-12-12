@@ -1057,6 +1057,18 @@ var I18N = {
     if(n === 2) speech.innerHTML = t("speechStep2");
     if(n === 3) speech.innerHTML = t("speechStep3");
   }
+  /* keyboard-safe dialog height on phones: track visual viewport */
+  function syncVvh(){
+    var h = (window.visualViewport && window.visualViewport.height) || window.innerHeight;
+    document.documentElement.style.setProperty("--vvh", h + "px");
+  }
+  syncVvh();
+  if(window.visualViewport){
+    window.visualViewport.addEventListener("resize", syncVvh);
+    window.visualViewport.addEventListener("scroll", syncVvh);
+  }
+  window.addEventListener("resize", syncVvh);
+  window.addEventListener("orientationchange", syncVvh);
   function openMoti(goal){
     lastFocus = document.activeElement;
     if(goal) selectGoal(goal);
