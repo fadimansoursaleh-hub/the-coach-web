@@ -1798,6 +1798,26 @@ var I18N = {
     offerEl.classList.add("hidden");
     try{ localStorage.setItem("coach_offer_dismissed_v2","1"); }catch(e){}
   });
+  /* Phones: offer auto-collapses to a slim pill after a few seconds so it
+     stops covering content; tapping the pill expands it again. */
+  var offerMiniTimer = null;
+  function offerCollapse(){
+    if(window.matchMedia("(max-width:640px)").matches &&
+       !offerEl.classList.contains("hidden"))
+      offerEl.classList.add("offer-mini");
+  }
+  function offerCollapseSoon(ms){
+    clearTimeout(offerMiniTimer);
+    offerMiniTimer = setTimeout(offerCollapse, ms);
+  }
+  offerCollapseSoon(5000);
+  offerEl.addEventListener("click", function(e){
+    if(!offerEl.classList.contains("offer-mini")) return;
+    if(e.target.closest("#offerDismiss,.offer-cta")) return;
+    offerEl.classList.remove("offer-mini");
+    if(typeof hideTeaser === "function") hideTeaser();
+    offerCollapseSoon(9000);
+  });
   window.__offerLeft = function(){
     var left = deadline - Date.now();
     if(left <= 0) return null;
