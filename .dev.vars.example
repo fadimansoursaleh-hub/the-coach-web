@@ -1,0 +1,4 @@
+# Copy this file to .dev.vars and put your real key there.
+# .dev.vars is git-ignored — never commit a real key.
+GEMINI_API_KEY=your-key-here
+GEMINI_MODEL=gemini-2.5-flash
