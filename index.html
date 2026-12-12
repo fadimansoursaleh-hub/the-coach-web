@@ -376,15 +376,27 @@
 </aside>
 
 <!-- ============ MOTI ============ -->
+<div class="moti-teaser hidden" id="motiTeaser" role="button" tabindex="0">
+  <img class="bubble-ava" src="images/moti.jpg" alt="" aria-hidden="true" />
+  <span data-i18n="teaserText">Hi! I&rsquo;m MOTI &#128075; Want help getting started?</span>
+  <button class="teaser-x" id="teaserClose" type="button" aria-label="Dismiss MOTI message" data-i18n-aria="teaserCloseAria">&times;</button>
+</div>
 <button class="moti-fab" id="motiFab" data-open-moti aria-haspopup="dialog">
-  <svg class="robot" aria-hidden="true"><use href="#moti"/></svg>
-  <span data-i18n="talkMoti">Talk to MOTI</span> <span class="dot"></span>
+  <span class="moti-ava-wrap">
+    <img class="moti-ava" src="images/moti.jpg" alt="MOTI, your friendly coaching assistant" data-i18n-alt="motiAlt" />
+    <span class="online-dot" aria-hidden="true"></span>
+  </span>
+  <span data-i18n="talkMoti">Talk to MOTI</span>
 </button>
+<div class="mobile-cta" id="mobileCta">
+  <button class="btn btn-terra" type="button" data-open-moti data-i18n="ctaStartMoti">Start with MOTI</button>
+  <a class="btn btn-ink" href="https://www.snapchat.com/add/pricilladegrant" target="_blank" rel="noopener" data-i18n="ctaSnapchat">Snapchat</a>
+</div>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="motiTitle" aria-hidden="true">
   <div class="modal">
     <div class="modal-side">
-      <svg class="robot-big" aria-hidden="true"><use href="#moti"/></svg>
+      <img class="robot-big moti-big" src="images/moti.jpg" alt="MOTI, your friendly coaching assistant" data-i18n-alt="motiAlt" />
       <p class="name">M O T I</p>
       <div class="speech" id="motiSpeech">Hi, I&rsquo;m <b>MOTI</b> — I help you find the words
         for your first message to the coach. It takes less than a minute.</div>
@@ -398,58 +410,41 @@
       </div>
 
       <div id="motiGuided">
-      <div id="motiStep1">
-        <p class="eyebrow" data-i18n="motiStart">Start here</p>
-        <h3 id="motiTitle" data-i18n-html="motiTitle">What would you like<br/><span class="serif-i">more room for?</span></h3>
-        <p class="modal-sub" data-i18n="motiSub">Pick the one that feels closest. There is no wrong answer —
-          it simply gives the conversation a starting point.</p>
-        <div class="opts" id="opts" role="radiogroup" aria-label="Your goal" data-i18n-aria="goalAria"></div>
-        <div class="modal-actions">
-          <button class="btn btn-ink" id="toStep2" disabled data-i18n-html="continueBtn">Continue <span class="arr">&rarr;</span></button>
+        <h3 id="motiTitle" class="g-title" data-i18n="gGuidedTitle">Let&rsquo;s find your starting point</h3>
+        <div class="g-progress-row">
+          <div class="g-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Your progress" data-i18n-aria="gProgressAria" id="guidedProgress">
+            <i id="guidedProgressBar"></i>
+          </div>
+          <span class="g-encourage" id="guidedEncourage"></span>
         </div>
-        <div class="step-dots"><i class="on"></i><i></i><i></i></div>
-      </div>
-
-      <div id="motiStep2" class="hidden">
-        <p class="eyebrow" data-i18n="step2Eyebrow">One more thing</p>
-        <h3 data-i18n-html="step2Title">Anything the coach<br/><span class="serif-i">should know?</span></h3>
-        <p class="modal-sub" data-i18n="step2Sub">Optional — a sentence or two about your experience, your
-          schedule, or what has held you back before.</p>
-                <div class="q-grid">
-          <label><span data-i18n="qExp">Experience</span><select id="qExperience"><option value="" data-i18n="selectPh">Select…</option><option value="Complete beginner" data-i18n="optExp1">Complete beginner</option><option value="Some experience" data-i18n="optExp2">Some experience</option><option value="Training regularly" data-i18n="optExp3">Training regularly</option><option value="Returning after a break" data-i18n="optExp4">Returning after a break</option></select></label>
-          <label><span data-i18n="qDays">Days per week</span><select id="qDays"><option value="" data-i18n="selectPh">Select…</option><option value="2 days" data-i18n="optDays1">2 days</option><option value="3 days" data-i18n="optDays2">3 days</option><option value="4 days" data-i18n="optDays3">4 days</option><option value="5+ days" data-i18n="optDays4">5+ days</option><option value="Not sure yet" data-i18n="optNotSure">Not sure yet</option></select></label>
-          <label><span data-i18n="qEquip">Equipment</span><select id="qEquipment"><option value="" data-i18n="selectPh">Select…</option><option value="Full gym" data-i18n="optEquip1">Full gym</option><option value="Dumbbells at home" data-i18n="optEquip2">Dumbbells at home</option><option value="Bodyweight only" data-i18n="optEquip3">Bodyweight only</option><option value="Not sure yet" data-i18n="optNotSure">Not sure yet</option></select></label>
-          <label><span data-i18n="qTimeline">Timeline</span><select id="qTimeline"><option value="" data-i18n="selectPh">Select…</option><option value="Start as soon as possible" data-i18n="optTime1">Start as soon as possible</option><option value="Within a month" data-i18n="optTime2">Within a month</option><option value="Just exploring" data-i18n="optTime3">Just exploring</option></select></label>
-          <label><span data-i18n="qLimit">Limitations or injuries (optional)</span><input id="qLimitations" type="text" maxlength="200" placeholder="Prefer not to say is fine" data-i18n-ph="limitPh" /></label>
-          <label><span data-i18n="qName">Your name (optional)</span><input id="qName" type="text" maxlength="80" autocomplete="name" /></label>
-          <label><span data-i18n="qContact">Preferred contact (optional)</span><input id="qContact" type="text" maxlength="120" placeholder="Snapchat, Instagram, email…" data-i18n-ph="contactPh" /></label>
+        <div class="chat-log g-log" id="guidedLog" aria-live="polite"></div>
+        <div id="guidedControls">
+          <div class="g-chips" id="guidedChips" role="group" aria-label="Choose an answer" data-i18n-aria="gChipsAria"></div>
+          <form class="chat-form g-form hidden" id="guidedForm">
+            <input id="guidedInput" type="text" autocomplete="off" />
+            <button class="btn btn-ink" type="submit" data-i18n="gSend">Send</button>
+          </form>
+          <div class="g-nav">
+            <button class="g-nav-btn hidden" id="guidedBack" type="button" data-i18n="backBtn">Back</button>
+            <button class="g-nav-btn hidden" id="guidedSkip" type="button" data-i18n="gSkip">Skip</button>
+          </div>
         </div>
-<textarea id="motiNote" data-i18n-ph="notePh" placeholder="e.g. I trained a few years ago and want to get back into a routine that fits around work…"></textarea>
-        <div class="modal-actions">
-          <button class="btn btn-ink" id="toStep3" data-i18n-html="seeStart">See my starting point <span class="arr">&rarr;</span></button>
-          <button class="btn btn-line" id="backStep1" data-i18n="backBtn">Back</button>
+        <div id="guidedSummary" class="hidden">
+          <div class="summary">
+            <p class="eyebrow" data-i18n="summaryEyebrow">Your first message</p>
+            <p id="summaryText"></p>
+          </div>
+          <p class="chat-note" data-i18n="summaryNote">Your message stays in English so Dahlia can read it.</p>
+          <p class="chat-note" id="summaryOffer"></p>
+          <p class="modal-sub" data-i18n-html="snapExplain">Send it to Dahlia on Snapchat <b>@pricilladegrant</b>. Snapchat
+            doesn't support pre-filled messages, so we'll copy your message first &mdash; just paste it there.</p>
+          <div class="modal-actions">
+            <button class="btn btn-terra" id="snapBtn" type="button" data-i18n="snapBtn">Copy &amp; open Snapchat</button>
+            <button class="btn btn-line" id="copyBtn" data-i18n="copyBtn">Copy my message</button>
+            <button class="btn btn-line" id="restartBtn" data-i18n="restartBtn">Start again</button>
+            <button class="btn btn-line" id="guidedBackSummary" type="button" data-i18n="backBtn">Back</button>
+          </div>
         </div>
-        <div class="step-dots"><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-
-      <div id="motiStep3" class="hidden">
-        <p class="eyebrow" data-i18n="step3Eyebrow">Your starting point</p>
-        <h3 data-i18n-html="step3Title">Ready when<br/><span class="serif-i">you are.</span></h3>
-        <div class="summary">
-          <p class="eyebrow" data-i18n="summaryEyebrow">Your first message</p>
-          <p id="summaryText"></p>
-        </div>
-        <p class="chat-note" data-i18n="summaryNote">Your message stays in English so Dahlia can read it.</p>
-        <p class="chat-note" id="summaryOffer"></p>
-        <p class="modal-sub" data-i18n-html="snapExplain">Send it to Dahlia on Snapchat <b>@pricilladegrant</b>. Snapchat
-          doesn't support pre-filled messages, so we'll copy your message first — just paste it there.</p>
-        <div class="modal-actions">
-          <button class="btn btn-terra" id="snapBtn" type="button" data-i18n="snapBtn">Copy &amp; open Snapchat</button>
-          <button class="btn btn-line" id="copyBtn" data-i18n="copyBtn">Copy my message</button>
-          <button class="btn btn-line" id="restartBtn" data-i18n="restartBtn">Start again</button>
-        </div>
-        <div class="step-dots"><i class="on"></i><i class="on"></i><i class="on"></i></div>
-      </div>
       </div><!-- /motiGuided -->
 
       <div id="motiAsk" class="hidden">

@@ -223,7 +223,53 @@ var I18N = {
   "copyBtn": "Copy my message",
   "copied": "Copied ✓",
   "restartBtn": "Start again",
-  "closeAria": "Close"
+  "closeAria": "Close",
+  "gIntro": "Hi, I’m MOTI 👋 I’ll ask a few quick questions — just tap what fits you. Less than a minute, promise.",
+  "gQGoal": "First up: what would you like more room for?",
+  "gQExp": "How much training experience do you have?",
+  "gQDays": "How many days a week could you realistically train?",
+  "gQEquip": "What equipment do you have access to?",
+  "gQTimeline": "When would you like to get started?",
+  "gQLimit": "Anything Dahlia should know about limitations or injuries? Only share what you’re comfortable with.",
+  "gQLimitNote": "Jot it down in your own words. Dahlia adapts training around professional guidance — and a doctor or physio is the right call for pain or injuries.",
+  "gQName": "Almost done! What should Dahlia call you? (optional)",
+  "gQContact": "And the best way for Dahlia to reach you? (optional)",
+  "gQNote": "Last one: anything else you’d like Dahlia to know? (optional)",
+  "gSkip": "Skip",
+  "gSend": "Send",
+  "gNamePh": "Your name",
+  "gLimitNotePh": "e.g. Old knee injury, cleared by my physio…",
+  "gNotePh": "Anything else…",
+  "gLimitNone": "None",
+  "gLimitPrivate": "Prefer not to say",
+  "gLimitAdd": "Add a note",
+  "optEquipBands": "Resistance bands",
+  "gReactGoal": "Great choice 💪 Dahlia builds her online coaching around exactly that.",
+  "gReactExp": "Perfect — that helps Dahlia pitch your plan at just the right level.",
+  "gReactDays": "Nice, that’s a rhythm we can work with 🎯",
+  "gReactEquip": "Great, there’s plenty we can do with that.",
+  "gReactTimeline": "Exciting — Dahlia will love hearing that!",
+  "gReactLimitNone": "Good to know, thanks for telling me.",
+  "gReactLimitPrivate": "Of course, no problem at all 🤝",
+  "gReactLimitNote": "Thanks for sharing that — Dahlia will keep it in mind.",
+  "gReactName": "Lovely to meet you{name}! 😊",
+  "gReactContact": "Perfect, noted 📩",
+  "gReactNote": "Got it, I’ll pass that on.",
+  "gReactSkip": "No worries, we can skip that one 👍",
+  "gSummaryIntro": "That’s everything 🎉 I’ve drafted your first message to Dahlia — have a read:",
+  "gProgressAria": "Your progress",
+  "gChipsAria": "Choose an answer",
+  "gGuidedTitle": "Let’s find your starting point",
+  "teaserText": "Hi! I’m MOTI 👋 Want help getting started?",
+  "teaserCloseAria": "Dismiss MOTI message",
+  "ctaStartMoti": "Start with MOTI",
+  "ctaSnapchat": "Snapchat",
+  "motiAlt": "MOTI, your friendly coaching assistant",
+  "gSummaryIntroName": "That’s everything, {name} 🎉 I’ve drafted your first message to Dahlia — have a read:",
+  "gEncStart": "You’ve got this 💪",
+  "gEncHalf": "Halfway there!",
+  "gEncAlmost": "Almost there!",
+  "gEncDone": "You did it 🎉"
  },
  "es": {
   "docTitle": "THE / COACH — Entrenamiento personal",
@@ -439,7 +485,53 @@ var I18N = {
   "copyBtn": "Copiar mi mensaje",
   "copied": "Copiado ✓",
   "restartBtn": "Empezar de nuevo",
-  "closeAria": "Cerrar"
+  "closeAria": "Cerrar",
+  "gIntro": "Hola, soy MOTI 👋 Te haré unas preguntas rápidas: solo toca lo que encaje contigo. Menos de un minuto, prometido.",
+  "gQGoal": "Primero: ¿para qué te gustaría tener más espacio?",
+  "gQExp": "¿Cuánta experiencia de entrenamiento tienes?",
+  "gQDays": "¿Cuántos días a la semana podrías entrenar de forma realista?",
+  "gQEquip": "¿A qué equipo tienes acceso?",
+  "gQTimeline": "¿Cuándo te gustaría empezar?",
+  "gQLimit": "¿Algo que Dahlia deba saber sobre limitaciones o lesiones? Comparte solo lo que te resulte cómodo.",
+  "gQLimitNote": "Escríbelo con tus propias palabras. Dahlia adapta el entrenamiento a la orientación profesional, y ante dolor o lesiones lo correcto es consultar a un médico o fisioterapeuta.",
+  "gQName": "¡Ya casi! ¿Cómo debería llamarte Dahlia? (opcional)",
+  "gQContact": "¿Y cuál es la mejor forma de que Dahlia te contacte? (opcional)",
+  "gQNote": "Última: ¿algo más que quieras que Dahlia sepa? (opcional)",
+  "gSkip": "Omitir",
+  "gSend": "Enviar",
+  "gNamePh": "Tu nombre",
+  "gLimitNotePh": "Ej.: lesión antigua de rodilla, con alta de mi fisio…",
+  "gNotePh": "Algo más…",
+  "gLimitNone": "Ninguna",
+  "gLimitPrivate": "Prefiero no decirlo",
+  "gLimitAdd": "Añadir una nota",
+  "optEquipBands": "Bandas de resistencia",
+  "gReactGoal": "Gran elección 💪 Dahlia construye su coaching en línea justo alrededor de eso.",
+  "gReactExp": "Perfecto: eso ayuda a Dahlia a ajustar tu plan al nivel justo.",
+  "gReactDays": "Bien, es un ritmo con el que podemos trabajar 🎯",
+  "gReactEquip": "Genial, con eso podemos hacer mucho.",
+  "gReactTimeline": "¡Qué emoción! A Dahlia le encantará saberlo.",
+  "gReactLimitNone": "Bien saberlo, gracias por contármelo.",
+  "gReactLimitPrivate": "Claro, sin ningún problema 🤝",
+  "gReactLimitNote": "Gracias por compartirlo: Dahlia lo tendrá en cuenta.",
+  "gReactName": "¡Encantado de conocerte{name}! 😊",
+  "gReactContact": "Perfecto, anotado 📩",
+  "gReactNote": "Entendido, se lo pasaré.",
+  "gReactSkip": "Sin problema, podemos omitir eso 👍",
+  "gSummaryIntro": "Eso es todo 🎉 Preparé tu primer mensaje para Dahlia: échale un vistazo:",
+  "gProgressAria": "Tu progreso",
+  "gChipsAria": "Elige una respuesta",
+  "gGuidedTitle": "Encontremos tu punto de partida",
+  "teaserText": "¡Hola! Soy MOTI 👋 ¿Quieres ayuda para empezar?",
+  "teaserCloseAria": "Cerrar el mensaje de MOTI",
+  "ctaStartMoti": "Empezar con MOTI",
+  "ctaSnapchat": "Snapchat",
+  "motiAlt": "MOTI, tu asistente amable de coaching",
+  "gSummaryIntroName": "Eso es todo, {name} 🎉 Preparé tu primer mensaje para Dahlia: échale un vistazo:",
+  "gEncStart": "Tú puedes 💪",
+  "gEncHalf": "¡Ya vas por la mitad!",
+  "gEncAlmost": "¡Ya casi!",
+  "gEncDone": "¡Lo lograste 🎉"
  },
  "fr": {
   "docTitle": "THE / COACH — Entraînement personnel",
@@ -655,7 +747,53 @@ var I18N = {
   "copyBtn": "Copier mon message",
   "copied": "Copié ✓",
   "restartBtn": "Recommencer",
-  "closeAria": "Fermer"
+  "closeAria": "Fermer",
+  "gIntro": "Salut, je suis MOTI 👋 Je vais te poser quelques questions rapides : touche simplement ce qui te correspond. Moins d’une minute, promis.",
+  "gQGoal": "D’abord : pour quoi aimerais-tu avoir plus de place ?",
+  "gQExp": "Quelle est ton expérience d’entraînement ?",
+  "gQDays": "Combien de jours par semaine pourrais-tu t’entraîner, de façon réaliste ?",
+  "gQEquip": "À quel équipement as-tu accès ?",
+  "gQTimeline": "Quand aimerais-tu commencer ?",
+  "gQLimit": "Quelque chose que Dahlia devrait savoir sur tes limites ou blessures ? Partage uniquement ce avec quoi tu es à l’aise.",
+  "gQLimitNote": "Écris-le avec tes propres mots. Dahlia adapte l’entraînement aux conseils des professionnels — et pour une douleur ou une blessure, un médecin ou un kiné est la bonne personne.",
+  "gQName": "Presque fini ! Comment Dahlia devrait-elle t’appeler ? (optionnel)",
+  "gQContact": "Et le meilleur moyen pour Dahlia de te joindre ? (optionnel)",
+  "gQNote": "Dernière question : autre chose que Dahlia devrait savoir ? (optionnel)",
+  "gSkip": "Passer",
+  "gSend": "Envoyer",
+  "gNamePh": "Ton prénom",
+  "gLimitNotePh": "Ex. : ancienne blessure au genou, validée par mon kiné…",
+  "gNotePh": "Autre chose…",
+  "gLimitNone": "Aucune",
+  "gLimitPrivate": "Je préfère ne pas le dire",
+  "gLimitAdd": "Ajouter une note",
+  "optEquipBands": "Bandes de résistance",
+  "gReactGoal": "Excellent choix 💪 Dahlia construit son coaching en ligne exactement autour de ça.",
+  "gReactExp": "Parfait : ça aide Dahlia à calibrer ton programme au bon niveau.",
+  "gReactDays": "Bien, c’est un rythme avec lequel on peut travailler 🎯",
+  "gReactEquip": "Super, on peut faire beaucoup avec ça.",
+  "gReactTimeline": "Génial — Dahlia va adorer l’apprendre !",
+  "gReactLimitNone": "Bon à savoir, merci de me l’avoir dit.",
+  "gReactLimitPrivate": "Bien sûr, aucun souci 🤝",
+  "gReactLimitNote": "Merci pour le partage : Dahlia en tiendra compte.",
+  "gReactName": "Ravi de te rencontrer{name} ! 😊",
+  "gReactContact": "Parfait, c’est noté 📩",
+  "gReactNote": "Compris, je lui transmettrai.",
+  "gReactSkip": "Pas de souci, on peut passer celle-ci 👍",
+  "gSummaryIntro": "C’est tout 🎉 J’ai préparé ton premier message pour Dahlia : jette un œil :",
+  "gProgressAria": "Ta progression",
+  "gChipsAria": "Choisis une réponse",
+  "gGuidedTitle": "Trouvons ton point de départ",
+  "teaserText": "Salut ! Je suis MOTI 👋 Besoin d’aide pour commencer ?",
+  "teaserCloseAria": "Fermer le message de MOTI",
+  "ctaStartMoti": "Commencer avec MOTI",
+  "ctaSnapchat": "Snapchat",
+  "motiAlt": "MOTI, ton assistante coaching bienveillante",
+  "gSummaryIntroName": "C’est tout, {name} 🎉 J’ai préparé ton premier message pour Dahlia : jette un œil :",
+  "gEncStart": "Tu vas y arriver 💪",
+  "gEncHalf": "À mi-chemin !",
+  "gEncAlmost": "Presque fini !",
+  "gEncDone": "Tu l’as fait 🎉"
  },
  "pt": {
   "docTitle": "THE / COACH — Treinamento pessoal",
@@ -871,7 +1009,53 @@ var I18N = {
   "copyBtn": "Copiar minha mensagem",
   "copied": "Copiado ✓",
   "restartBtn": "Começar de novo",
-  "closeAria": "Fechar"
+  "closeAria": "Fechar",
+  "gIntro": "Oi, eu sou o MOTI 👋 Vou fazer algumas perguntas rápidas: é só tocar no que combina com você. Menos de um minuto, prometo.",
+  "gQGoal": "Primeiro: para o que você gostaria de ter mais espaço?",
+  "gQExp": "Quanta experiência de treino você tem?",
+  "gQDays": "Quantos dias por semana você conseguiria treinar de forma realista?",
+  "gQEquip": "A quais equipamentos você tem acesso?",
+  "gQTimeline": "Quando você gostaria de começar?",
+  "gQLimit": "Algo que a Dahlia deva saber sobre limitações ou lesões? Compartilhe só o que for confortável para você.",
+  "gQLimitNote": "Escreva com suas próprias palavras. A Dahlia adapta o treino à orientação profissional — e para dor ou lesões, o certo é procurar um médico ou fisioterapeuta.",
+  "gQName": "Quase lá! Como a Dahlia deve te chamar? (opcional)",
+  "gQContact": "E qual a melhor forma de a Dahlia falar com você? (opcional)",
+  "gQNote": "Última: mais alguma coisa que a Dahlia deva saber? (opcional)",
+  "gSkip": "Pular",
+  "gSend": "Enviar",
+  "gNamePh": "Seu nome",
+  "gLimitNotePh": "Ex.: lesão antiga no joelho, liberada pelo meu fisio…",
+  "gNotePh": "Mais alguma coisa…",
+  "gLimitNone": "Nenhuma",
+  "gLimitPrivate": "Prefiro não dizer",
+  "gLimitAdd": "Adicionar uma nota",
+  "optEquipBands": "Faixas de resistência",
+  "gReactGoal": "Ótima escolha 💪 A Dahlia monta o coaching online exatamente em torno disso.",
+  "gReactExp": "Perfeito: isso ajuda a Dahlia a ajustar seu plano no nível certo.",
+  "gReactDays": "Boa, é um ritmo com o qual dá para trabalhar 🎯",
+  "gReactEquip": "Ótimo, dá para fazer muita coisa com isso.",
+  "gReactTimeline": "Que legal — a Dahlia vai adorar saber disso!",
+  "gReactLimitNone": "Bom saber, obrigado por me contar.",
+  "gReactLimitPrivate": "Claro, sem problema nenhum 🤝",
+  "gReactLimitNote": "Obrigado por compartilhar: a Dahlia vai levar isso em conta.",
+  "gReactName": "Prazer em te conhecer{name}! 😊",
+  "gReactContact": "Perfeito, anotado 📩",
+  "gReactNote": "Entendido, vou passar para ela.",
+  "gReactSkip": "Sem problema, podemos pular essa 👍",
+  "gSummaryIntro": "É isso 🎉 Preparei sua primeira mensagem para a Dahlia: dá uma olhada:",
+  "gProgressAria": "Seu progresso",
+  "gChipsAria": "Escolha uma resposta",
+  "gGuidedTitle": "Vamos encontrar seu ponto de partida",
+  "teaserText": "Oi! Eu sou o MOTI 👋 Quer ajuda para começar?",
+  "teaserCloseAria": "Fechar a mensagem do MOTI",
+  "ctaStartMoti": "Começar com o MOTI",
+  "ctaSnapchat": "Snapchat",
+  "motiAlt": "MOTI, sua assistente simpática de coaching",
+  "gSummaryIntroName": "É isso, {name} 🎉 Preparei sua primeira mensagem para a Dahlia: dá uma olhada:",
+  "gEncStart": "Você consegue 💪",
+  "gEncHalf": "Na metade do caminho!",
+  "gEncAlmost": "Quase lá!",
+  "gEncDone": "Você conseguiu 🎉"
  }
 };
 
@@ -985,7 +1169,7 @@ var I18N = {
   });
   showPath(0);
 
-  /* ---------- MOTI ---------- */
+  /* ---------- MOTI guided chat (one question at a time) ---------- */
   var goals = [
     {t:"Build strength", s:"Feel capable, in and out of the gym", p:"build strength"},
     {t:"Move with more confidence", s:"Trust your body in everyday movement", p:"move with more confidence"},
@@ -995,43 +1179,367 @@ var I18N = {
     {t:"Explore personal coaching", s:"Not sure yet — and that is fine", p:"explore personal coaching"}
   ];
   var overlay = document.getElementById("overlay"),
-      optsBox = document.getElementById("opts"),
-      toStep2 = document.getElementById("toStep2"),
       speech = document.getElementById("motiSpeech"),
+      gLog = document.getElementById("guidedLog"),
+      gChips = document.getElementById("guidedChips"),
+      gForm = document.getElementById("guidedForm"),
+      gInput = document.getElementById("guidedInput"),
+      gBackBtn = document.getElementById("guidedBack"),
+      gSkipBtn = document.getElementById("guidedSkip"),
+      gSummary = document.getElementById("guidedSummary"),
+      gControls = document.getElementById("guidedControls"),
       selected = null, lastFocus = null;
 
-  function renderGoals(){
-    optsBox.innerHTML = "";
-    goals.forEach(function(g, i){
-      var b = document.createElement("button");
-      b.className = "opt"; b.setAttribute("role","radio");
-      b.setAttribute("aria-checked", selected === g.t);
-      if(selected === g.t) b.classList.add("sel");
-      b.innerHTML = '<span class="radio"></span><span>' + t("goal"+(i+1)+"t") +
-        "<small>" + t("goal"+(i+1)+"s") + "</small></span>";
-      b.addEventListener("click", function(){ selectGoal(g.t); });
-      b.dataset.goal = g.t;
-      optsBox.appendChild(b);
-    });
+  var gSteps = [
+    {id:"goal", q:"gQGoal", type:"chips", react:"gReactGoal", required:true,
+     options: goals.map(function(g, i){
+       return {k:"goal"+(i+1)+"t", sub:"goal"+(i+1)+"s", en:g.t, goal:true};
+     })},
+    {id:"experience", q:"gQExp", type:"chips", react:"gReactExp", options:[
+      {k:"optExp1", en:"Complete beginner"},
+      {k:"optExp2", en:"Some experience"},
+      {k:"optExp3", en:"Training regularly"}]},
+    {id:"days", q:"gQDays", type:"chips", react:"gReactDays", options:[
+      {k:"optDays1", en:"2 days"}, {k:"optDays2", en:"3 days"},
+      {k:"optDays3", en:"4 days"}, {k:"optDays4", en:"5+ days"}]},
+    {id:"equipment", q:"gQEquip", type:"chips", react:"gReactEquip", options:[
+      {k:"optEquip1", en:"Full gym"},
+      {k:"optEquip2", en:"Dumbbells at home"},
+      {k:"optEquipBands", en:"Resistance bands"},
+      {k:"optEquip3", en:"Bodyweight only"}]},
+    {id:"timeline", q:"gQTimeline", type:"chips", react:"gReactTimeline", options:[
+      {k:"optTime1", en:"Start as soon as possible"},
+      {k:"optTime2", en:"Within a month"},
+      {k:"optTime3", en:"Just exploring"}]},
+    {id:"limitations", q:"gQLimit", type:"chips", options:[
+      {k:"gLimitNone", en:"None", val:"none", react:"gReactLimitNone"},
+      {k:"gLimitPrivate", en:"Prefer not to say", val:"private", react:"gReactLimitPrivate"},
+      {k:"gLimitAdd", en:"Add a note", val:"note", react:null}]},
+    {id:"limitNote", q:"gQLimitNote", type:"text", react:"gReactLimitNote",
+     ph:"gLimitNotePh", max:200, onlyIfNote:true},
+    {id:"name", q:"gQName", type:"text", react:"gReactName",
+     ph:"gNamePh", max:80, autocomplete:"name"},
+    {id:"contact", q:"gQContact", type:"text", react:"gReactContact",
+     ph:"contactPh", max:120},
+    {id:"note", q:"gQNote", type:"text", react:"gReactNote",
+     ph:"gNotePh", max:500}
+  ];
+  var gStarted = false, gDone = false, gBusy = false, gGen = 0,
+      gIdx = 0, gAnswers = {}, gTrail = [];
+
+  function gCurrent(){ return gSteps[gIdx]; }
+  function gTotal(){
+    var n = gSteps.filter(function(s){ return !s.onlyIfNote; }).length;
+    if(gAnswers.limitations && gAnswers.limitations.val === "note") n++;
+    return n;
   }
-  renderGoals();
-  function selectGoal(goalEn){
-    selected = goalEn;
-    optsBox.querySelectorAll(".opt").forEach(function(o){
-      var on = o.dataset.goal === goalEn;
-      o.classList.toggle("sel", on); o.setAttribute("aria-checked", on);
-    });
-    toStep2.disabled = false;
-    var gi = goals.findIndex(function(g){ return g.t === goalEn; });
-    speech.innerHTML = t("speechSelected").replace("{goal}", gi >= 0 ? t("goal"+(gi+1)+"t") : goalEn);
+  function gProgress(){
+    var pct = gDone ? 100 : Math.round(gTrail.length / gTotal() * 100);
+    document.getElementById("guidedProgressBar").style.width = pct + "%";
+    document.getElementById("guidedProgress").setAttribute("aria-valuenow", pct);
+    var enc = document.getElementById("guidedEncourage");
+    if(enc) enc.textContent = gDone ? t("gEncDone")
+      : pct >= 70 ? t("gEncAlmost")
+      : pct >= 40 ? t("gEncHalf") : t("gEncStart");
   }
+  function gScroll(){
+    requestAnimationFrame(function(){ gLog.scrollTop = gLog.scrollHeight; });
+  }
+  function gBubble(text, who, cls){
+    var d = document.createElement("div");
+    d.className = "bubble " + who + (cls ? " " + cls : "");
+    d.textContent = text;
+    if(who === "bot"){
+      var row = document.createElement("div");
+      row.className = "bubble-row";
+      var img = document.createElement("img");
+      img.className = "bubble-ava"; img.src = "images/moti.jpg";
+      img.alt = ""; img.setAttribute("aria-hidden","true");
+      row.appendChild(img); row.appendChild(d);
+      gLog.appendChild(row);
+    } else gLog.appendChild(d);
+    gScroll();
+    return d;
+  }
+  function gTyping(cb){
+    var gen = gGen;
+    var d = document.createElement("div");
+    d.className = "bubble bot typing-bubble";
+    d.setAttribute("aria-label", t("typing"));
+    d.innerHTML = '<span class="tdots"><i></i><i></i><i></i></span>';
+    var row = document.createElement("div");
+    row.className = "bubble-row";
+    var img = document.createElement("img");
+    img.className = "bubble-ava"; img.src = "images/moti.jpg";
+    img.alt = ""; img.setAttribute("aria-hidden","true");
+    row.appendChild(img); row.appendChild(d);
+    gLog.appendChild(row); gScroll();
+    setTimeout(function(){
+      row.remove();
+      if(gen === gGen) cb();
+    }, reduced ? 60 : 600);
+  }
+  function gReactText(entry){
+    if(!entry.reactKey) return null;
+    return t(entry.reactKey).replace("{name}",
+      entry.nameVal ? ", " + entry.nameVal : "");
+  }
+  function gClearControls(){
+    gChips.innerHTML = "";
+    gForm.classList.add("hidden");
+    gBackBtn.disabled = true; gSkipBtn.disabled = true;
+  }
+  function gRenderControls(){
+    var step = gCurrent();
+    gChips.innerHTML = "";
+    gBackBtn.classList.toggle("hidden", gTrail.length === 0);
+    gBackBtn.disabled = false;
+    gSkipBtn.classList.toggle("hidden", !!step.required);
+    gSkipBtn.disabled = false;
+    if(step.type === "chips"){
+      gForm.classList.add("hidden");
+      step.options.forEach(function(opt){
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "g-chip" + (opt.goal ? " goal" : "");
+        b.innerHTML = esc(t(opt.k)) +
+          (opt.sub ? "<small>" + esc(t(opt.sub)) + "</small>" : "");
+        b.addEventListener("click", function(){ gAnswer(opt); });
+        gChips.appendChild(b);
+      });
+    } else {
+      gForm.classList.remove("hidden");
+      gInput.placeholder = t(step.ph);
+      gInput.maxLength = step.max || 200;
+      gInput.setAttribute("autocomplete", step.autocomplete || "off");
+      gInput.setAttribute("aria-label", t(step.q));
+      gInput.value = "";
+      if(window.matchMedia("(pointer:fine)").matches)
+        gInput.focus({preventScroll:true});
+    }
+    gProgress();
+  }
+  function gAsk(animate){
+    if(gDone){ gFinish(false); return; }
+    var step = gCurrent();
+    gClearControls();
+    if(animate){
+      gBusy = true;
+      gTyping(function(){
+        gBusy = false;
+        gBubble(t(step.q), "bot");
+        gRenderControls();
+      });
+    } else {
+      gBubble(t(step.q), "bot");
+      gRenderControls();
+    }
+  }
+  function gNextIdx(from){
+    var i = from + 1;
+    while(i < gSteps.length && gSteps[i].onlyIfNote &&
+          !(gAnswers.limitations && gAnswers.limitations.val === "note" &&
+            !gAnswers.limitNote)) i++;
+    return i;
+  }
+  function gAnswer(opt){
+    if(gBusy || gDone) return;
+    var step = gCurrent();
+    var ans = opt.skipped
+      ? {skipped:true}
+      : {en:opt.en || null, key:opt.k || null, val:opt.val || null,
+         text:opt.text || null};
+    gAnswers[step.id] = ans;
+    if(step.id === "goal") selected = ans.en;
+    var reactKey = ans.skipped ? "gReactSkip"
+      : (opt.react !== undefined ? opt.react : step.react);
+    var entry = {stepId:step.id, skipped:!!ans.skipped,
+      displayKey:ans.key, displayText:ans.text,
+      reactKey:reactKey,
+      nameVal:(step.id === "name" && ans.text) ? ans.text : null};
+    gTrail.push(entry);
+    gBubble(ans.skipped ? t("gSkip")
+      : (ans.key ? t(ans.key) : ans.text), "user",
+      ans.skipped ? "skipped" : "");
+    gClearControls(); gProgress();
+    gBusy = true;
+    var proceed = function(){
+      gIdx = gNextIdx(gIdx);
+      if(gIdx >= gSteps.length){ gFinish(true); }
+      else gAsk(true);
+    };
+    var react = gReactText(entry);
+    if(react){
+      gTyping(function(){ gBubble(react, "bot"); proceed(); });
+    } else proceed();
+  }
+  function gBack(){
+    if(gBusy || gTrail.length === 0) return;
+    var entry = gTrail.pop();
+    delete gAnswers[entry.stepId];
+    if(entry.stepId === "goal") selected = null;
+    if(entry.stepId === "limitations") delete gAnswers.limitNote;
+    gIdx = gSteps.findIndex(function(s){ return s.id === entry.stepId; });
+    gDone = false;
+    renderGuidedInstant();
+  }
+  gBackBtn.addEventListener("click", gBack);
+  document.getElementById("guidedBackSummary").addEventListener("click", gBack);
+  gSkipBtn.addEventListener("click", function(){ gAnswer({skipped:true}); });
+  gForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var text = gInput.value.trim();
+    if(!text){ gAnswer({skipped:true}); return; }
+    gAnswer({text:text});
+  });
+
+  function gSummaryIntroText(){
+    var n = gAnswers.name && gAnswers.name.text;
+    return n ? t("gSummaryIntroName").replace("{name}", n)
+             : t("gSummaryIntro");
+  }
+  function gConfetti(){
+    if(reduced) return;
+    var host = document.querySelector(".modal-main");
+    if(!host) return;
+    var box = document.createElement("div");
+    box.className = "confetti"; box.setAttribute("aria-hidden","true");
+    var colors = ["#c7502b","#eda27c","#f5f1ea","#a93f20","#e8dccb"];
+    for(var i=0;i<42;i++){
+      var piece = document.createElement("i");
+      piece.style.left = (Math.random()*100) + "%";
+      piece.style.background = colors[i % colors.length];
+      piece.style.animationDelay = (Math.random()*0.35) + "s";
+      piece.style.animationDuration = (1.6 + Math.random()*1.1) + "s";
+      piece.style.setProperty("--drift", (Math.random()*120-60) + "px");
+      piece.style.setProperty("--spin", (Math.random()*540-270) + "deg");
+      if(i % 3 === 0) piece.style.borderRadius = "50%";
+      box.appendChild(piece);
+    }
+    host.appendChild(box);
+    setTimeout(function(){ box.remove(); }, 3200);
+  }
+  function buildSummary(){
+    var lines = [];
+    function line(id, label, suffix){
+      var a = gAnswers[id];
+      if(a && !a.skipped && a.en) lines.push(label + a.en + (suffix || ""));
+    }
+    line("experience", "Experience: ");
+    line("days", "Training days: ", " per week");
+    line("equipment", "Equipment: ");
+    line("timeline", "Timeline: ");
+    var lim = gAnswers.limitations, limNote = gAnswers.limitNote;
+    if(lim && lim.val === "none") lines.push("Limitations: None");
+    if(limNote && !limNote.skipped && limNote.text)
+      lines.push("Limitations: " + limNote.text);
+    if(gAnswers.name && gAnswers.name.text)
+      lines.push("Name: " + gAnswers.name.text);
+    if(gAnswers.contact && gAnswers.contact.text)
+      lines.push("Preferred contact: " + gAnswers.contact.text);
+    if(gAnswers.note && gAnswers.note.text) lines.push(gAnswers.note.text);
+    var goalObj = goals.find(function(g){ return g.t === selected; });
+    var phrase = goalObj ? goalObj.p : "explore personal coaching";
+    var msg = "Hi Dahlia! I would like to " + phrase + "." +
+      (lines.length ? "\n" + lines.join("\n") : "") +
+      "\nI would love to talk about whether coaching together is the right fit.";
+    document.getElementById("summaryText").innerHTML =
+      "Hi Dahlia! I would like to <span class=\"serif-i\">" + esc(phrase) + "</span>." +
+      lines.map(function(l){ return "<br>" + esc(l); }).join("");
+    var offerNote = document.getElementById("summaryOffer");
+    var offerLeft = window.__offerLeft && window.__offerLeft();
+    offerNote.dataset.on = offerLeft ? "1" : "";
+    offerNote.textContent = offerLeft
+      ? t("summaryOffer").replace("{time}", offerLeft) : "";
+    document.getElementById("copyBtn").dataset.msg = msg;
+  }
+  function gFinish(animate){
+    gDone = true; gBusy = false;
+    speech.innerHTML = t("speechStep3");
+    var show = function(){
+      gBubble(gSummaryIntroText(), "bot");
+      if(animate) gConfetti();
+      buildSummary();
+      gControls.classList.add("hidden");
+      gSummary.classList.remove("hidden");
+      gProgress(); gScroll();
+    };
+    if(animate){ gBusy = true; gTyping(function(){ gBusy = false; show(); }); }
+    else show();
+  }
+  /* Rebuild the whole transcript instantly (Back / language switch). */
+  function renderGuidedInstant(){
+    if(!gStarted) return;
+    gGen++; gBusy = false;
+    gLog.innerHTML = "";
+    gSummary.classList.add("hidden");
+    gControls.classList.remove("hidden");
+    gBubble(t("gIntro"), "bot");
+    gTrail.forEach(function(entry){
+      var step = gSteps.find(function(s){ return s.id === entry.stepId; });
+      gBubble(t(step.q), "bot");
+      gBubble(entry.skipped ? t("gSkip")
+        : (entry.displayKey ? t(entry.displayKey) : entry.displayText),
+        "user", entry.skipped ? "skipped" : "");
+      var react = gReactText(entry);
+      if(react) gBubble(react, "bot");
+    });
+    if(gDone){
+      gBubble(gSummaryIntroText(), "bot");
+      buildSummary();
+      gControls.classList.add("hidden");
+      gSummary.classList.remove("hidden");
+      gProgress(); gScroll();
+    } else {
+      gAsk(false);
+    }
+  }
+  function startGuided(presetGoal){
+    gGen++; gStarted = true; gDone = false; gBusy = false;
+    gIdx = 0; gAnswers = {}; gTrail = []; selected = null;
+    gLog.innerHTML = "";
+    gSummary.classList.add("hidden");
+    gControls.classList.remove("hidden");
+    speech.innerHTML = t("speechDefault");
+    gBubble(t("gIntro"), "bot");
+    gProgress();
+    if(presetGoal){
+      var opt = gSteps[0].options.find(function(o){ return o.en === presetGoal; });
+      if(opt){
+        gBusy = true;
+        gTyping(function(){
+          gBusy = false;
+          gBubble(t(gSteps[0].q), "bot");
+          setTimeout(function(){ gAnswer(opt); }, reduced ? 60 : 350);
+        });
+        return;
+      }
+    }
+    gAsk(true);
+  }
+  document.getElementById("restartBtn").addEventListener("click", function(){
+    startGuided(null);
+  });
+  document.getElementById("copyBtn").addEventListener("click", function(){
+    var btn = this, msg = btn.dataset.msg || "";
+    function done(){ btn.textContent = t("copied"); setTimeout(function(){ btn.textContent = t("copyBtn"); }, 2200); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(msg).then(done).catch(function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = msg; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); done(); }catch(e){}
+      ta.remove();
+    }
+  });
+
   var modalEl = document.querySelector(".modal"),
       modalMain = document.querySelector(".modal-main");
   function scrollDialogTop(){
     if(modalMain) modalMain.scrollTop = 0;
     if(modalEl) modalEl.scrollTop = 0;
-    var guided = document.getElementById("motiGuided");
-    if(guided) guided.scrollTop = 0;
+    gScroll();
   }
   function showPanel(which){
     var ask = which === "ask";
@@ -1042,21 +1550,13 @@ var I18N = {
       b.classList.toggle("on", pair[1]);
       b.setAttribute("aria-selected", pair[1]);
     });
-    scrollDialogTop();
-    if(ask) document.getElementById("chatInput").focus();
+    if(ask){
+      scrollDialogTop();
+      document.getElementById("chatInput").focus();
+    } else gScroll();
   }
   document.getElementById("tabGuided").addEventListener("click", function(){ showPanel("guided"); });
   document.getElementById("tabAsk").addEventListener("click", function(){ showPanel("ask"); });
-  var currentStep = 1;
-  function showStep(n){
-    currentStep = n;
-    scrollDialogTop();
-    [1,2,3].forEach(function(i){
-      document.getElementById("motiStep"+i).classList.toggle("hidden", i !== n);
-    });
-    if(n === 2) speech.innerHTML = t("speechStep2");
-    if(n === 3) speech.innerHTML = t("speechStep3");
-  }
   /* keyboard-safe dialog height on phones: track visual viewport */
   function syncVvh(){
     var h = (window.visualViewport && window.visualViewport.height) || window.innerHeight;
@@ -1071,17 +1571,21 @@ var I18N = {
   window.addEventListener("orientationchange", syncVvh);
   function openMoti(goal){
     lastFocus = document.activeElement;
-    if(goal) selectGoal(goal);
     showPanel("guided");
-    showStep(1);
     overlay.classList.add("open");
+    document.body.classList.add("moti-open");
+    hideTeaser();
     overlay.setAttribute("aria-hidden","false");
     document.body.style.overflow = "hidden";
     document.documentElement.style.overflow = "hidden";
+    if(goal) startGuided(goal);
+    else if(!gStarted) startGuided(null);
+    else gScroll();
     document.getElementById("modalClose").focus();
   }
   function closeMoti(){
     overlay.classList.remove("open");
+    document.body.classList.remove("moti-open");
     overlay.setAttribute("aria-hidden","true");
     document.body.style.overflow = "";
     document.documentElement.style.overflow = "";
@@ -1097,59 +1601,7 @@ var I18N = {
   document.addEventListener("keydown", function(e){
     if(e.key === "Escape"){ closeMoti(); setMenu(false); }
   });
-  toStep2.addEventListener("click", function(){ showStep(2); });
-  document.getElementById("backStep1").addEventListener("click", function(){ showStep(1); });
-  document.getElementById("toStep3").addEventListener("click", function(){
-    var note = document.getElementById("motiNote").value.trim();
-    function q(id){ return document.getElementById(id).value.trim(); }
-    var answers = [];
-    if(q("qExperience")) answers.push("Experience: " + q("qExperience"));
-    if(q("qDays")) answers.push("Training days: " + q("qDays") + " per week");
-    if(q("qEquipment")) answers.push("Equipment: " + q("qEquipment"));
-    if(q("qTimeline")) answers.push("Timeline: " + q("qTimeline"));
-    if(q("qLimitations")) answers.push("Limitations: " + q("qLimitations"));
-    if(q("qName")) answers.push("Name: " + q("qName"));
-    if(q("qContact")) answers.push("Preferred contact: " + q("qContact"));
-    var goalObj = goals.find(function(g){ return g.t === selected; });
-    var phrase = goalObj ? goalObj.p : selected.toLowerCase();
-    var lines = answers.concat(note ? [note] : []);
-    var msg = "Hi Dahlia! I would like to " + phrase + "." +
-      (lines.length ? "\n" + lines.join("\n") : "") +
-      "\nI would love to talk about whether coaching together is the right fit.";
-    document.getElementById("summaryText").innerHTML =
-      "Hi Dahlia! I would like to <span class=\"serif-i\">" + esc(phrase) + "</span>." +
-      lines.map(function(l){ return "<br>" + esc(l); }).join("");
-    var offerNote = document.getElementById("summaryOffer");
-    var offerLeft = window.__offerLeft && window.__offerLeft();
-    offerNote.dataset.on = offerLeft ? "1" : "";
-    offerNote.textContent = offerLeft ? t("summaryOffer").replace("{time}", offerLeft) : "";
-    document.getElementById("copyBtn").dataset.msg = msg;
-    showStep(3);
-  });
-  document.getElementById("restartBtn").addEventListener("click", function(){
-    selected = null; toStep2.disabled = true;
-    document.getElementById("motiNote").value = ""; ["qExperience","qDays","qEquipment","qTimeline","qLimitations","qName","qContact"].forEach(function(id){ document.getElementById(id).value=""; });
-    optsBox.querySelectorAll(".opt").forEach(function(o){
-      o.classList.remove("sel"); o.setAttribute("aria-checked","false");
-    });
-    speech.innerHTML = t("speechDefault");
-    var on2 = document.getElementById("summaryOffer");
-    on2.dataset.on = ""; on2.textContent = "";
-    showStep(1);
-  });
-  document.getElementById("copyBtn").addEventListener("click", function(){
-    var btn = this, msg = btn.dataset.msg || "";
-    function done(){ btn.textContent = t("copied"); setTimeout(function(){ btn.textContent = t("copyBtn"); }, 2200); }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(msg).then(done).catch(function(){ fallback(); });
-    } else fallback();
-    function fallback(){
-      var ta = document.createElement("textarea");
-      ta.value = msg; document.body.appendChild(ta); ta.select();
-      try{ document.execCommand("copy"); done(); }catch(e){}
-      ta.remove();
-    }
-  });
+
 
   /* ---------- theme toggle ---------- */
   var themeBtn = document.getElementById("themeToggle");
@@ -1205,6 +1657,16 @@ var I18N = {
   function esc(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
   function bubble(text, who){
     var d = document.createElement("div"); d.className = "bubble " + who; d.textContent = text;
+    if(who === "bot"){
+      var row = document.createElement("div"); row.className = "bubble-row";
+      var img = document.createElement("img");
+      img.className = "bubble-ava"; img.src = "images/moti.jpg";
+      img.alt = ""; img.setAttribute("aria-hidden","true");
+      row.appendChild(img); row.appendChild(d);
+      chatLog.appendChild(row);
+      chatLog.scrollTop = chatLog.scrollHeight;
+      return row;
+    }
     chatLog.appendChild(d);
     chatLog.scrollTop = chatLog.scrollHeight;
     return d;
@@ -1245,11 +1707,41 @@ var I18N = {
     } else open();
   });
 
+  /* ---------- MOTI teaser bubble (once per session) ---------- */
+  var teaser = document.getElementById("motiTeaser");
+  function hideTeaser(){ if(teaser) teaser.classList.add("hidden"); document.body.classList.remove("teaser-on"); }
+  function markTeaserSeen(){
+    try{ sessionStorage.setItem("coach_teaser_seen","1"); }catch(e){}
+  }
+  if(teaser){
+    var teaserSeen = false;
+    try{ teaserSeen = sessionStorage.getItem("coach_teaser_seen") === "1"; }catch(e){}
+    if(!teaserSeen){
+      setTimeout(function(){
+        if(!document.body.classList.contains("moti-open")){
+          teaser.classList.remove("hidden");
+          document.body.classList.add("teaser-on");
+          markTeaserSeen();
+        }
+      }, 6000);
+    }
+    document.getElementById("teaserClose").addEventListener("click", function(e){
+      e.stopPropagation(); hideTeaser(); markTeaserSeen();
+    });
+    teaser.addEventListener("click", function(){
+      hideTeaser(); markTeaserSeen(); openMoti(null);
+    });
+    teaser.addEventListener("keydown", function(e){
+      if(e.key === "Enter" || e.key === " "){
+        e.preventDefault(); hideTeaser(); markTeaserSeen(); openMoti(null);
+      }
+    });
+  }
+
   /* ---------- language switcher ---------- */
   rerenderDynamic = function(){
     renderMarquee();
     showPath(currentPath);
-    renderGoals();
     paintTheme();
     burger.setAttribute("aria-label",
       menu.classList.contains("open") ? t("menuClose") : t("menuOpen"));
@@ -1257,13 +1749,8 @@ var I18N = {
       offerExpired ? t("offerExpired") : t("offerText");
     document.getElementById("copyBtn").textContent = t("copyBtn");
     document.getElementById("snapBtn").textContent = t("snapBtn");
-    if(currentStep === 2) speech.innerHTML = t("speechStep2");
-    else if(currentStep === 3) speech.innerHTML = t("speechStep3");
-    else if(selected){
-      var gi = goals.findIndex(function(g){ return g.t === selected; });
-      speech.innerHTML = t("speechSelected").replace("{goal}",
-        gi >= 0 ? t("goal"+(gi+1)+"t") : selected);
-    } else speech.innerHTML = t("speechDefault");
+    speech.innerHTML = gDone ? t("speechStep3") : t("speechDefault");
+    renderGuidedInstant();
   };
   document.querySelectorAll(".lang-switch button").forEach(function(b){
     b.addEventListener("click", function(){ applyLang(b.dataset.lang); });
