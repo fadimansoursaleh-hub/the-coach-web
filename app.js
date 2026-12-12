@@ -7,15 +7,880 @@ var CONFIG = {
   offerLabel: "A special welcome offer for new clients — ask Dahlia for today's details."
 };
 
+/* ===== I18N (en default; es/fr/pt) ===== */
+var I18N = {
+ "en": {
+  "docTitle": "THE / COACH — Personal Training",
+  "metaDesc": "Coaching that meets you where you are, then helps you move toward the strongest version of yourself.",
+  "brandTag": "PERSONAL TRAINING",
+  "brandAria": "THE COACH — home",
+  "primaryAria": "Primary",
+  "menuAria": "Menu",
+  "navAbout": "About",
+  "navTraining": "Training",
+  "navMethod": "Method",
+  "navStories": "Stories",
+  "navContact": "Contact",
+  "letsTalk": "Let’s talk",
+  "themeDark": "Switch to dark mode",
+  "themeLight": "Switch to light mode",
+  "langAria": "Language",
+  "menuOpen": "Open menu",
+  "menuClose": "Close menu",
+  "heroEyebrow": "Personal training · One-on-one & online",
+  "heroTitle": "Stronger<span class='l2'>starts here<span class='dot'>.</span></span>",
+  "heroSub": "Coaching that meets you where you are, then helps you move toward the strongest version of yourself.",
+  "startJourney": "Start your journey <span class='arr'>→</span>",
+  "seeHow": "See how it works",
+  "meta1t": "One-on-one",
+  "meta1s": "Every session shaped<br/>around you",
+  "meta2t": "Strength",
+  "meta2s": "Progress you can<br/>feel and measure",
+  "meta3t": "Online",
+  "meta3s": "Coaching that fits<br/>your life, anywhere",
+  "heroBadgeT": "Your pace. Your strong.",
+  "heroBadgeS": "No two paths look the same.",
+  "mq1": "Strength",
+  "mq2": "Confidence",
+  "mq3": "Routine",
+  "mq4": "Movement",
+  "mq5": "Your pace",
+  "mq6": "Your strong",
+  "altHero": "Coach standing in the gym holding a stopwatch, ready for a session",
+  "altAbout": "Close-up portrait of the coach smiling warmly in the gym",
+  "altCard1": "Coach having a one-on-one consultation session with a client in the gym",
+  "altCard2": "Athlete performing a kettlebell deadlift in a moody gym",
+  "altCard3": "Client following an online coaching session on a laptop at home",
+  "altMethod": "Athlete training with battle ropes in a dark gym",
+  "altStories": "Coach discussing training goals with a client during a session",
+  "spinText": "Your goals · Your pace · Your strong · ",
+  "aboutEyebrow": "About the coach",
+  "aboutH": "Strength looks<br/>different on <span class='serif-i'>everyone.</span>",
+  "aboutP1": "Whatever brings you here — a goal you have carried for years, a routine that slipped, or simply the feeling that it is time — the work starts with <b>where you actually are</b>, not where a programme assumes you should be.",
+  "aboutP2": "Your experience, your schedule and your life all shape the plan. Training is built to fit around them, then adjusted as you grow stronger, steadier and more confident in how you move.",
+  "prin1t": "Meet you where you are",
+  "prin1s": "Starting point first",
+  "prin2t": "Build at your pace",
+  "prin2s": "Progress, not pressure",
+  "prin3t": "Define strong your way",
+  "prin3s": "Your goal, your terms",
+  "aboutSign": "“Your goals, your pace.<br/>Your own definition of <em>strong.</em>”",
+  "trainH": "Considered coaching.<br/><span class='serif-i'>Made personal.</span>",
+  "trainIntro": "Three ways to work together — each one shaped around your goals, your experience and the life your training has to fit into.",
+  "card1num": "01 / IN PERSON",
+  "card1h": "One-on-one <span class='serif-i'>training</span>",
+  "card1p": "Sessions built entirely around you — your movement, your energy on the day, and the next small step toward your goal. Full attention, honest feedback, nothing generic.",
+  "c1a": "Personal plan",
+  "c1b": "Technique coaching",
+  "c1c": "Your pace",
+  "askAbout": "Ask about this <span class='arr'>→</span>",
+  "card2num": "02 / STRENGTH",
+  "card2h": "Strength <span class='serif-i'>training</span>",
+  "card2p": "Progressive, considered strength work that builds capability you can feel everywhere — in the gym, at work, and in everyday life. Stronger, step by step.",
+  "c2a": "Progressive load",
+  "c2b": "Movement quality",
+  "c2c": "Confidence",
+  "card3num": "03 / ONLINE",
+  "card3h": "Online <span class='serif-i'>coaching</span>",
+  "card3p": "The same personal approach, wherever you are. A plan that travels with you, check-ins that keep you honest, and guidance that adapts as life changes.",
+  "c3a": "Train anywhere",
+  "c3b": "Regular check-ins",
+  "c3c": "Flexible",
+  "methodCaption": "A practice that<br/><span class='serif-i'>grows with you.</span>",
+  "methodEyebrow": "The method",
+  "methodH": "Progress with<br/><span class='serif-i'>a purpose.</span>",
+  "methodIntro": "No random workouts, no chasing exhaustion for its own sake. A simple cycle that repeats as you grow — tap each step to see how it works.",
+  "step1t": "Understand",
+  "step1p": "We start with a real conversation: your goals, your history, what has worked before and what has not. Your starting point is the plan’s foundation.",
+  "step2t": "Build",
+  "step2p": "Training is built around your life — the time you have, the equipment you can reach, the energy you bring. A plan you can actually keep.",
+  "step3t": "Progress",
+  "step3p": "As you adapt, the work evolves with you — a little more load, a little more skill, a little more confidence. Progress you can point to.",
+  "step4t": "Refine",
+  "step4p": "Goals change, life changes. We review, adjust and refine — so the practice keeps fitting the person you are becoming.",
+  "storiesFig": "<b>Every path is personal</b> Wherever you are starting from, there is a way forward that fits you.",
+  "storiesH": "No two paths<br/>look the <span class='serif-i'>same.</span>",
+  "storiesP": "Some people arrive ready to chase a big goal. Others just want to move without second-guessing themselves. The coaching adapts — pick the starting point that sounds most like you.",
+  "pathsAria": "Starting points",
+  "pathBtn1": "Starting out",
+  "pathBtn2": "Coming back",
+  "pathBtn3": "Levelling up",
+  "path1t": "Starting <span class='serif-i'>out</span>",
+  "path1p": "New to training, or the gym has never quite felt like your place. We begin with the fundamentals, build confidence in every movement, and let momentum do the rest — no experience needed, no judgement, ever.",
+  "path2t": "Coming <span class='serif-i'>back</span>",
+  "path2p": "Life got busy and the routine slipped — it happens to everyone. We rebuild steadily from where you are now, not where you left off, so progress feels encouraging instead of punishing.",
+  "path3t": "Levelling <span class='serif-i'>up</span>",
+  "path3p": "Already training but plateaued, or chasing a specific goal. Considered programming, honest feedback and small refinements that compound into strength you can measure.",
+  "ctaH": "Make room for<br/><span class='serif-i'>your strength.</span>",
+  "ctaP": "It starts with one honest conversation about where you are and where you would like to be. No pressure, no obligation.",
+  "ctaBtn": "Let’s start a conversation <span class='arr'>→</span>",
+  "faqEyebrow": "Questions",
+  "faqH": "Before we<br/><span class='serif-i'>get started.</span>",
+  "faqIntro": "The things people usually ask first. Anything else on your mind? MOTI can help you shape your first message.",
+  "talkMoti": "Talk to MOTI",
+  "talkMotiArr": "Talk to MOTI <span class='arr'>→</span>",
+  "faq1q": "Who is personal training for?",
+  "faq1a": "Anyone who wants guidance that fits them personally — whether you are brand new to training, returning after a break, or working toward a specific goal. The coaching meets you where you are.",
+  "faq2q": "Do I need previous gym experience?",
+  "faq2a": "Not at all. Many people start with no gym background. We begin with the fundamentals, build confidence in how you move, and progress at a pace that feels right for you.",
+  "faq3q": "Do you offer online coaching?",
+  "faq3a": "Yes. Online coaching brings the same personal approach to wherever you train — a plan built around your life, with regular check-ins and adjustments as you progress.",
+  "faq4q": "How do I get started?",
+  "faq4a": "With a conversation. Tell MOTI what you would like more room for, and use that as the start of your first message — or reach out through the contact details below once they are published.",
+  "faq5q": "Where are sessions held?",
+  "faq5a": "Session locations are confirmed directly with the coach when you get in touch, alongside the option of training online from anywhere.",
+  "contactH": "Your goals deserve<br/><span class='serif-i'>a real conversation.</span>",
+  "contactP": "No forms that disappear into the void, no pressure to commit. Just a conversation about what you want, what is realistic, and whether coaching together is the right fit.",
+  "prepareMsg": "Prepare my first message <span class='arr'>→</span>",
+  "detailsHead": "The details",
+  "fastestReply": "Fastest reply",
+  "detailsPending": "Coach details pending",
+  "detailsNote": "<b>Message Dahlia on Snapchat: @pricilladegrant.</b> MOTI can help you draft your first message so it is ready to copy and paste into Snapchat.",
+  "footBrandP": "Personal training that meets you where you are — and helps you move toward the strongest version of yourself.",
+  "footExplore": "Explore",
+  "footStart": "Start",
+  "backTop": "Back to top ↑",
+  "footCopy": "THE / COACH — Personal Training",
+  "footTagline": "Your goals · Your pace · Your strong",
+  "offerAria": "Welcome offer",
+  "offerDismissAria": "Dismiss offer",
+  "offerEyebrow": "Welcome offer",
+  "offerText": "A special welcome offer for new clients — ask Dahlia for today's details.",
+  "offerExpired": "This welcome offer window has ended — message Dahlia on Snapchat and ask about current offers.",
+  "offerClaim": "Claim your offer <span class='arr'>→</span>",
+  "speechDefault": "Hi, I’m <b>MOTI</b> — I help you find the words for your first message to the coach. It takes less than a minute.",
+  "speechSelected": "<b>“{goal}”</b> — a great place to start. Add anything else you would like the coach to know, or skip straight ahead.",
+  "speechStep2": "Almost there. A line or two helps the coach understand your world — but <b>only if you feel like it</b>.",
+  "speechStep3": "That is your starting point, ready to send. <b>Stronger starts here</b> — whenever you are ready.",
+  "motiStart": "Start here",
+  "motiTitle": "What would you like<br/><span class='serif-i'>more room for?</span>",
+  "motiSub": "Pick the one that feels closest. There is no wrong answer — it simply gives the conversation a starting point.",
+  "goalAria": "Your goal",
+  "goal1t": "Build strength",
+  "goal1s": "Feel capable, in and out of the gym",
+  "goal2t": "Move with more confidence",
+  "goal2s": "Trust your body in everyday movement",
+  "goal3t": "Find a steadier routine",
+  "goal3s": "Training that fits your real life",
+  "goal4t": "Improve everyday movement",
+  "goal4s": "Energy, posture and ease, day to day",
+  "goal5t": "Explore personal coaching",
+  "goal5s": "Not sure yet — and that is fine",
+  "askEyebrow": "Or ask MOTI anything",
+  "chatPh": "Ask about online coaching…",
+  "askMotiAria": "Ask MOTI",
+  "askBtn": "Ask",
+  "chatNote": "Live chat replies are generated by Google Gemini when switched on. Please don't share sensitive health details.",
+  "typing": "MOTI is typing…",
+  "chatFallback": "Live chat isn't switched on just yet — but the guided steps work beautifully. Pick a goal above and I'll prepare your first message to Dahlia.",
+  "continueBtn": "Continue <span class='arr'>→</span>",
+  "step2Eyebrow": "One more thing",
+  "step2Title": "Anything the coach<br/><span class='serif-i'>should know?</span>",
+  "step2Sub": "Optional — a sentence or two about your experience, your schedule, or what has held you back before.",
+  "qExp": "Experience",
+  "qDays": "Days per week",
+  "qEquip": "Equipment",
+  "qTimeline": "Timeline",
+  "qLimit": "Limitations or injuries (optional)",
+  "qName": "Your name (optional)",
+  "qContact": "Preferred contact (optional)",
+  "selectPh": "Select…",
+  "optExp1": "Complete beginner",
+  "optExp2": "Some experience",
+  "optExp3": "Training regularly",
+  "optExp4": "Returning after a break",
+  "optDays1": "2 days",
+  "optDays2": "3 days",
+  "optDays3": "4 days",
+  "optDays4": "5+ days",
+  "optNotSure": "Not sure yet",
+  "optEquip1": "Full gym",
+  "optEquip2": "Dumbbells at home",
+  "optEquip3": "Bodyweight only",
+  "optTime1": "Start as soon as possible",
+  "optTime2": "Within a month",
+  "optTime3": "Just exploring",
+  "limitPh": "Prefer not to say is fine",
+  "contactPh": "Snapchat, Instagram, email…",
+  "notePh": "e.g. I trained a few years ago and want to get back into a routine that fits around work…",
+  "seeStart": "See my starting point <span class='arr'>→</span>",
+  "backBtn": "Back",
+  "step3Eyebrow": "Your starting point",
+  "step3Title": "Ready when<br/><span class='serif-i'>you are.</span>",
+  "summaryEyebrow": "Your first message",
+  "summaryNote": "Your message stays in English so Dahlia can read it.",
+  "snapExplain": "Send it to Dahlia on Snapchat <b>@pricilladegrant</b>. Snapchat doesn't support pre-filled messages, so we'll copy your message first — just paste it there.",
+  "snapBtn": "Copy & open Snapchat",
+  "snapCopied": "Copied — paste it in Snapchat ✓",
+  "copyBtn": "Copy my message",
+  "copied": "Copied ✓",
+  "restartBtn": "Start again",
+  "closeAria": "Close"
+ },
+ "es": {
+  "docTitle": "THE / COACH — Entrenamiento personal",
+  "metaDesc": "Un coaching que te encuentra donde estás y te ayuda a avanzar hacia tu versión más fuerte.",
+  "brandTag": "ENTRENAMIENTO PERSONAL",
+  "brandAria": "THE COACH — inicio",
+  "primaryAria": "Principal",
+  "menuAria": "Menú",
+  "navAbout": "Acerca de",
+  "navTraining": "Entrenamiento",
+  "navMethod": "Método",
+  "navStories": "Historias",
+  "navContact": "Contacto",
+  "letsTalk": "Hablemos",
+  "themeDark": "Cambiar a modo oscuro",
+  "themeLight": "Cambiar a modo claro",
+  "langAria": "Idioma",
+  "menuOpen": "Abrir menú",
+  "menuClose": "Cerrar menú",
+  "heroEyebrow": "Entrenamiento personal · Individual y en línea",
+  "heroTitle": "Más fuerte<span class='l2'>empieza aquí<span class='dot'>.</span></span>",
+  "heroSub": "Un coaching que te encuentra donde estás y te ayuda a avanzar hacia tu versión más fuerte.",
+  "startJourney": "Empieza tu camino <span class='arr'>→</span>",
+  "seeHow": "Mira cómo funciona",
+  "meta1t": "Individual",
+  "meta1s": "Cada sesión diseñada<br/>para ti",
+  "meta2t": "Fuerza",
+  "meta2s": "Un progreso que puedes<br/>sentir y medir",
+  "meta3t": "En línea",
+  "meta3s": "Un coaching que se adapta<br/>a tu vida, estés donde estés",
+  "heroBadgeT": "Tu ritmo. Tu fuerza.",
+  "heroBadgeS": "Ningún camino es igual a otro.",
+  "mq1": "Fuerza",
+  "mq2": "Confianza",
+  "mq3": "Rutina",
+  "mq4": "Movimiento",
+  "mq5": "Tu ritmo",
+  "mq6": "Tu fuerza",
+  "altHero": "Entrenadora de pie en el gimnasio con un cronómetro, lista para una sesión",
+  "altAbout": "Retrato en primer plano de la entrenadora sonriendo en el gimnasio",
+  "altCard1": "Entrenadora en una sesión individual de consulta con una clienta en el gimnasio",
+  "altCard2": "Atleta haciendo peso muerto con kettlebell en un gimnasio con ambiente oscuro",
+  "altCard3": "Clienta siguiendo una sesión de coaching en línea en su laptop en casa",
+  "altMethod": "Atleta entrenando con cuerdas de batalla en un gimnasio oscuro",
+  "altStories": "Entrenadora conversando sobre metas de entrenamiento con una clienta durante una sesión",
+  "spinText": "Tus metas · Tu ritmo · Tu fuerza · ",
+  "aboutEyebrow": "Acerca de la entrenadora",
+  "aboutH": "La fuerza se ve<br/>distinta en <span class='serif-i'>cada persona.</span>",
+  "aboutP1": "Sea lo que sea que te traiga aquí — una meta que llevas años cargando, una rutina que se perdió o simplemente la sensación de que ya es hora — el trabajo empieza <b>donde realmente estás</b>, no donde un programa supone que deberías estar.",
+  "aboutP2": "Tu experiencia, tu horario y tu vida dan forma al plan. El entrenamiento se construye para encajar con ellos y se ajusta a medida que te vuelves más fuerte, más constante y con más confianza en cómo te mueves.",
+  "prin1t": "Encontrarte donde estás",
+  "prin1s": "Primero, tu punto de partida",
+  "prin2t": "Avanzar a tu ritmo",
+  "prin2s": "Progreso, no presión",
+  "prin3t": "Define la fuerza a tu manera",
+  "prin3s": "Tu meta, tus términos",
+  "aboutSign": "«Tus metas, tu ritmo.<br/>Tu propia definición de <em>fuerte.</em>»",
+  "trainH": "Un coaching pensado.<br/><span class='serif-i'>Hecho personal.</span>",
+  "trainIntro": "Tres formas de trabajar juntos, cada una diseñada según tus metas, tu experiencia y la vida en la que tu entrenamiento debe encajar.",
+  "card1num": "01 / PRESENCIAL",
+  "card1h": "Entrenamiento <span class='serif-i'>individual</span>",
+  "card1p": "Sesiones construidas totalmente para ti: tu movimiento, tu energía del día y el siguiente paso pequeño hacia tu meta. Atención completa, comentarios honestos, nada genérico.",
+  "c1a": "Plan personal",
+  "c1b": "Coaching de técnica",
+  "c1c": "Tu ritmo",
+  "askAbout": "Pregunta por esto <span class='arr'>→</span>",
+  "card2num": "02 / FUERZA",
+  "card2h": "Entrenamiento de <span class='serif-i'>fuerza</span>",
+  "card2p": "Un trabajo de fuerza progresivo y bien pensado que construye una capacidad que sientes en todas partes: en el gimnasio, en el trabajo y en la vida diaria. Más fuerte, paso a paso.",
+  "c2a": "Carga progresiva",
+  "c2b": "Calidad de movimiento",
+  "c2c": "Confianza",
+  "card3num": "03 / EN LÍNEA",
+  "card3h": "Coaching <span class='serif-i'>en línea</span>",
+  "card3p": "El mismo enfoque personal, estés donde estés. Un plan que viaja contigo, seguimientos que te mantienen honesto y una guía que se adapta cuando la vida cambia.",
+  "c3a": "Entrena donde sea",
+  "c3b": "Seguimientos regulares",
+  "c3c": "Flexible",
+  "methodCaption": "Una práctica que<br/><span class='serif-i'>crece contigo.</span>",
+  "methodEyebrow": "El método",
+  "methodH": "Progreso con<br/><span class='serif-i'>un propósito.</span>",
+  "methodIntro": "Nada de entrenamientos al azar ni de buscar el agotamiento por sí mismo. Un ciclo simple que se repite a medida que creces: toca cada paso para ver cómo funciona.",
+  "step1t": "Entender",
+  "step1p": "Empezamos con una conversación real: tus metas, tu historial, lo que ha funcionado antes y lo que no. Tu punto de partida es la base del plan.",
+  "step2t": "Construir",
+  "step2p": "El entrenamiento se construye alrededor de tu vida: el tiempo que tienes, el equipo al que puedes acceder, la energía que traes. Un plan que realmente puedes mantener.",
+  "step3t": "Progresar",
+  "step3p": "A medida que te adaptas, el trabajo evoluciona contigo: un poco más de carga, un poco más de técnica, un poco más de confianza. Un progreso que puedes señalar.",
+  "step4t": "Refinar",
+  "step4p": "Las metas cambian, la vida cambia. Revisamos, ajustamos y refinamos, para que la práctica siga encajando con la persona en la que te estás convirtiendo.",
+  "storiesFig": "<b>Cada camino es personal</b> Empieces donde empieces, hay una forma de avanzar que encaja contigo.",
+  "storiesH": "Ningún camino<br/>se ve <span class='serif-i'>igual.</span>",
+  "storiesP": "Algunas personas llegan listas para perseguir una gran meta. Otras solo quieren moverse sin dudar de sí mismas. El coaching se adapta: elige el punto de partida que más se parece a ti.",
+  "pathsAria": "Puntos de partida",
+  "pathBtn1": "Empezando",
+  "pathBtn2": "Volviendo",
+  "pathBtn3": "Subiendo de nivel",
+  "path1t": "<span class='serif-i'>Empezando</span>",
+  "path1p": "Nuevo en el entrenamiento, o el gimnasio nunca se ha sentido como tu lugar. Empezamos con lo básico, construimos confianza en cada movimiento y dejamos que el impulso haga el resto: sin experiencia necesaria y sin juicios, nunca.",
+  "path2t": "<span class='serif-i'>Volviendo</span>",
+  "path2p": "La vida se complicó y la rutina se perdió: le pasa a todo el mundo. Reconstruimos con constancia desde donde estás ahora, no desde donde lo dejaste, para que el progreso se sienta motivador y no un castigo.",
+  "path3t": "Subiendo de <span class='serif-i'>nivel</span>",
+  "path3p": "Ya entrenas pero estás estancado, o persigues una meta específica. Una programación bien pensada, comentarios honestos y pequeños ajustes que se acumulan en una fuerza que puedes medir.",
+  "ctaH": "Haz espacio para<br/><span class='serif-i'>tu fuerza.</span>",
+  "ctaP": "Empieza con una conversación honesta sobre dónde estás y dónde te gustaría estar. Sin presión, sin compromiso.",
+  "ctaBtn": "Empecemos una conversación <span class='arr'>→</span>",
+  "faqEyebrow": "Preguntas",
+  "faqH": "Antes de<br/><span class='serif-i'>empezar.</span>",
+  "faqIntro": "Lo que la gente suele preguntar primero. ¿Algo más en mente? MOTI puede ayudarte a dar forma a tu primer mensaje.",
+  "talkMoti": "Habla con MOTI",
+  "talkMotiArr": "Habla con MOTI <span class='arr'>→</span>",
+  "faq1q": "¿Para quién es el entrenamiento personal?",
+  "faq1a": "Para cualquiera que quiera una guía que se adapte a él personalmente, ya sea nuevo en el entrenamiento, regresando después de una pausa o trabajando hacia una meta específica. El coaching te encuentra donde estás.",
+  "faq2q": "¿Necesito experiencia previa en el gimnasio?",
+  "faq2a": "Para nada. Muchas personas empiezan sin experiencia en el gimnasio. Empezamos con lo básico, construimos confianza en cómo te mueves y avanzamos a un ritmo que se siente bien para ti.",
+  "faq3q": "¿Ofreces coaching en línea?",
+  "faq3a": "Sí. El coaching en línea lleva el mismo enfoque personal a donde sea que entrenes: un plan construido alrededor de tu vida, con seguimientos regulares y ajustes a medida que avanzas.",
+  "faq4q": "¿Cómo empiezo?",
+  "faq4a": "Con una conversación. Dile a MOTI para qué te gustaría hacer más espacio y úsalo como inicio de tu primer mensaje, o contáctanos a través de los datos de contacto siguientes una vez publicados.",
+  "faq5q": "¿Dónde se realizan las sesiones?",
+  "faq5a": "Los lugares de las sesiones se confirman directamente con la entrenadora cuando te pongas en contacto, junto con la opción de entrenar en línea desde cualquier lugar.",
+  "contactH": "Tus metas merecen<br/><span class='serif-i'>una conversación real.</span>",
+  "contactP": "Nada de formularios que desaparecen en el vacío ni presión para comprometerte. Solo una conversación sobre lo que quieres, lo que es realista y si entrenar juntos es la opción adecuada.",
+  "prepareMsg": "Preparar mi primer mensaje <span class='arr'>→</span>",
+  "detailsHead": "Los detalles",
+  "fastestReply": "Respuesta más rápida",
+  "detailsPending": "Datos de la entrenadora pendientes",
+  "detailsNote": "<b>Escríbele a Dahlia en Snapchat: @pricilladegrant.</b> MOTI puede ayudarte a redactar tu primer mensaje para que esté listo para copiar y pegar en Snapchat.",
+  "footBrandP": "Entrenamiento personal que te encuentra donde estás y te ayuda a avanzar hacia tu versión más fuerte.",
+  "footExplore": "Explorar",
+  "footStart": "Empezar",
+  "backTop": "Volver arriba ↑",
+  "footCopy": "THE / COACH — Entrenamiento personal",
+  "footTagline": "Tus metas · Tu ritmo · Tu fuerza",
+  "offerAria": "Oferta de bienvenida",
+  "offerDismissAria": "Cerrar oferta",
+  "offerEyebrow": "Oferta de bienvenida",
+  "offerText": "Una oferta especial de bienvenida para nuevos clientes: pregúntale a Dahlia por los detalles de hoy.",
+  "offerExpired": "Esta ventana de oferta de bienvenida ha terminado: escríbele a Dahlia en Snapchat y pregúntale por las ofertas actuales.",
+  "offerClaim": "Reclama tu oferta <span class='arr'>→</span>",
+  "speechDefault": "Hola, soy <b>MOTI</b>: te ayudo a encontrar las palabras para tu primer mensaje a la entrenadora. Toma menos de un minuto.",
+  "speechSelected": "<b>«{goal}»</b>: un gran punto de partida. Agrega cualquier otra cosa que quieras que la entrenadora sepa, o sigue adelante.",
+  "speechStep2": "Casi listo. Una línea o dos ayuda a la entrenadora a entender tu mundo, pero <b>solo si te apetece</b>.",
+  "speechStep3": "Ese es tu punto de partida, listo para enviar. <b>Más fuerte empieza aquí</b>, cuando estés listo.",
+  "motiStart": "Empieza aquí",
+  "motiTitle": "¿Para qué te gustaría<br/><span class='serif-i'>hacer más espacio?</span>",
+  "motiSub": "Elige la opción que sientas más cercana. No hay respuesta incorrecta: simplemente le da un punto de partida a la conversación.",
+  "goalAria": "Tu meta",
+  "goal1t": "Ganar fuerza",
+  "goal1s": "Siéntete capaz, dentro y fuera del gimnasio",
+  "goal2t": "Moverme con más confianza",
+  "goal2s": "Confía en tu cuerpo en el movimiento diario",
+  "goal3t": "Encontrar una rutina más constante",
+  "goal3s": "Un entrenamiento que encaja con tu vida real",
+  "goal4t": "Mejorar el movimiento diario",
+  "goal4s": "Energía, postura y comodidad, día a día",
+  "goal5t": "Explorar el coaching personal",
+  "goal5s": "Aún no estoy seguro, y está bien",
+  "askEyebrow": "O pregúntale a MOTI lo que sea",
+  "chatPh": "Pregunta sobre el coaching en línea…",
+  "askMotiAria": "Preguntar a MOTI",
+  "askBtn": "Preguntar",
+  "chatNote": "Las respuestas del chat en vivo las genera Google Gemini cuando está activado. Por favor no compartas datos sensibles de salud.",
+  "typing": "MOTI está escribiendo…",
+  "chatFallback": "El chat en vivo aún no está activado, pero los pasos guiados funcionan de maravilla. Elige una meta arriba y prepararé tu primer mensaje para Dahlia.",
+  "continueBtn": "Continuar <span class='arr'>→</span>",
+  "step2Eyebrow": "Una cosa más",
+  "step2Title": "¿Algo que la entrenadora<br/><span class='serif-i'>debería saber?</span>",
+  "step2Sub": "Opcional: una o dos frases sobre tu experiencia, tu horario o lo que te ha frenado antes.",
+  "qExp": "Experiencia",
+  "qDays": "Días por semana",
+  "qEquip": "Equipo",
+  "qTimeline": "Plazo",
+  "qLimit": "Limitaciones o lesiones (opcional)",
+  "qName": "Tu nombre (opcional)",
+  "qContact": "Contacto preferido (opcional)",
+  "selectPh": "Selecciona…",
+  "optExp1": "Principiante total",
+  "optExp2": "Algo de experiencia",
+  "optExp3": "Entreno regularmente",
+  "optExp4": "Volviendo después de una pausa",
+  "optDays1": "2 días",
+  "optDays2": "3 días",
+  "optDays3": "4 días",
+  "optDays4": "5+ días",
+  "optNotSure": "Aún no lo sé",
+  "optEquip1": "Gimnasio completo",
+  "optEquip2": "Mancuernas en casa",
+  "optEquip3": "Solo peso corporal",
+  "optTime1": "Empezar lo antes posible",
+  "optTime2": "En un mes",
+  "optTime3": "Solo estoy explorando",
+  "limitPh": "Prefiero no decirlo también está bien",
+  "contactPh": "Snapchat, Instagram, correo…",
+  "notePh": "Ej.: entrené hace unos años y quiero volver a una rutina que encaje con mi trabajo…",
+  "seeStart": "Ver mi punto de partida <span class='arr'>→</span>",
+  "backBtn": "Atrás",
+  "step3Eyebrow": "Tu punto de partida",
+  "step3Title": "Listo cuando<br/><span class='serif-i'>tú lo estés.</span>",
+  "summaryEyebrow": "Tu primer mensaje",
+  "summaryNote": "Tu mensaje se queda en inglés para que Dahlia pueda leerlo.",
+  "snapExplain": "Envíalo a Dahlia en Snapchat <b>@pricilladegrant</b>. Snapchat no admite mensajes prellenados, así que primero copiaremos tu mensaje: solo pégalo allí.",
+  "snapBtn": "Copiar y abrir Snapchat",
+  "snapCopied": "Copiado: pégalo en Snapchat ✓",
+  "copyBtn": "Copiar mi mensaje",
+  "copied": "Copiado ✓",
+  "restartBtn": "Empezar de nuevo",
+  "closeAria": "Cerrar"
+ },
+ "fr": {
+  "docTitle": "THE / COACH — Entraînement personnel",
+  "metaDesc": "Un coaching qui vous rejoint là où vous êtes, puis vous aide à avancer vers la version la plus forte de vous-même.",
+  "brandTag": "ENTRAÎNEMENT PERSONNEL",
+  "brandAria": "THE COACH — accueil",
+  "primaryAria": "Principal",
+  "menuAria": "Menu",
+  "navAbout": "À propos",
+  "navTraining": "Entraînement",
+  "navMethod": "Méthode",
+  "navStories": "Parcours",
+  "navContact": "Contact",
+  "letsTalk": "Parlons-en",
+  "themeDark": "Passer en mode sombre",
+  "themeLight": "Passer en mode clair",
+  "langAria": "Langue",
+  "menuOpen": "Ouvrir le menu",
+  "menuClose": "Fermer le menu",
+  "heroEyebrow": "Entraînement personnel · Individuel et en ligne",
+  "heroTitle": "Plus fort<span class='l2'>commence ici<span class='dot'>.</span></span>",
+  "heroSub": "Un coaching qui vous rejoint là où vous êtes, puis vous aide à avancer vers la version la plus forte de vous-même.",
+  "startJourney": "Commencez votre parcours <span class='arr'>→</span>",
+  "seeHow": "Découvrez comment ça marche",
+  "meta1t": "Individuel",
+  "meta1s": "Chaque séance pensée<br/>autour de vous",
+  "meta2t": "Force",
+  "meta2s": "Des progrès que vous pouvez<br/>ressentir et mesurer",
+  "meta3t": "En ligne",
+  "meta3s": "Un coaching qui s'adapte<br/>à votre vie, partout",
+  "heroBadgeT": "Votre rythme. Votre force.",
+  "heroBadgeS": "Aucun parcours ne se ressemble.",
+  "mq1": "Force",
+  "mq2": "Confiance",
+  "mq3": "Routine",
+  "mq4": "Mouvement",
+  "mq5": "Votre rythme",
+  "mq6": "Votre force",
+  "altHero": "Coach debout dans la salle, chronomètre en main, prête pour une séance",
+  "altAbout": "Portrait rapproché de la coach souriant chaleureusement dans la salle",
+  "altCard1": "Coach en séance de consultation individuelle avec une cliente dans la salle",
+  "altCard2": "Athlète effectuant un soulevé de terre avec kettlebell dans une salle sombre",
+  "altCard3": "Cliente suivant une séance de coaching en ligne sur son ordinateur à la maison",
+  "altMethod": "Athlète s'entraînant avec des cordes ondulatoires dans une salle sombre",
+  "altStories": "Coach discutant des objectifs d'entraînement avec une cliente pendant une séance",
+  "spinText": "Vos objectifs · Votre rythme · Votre force · ",
+  "aboutEyebrow": "À propos de la coach",
+  "aboutH": "La force prend une forme<br/>différente chez <span class='serif-i'>chacun.</span>",
+  "aboutP1": "Quoi qui vous amène ici — un objectif que vous portez depuis des années, une routine qui a glissé, ou simplement le sentiment que c'est le moment — le travail commence <b>là où vous êtes vraiment</b>, pas là où un programme suppose que vous devriez être.",
+  "aboutP2": "Votre expérience, votre emploi du temps et votre vie façonnent le plan. L'entraînement est conçu pour s'y adapter, puis ajusté à mesure que vous devenez plus fort, plus régulier et plus confiant dans vos mouvements.",
+  "prin1t": "Vous rejoindre là où vous êtes",
+  "prin1s": "Le point de départ d'abord",
+  "prin2t": "Progresser à votre rythme",
+  "prin2s": "Du progrès, pas de pression",
+  "prin3t": "Définissez la force à votre façon",
+  "prin3s": "Votre objectif, vos conditions",
+  "aboutSign": "« Vos objectifs, votre rythme.<br/>Votre propre définition de la <em>force.</em> »",
+  "trainH": "Un coaching réfléchi.<br/><span class='serif-i'>Rendu personnel.</span>",
+  "trainIntro": "Trois façons de travailler ensemble — chacune façonnée autour de vos objectifs, de votre expérience et de la vie dans laquelle votre entraînement doit s'intégrer.",
+  "card1num": "01 / EN PERSONNE",
+  "card1h": "Entraînement <span class='serif-i'>individuel</span>",
+  "card1p": "Des séances entièrement construites autour de vous — vos mouvements, votre énergie du jour et la prochaine petite étape vers votre objectif. Une attention totale, des retours honnêtes, rien de générique.",
+  "c1a": "Plan personnel",
+  "c1b": "Coaching technique",
+  "c1c": "Votre rythme",
+  "askAbout": "Posez vos questions <span class='arr'>→</span>",
+  "card2num": "02 / FORCE",
+  "card2h": "Entraînement de <span class='serif-i'>force</span>",
+  "card2p": "Un travail de force progressif et réfléchi qui développe des capacités que vous ressentez partout — à la salle, au travail et dans la vie quotidienne. Plus fort, étape par étape.",
+  "c2a": "Charge progressive",
+  "c2b": "Qualité du mouvement",
+  "c2c": "Confiance",
+  "card3num": "03 / EN LIGNE",
+  "card3h": "Coaching <span class='serif-i'>en ligne</span>",
+  "card3p": "La même approche personnelle, où que vous soyez. Un plan qui voyage avec vous, des suivis qui vous gardent honnête et un accompagnement qui s'adapte aux changements de la vie.",
+  "c3a": "Entraînez-vous partout",
+  "c3b": "Suivis réguliers",
+  "c3c": "Flexible",
+  "methodCaption": "Une pratique qui<br/><span class='serif-i'>grandit avec vous.</span>",
+  "methodEyebrow": "La méthode",
+  "methodH": "Des progrès avec<br/><span class='serif-i'>un objectif.</span>",
+  "methodIntro": "Pas d'entraînements au hasard, pas d'épuisement pour l'épuisement. Un cycle simple qui se répète à mesure que vous grandissez — touchez chaque étape pour voir comment ça marche.",
+  "step1t": "Comprendre",
+  "step1p": "Nous commençons par une vraie conversation : vos objectifs, votre historique, ce qui a fonctionné avant et ce qui n'a pas fonctionné. Votre point de départ est la fondation du plan.",
+  "step2t": "Construire",
+  "step2p": "L'entraînement est construit autour de votre vie — le temps dont vous disposez, l'équipement à votre portée, l'énergie que vous apportez. Un plan que vous pouvez vraiment tenir.",
+  "step3t": "Progresser",
+  "step3p": "À mesure que vous vous adaptez, le travail évolue avec vous — un peu plus de charge, un peu plus de technique, un peu plus de confiance. Des progrès concrets.",
+  "step4t": "Affiner",
+  "step4p": "Les objectifs changent, la vie change. Nous revoyons, ajustons et affinons — pour que la pratique continue de correspondre à la personne que vous devenez.",
+  "storiesFig": "<b>Chaque parcours est personnel</b> Quel que soit votre point de départ, il existe une voie qui vous convient.",
+  "storiesH": "Aucun parcours<br/>ne se <span class='serif-i'>ressemble.</span>",
+  "storiesP": "Certaines personnes arrivent prêtes à poursuivre un grand objectif. D'autres veulent simplement bouger sans douter d'elles-mêmes. Le coaching s'adapte — choisissez le point de départ qui vous ressemble le plus.",
+  "pathsAria": "Points de départ",
+  "pathBtn1": "Je débute",
+  "pathBtn2": "Je reprends",
+  "pathBtn3": "Je passe au niveau supérieur",
+  "path1t": "<span class='serif-i'>Débuter</span>",
+  "path1p": "Nouveau dans l'entraînement, ou la salle n'a jamais vraiment été votre endroit. Nous commençons par les fondamentaux, construisons la confiance dans chaque mouvement et laissons l'élan faire le reste — aucune expérience requise, aucun jugement, jamais.",
+  "path2t": "<span class='serif-i'>Reprendre</span>",
+  "path2p": "La vie est devenue chargée et la routine a glissé — ça arrive à tout le monde. Nous reconstruisons progressivement à partir de là où vous êtes maintenant, pas de là où vous vous étiez arrêté, pour que les progrès soient encourageants plutôt que punitifs.",
+  "path3t": "Passer au niveau <span class='serif-i'>supérieur</span>",
+  "path3p": "Vous vous entraînez déjà mais vous stagnez, ou vous poursuivez un objectif précis. Une programmation réfléchie, des retours honnêtes et de petits ajustements qui se cumulent en une force mesurable.",
+  "ctaH": "Faites de la place pour<br/><span class='serif-i'>votre force.</span>",
+  "ctaP": "Cela commence par une conversation honnête sur là où vous êtes et là où vous aimeriez être. Sans pression, sans obligation.",
+  "ctaBtn": "Commençons une conversation <span class='arr'>→</span>",
+  "faqEyebrow": "Questions",
+  "faqH": "Avant de<br/><span class='serif-i'>commencer.</span>",
+  "faqIntro": "Les questions que l'on pose généralement en premier. Autre chose en tête ? MOTI peut vous aider à formuler votre premier message.",
+  "talkMoti": "Parler à MOTI",
+  "talkMotiArr": "Parler à MOTI <span class='arr'>→</span>",
+  "faq1q": "À qui s'adresse l'entraînement personnel ?",
+  "faq1a": "À toute personne qui souhaite un accompagnement adapté à elle personnellement — que vous débutiez, que vous repreniez après une pause ou que vous travailliez vers un objectif précis. Le coaching vous rejoint là où vous êtes.",
+  "faq2q": "Ai-je besoin d'une expérience préalable en salle ?",
+  "faq2a": "Pas du tout. Beaucoup de gens commencent sans aucune expérience en salle. Nous commençons par les fondamentaux, construisons la confiance dans vos mouvements et progressons à un rythme qui vous convient.",
+  "faq3q": "Proposez-vous du coaching en ligne ?",
+  "faq3a": "Oui. Le coaching en ligne apporte la même approche personnelle où que vous vous entraîniez — un plan construit autour de votre vie, avec des suivis réguliers et des ajustements au fil de vos progrès.",
+  "faq4q": "Comment commencer ?",
+  "faq4a": "Par une conversation. Dites à MOTI à quoi vous aimeriez faire plus de place et utilisez-le comme début de votre premier message — ou contactez-nous via les coordonnées ci-dessous une fois publiées.",
+  "faq5q": "Où ont lieu les séances ?",
+  "faq5a": "Les lieux des séances sont confirmés directement avec la coach lorsque vous la contactez, en plus de l'option de s'entraîner en ligne depuis n'importe où.",
+  "contactH": "Vos objectifs méritent<br/><span class='serif-i'>une vraie conversation.</span>",
+  "contactP": "Pas de formulaires qui disparaissent dans le vide, pas de pression pour vous engager. Juste une conversation sur ce que vous voulez, ce qui est réaliste et si travailler ensemble est le bon choix.",
+  "prepareMsg": "Préparer mon premier message <span class='arr'>→</span>",
+  "detailsHead": "Les coordonnées",
+  "fastestReply": "Réponse la plus rapide",
+  "detailsPending": "Coordonnées de la coach à venir",
+  "detailsNote": "<b>Écrivez à Dahlia sur Snapchat : @pricilladegrant.</b> MOTI peut vous aider à rédiger votre premier message, prêt à copier-coller dans Snapchat.",
+  "footBrandP": "Un entraînement personnel qui vous rejoint là où vous êtes — et vous aide à avancer vers la version la plus forte de vous-même.",
+  "footExplore": "Explorer",
+  "footStart": "Commencer",
+  "backTop": "Retour en haut ↑",
+  "footCopy": "THE / COACH — Entraînement personnel",
+  "footTagline": "Vos objectifs · Votre rythme · Votre force",
+  "offerAria": "Offre de bienvenue",
+  "offerDismissAria": "Fermer l'offre",
+  "offerEyebrow": "Offre de bienvenue",
+  "offerText": "Une offre de bienvenue spéciale pour les nouveaux clients — demandez à Dahlia les détails du jour.",
+  "offerExpired": "Cette fenêtre d'offre de bienvenue est terminée — écrivez à Dahlia sur Snapchat et demandez les offres actuelles.",
+  "offerClaim": "Profitez de votre offre <span class='arr'>→</span>",
+  "speechDefault": "Bonjour, je suis <b>MOTI</b> — je vous aide à trouver les mots pour votre premier message à la coach. Cela prend moins d'une minute.",
+  "speechSelected": "<b>« {goal} »</b> — un excellent point de départ. Ajoutez tout ce que vous aimeriez que la coach sache, ou passez directement à la suite.",
+  "speechStep2": "Presque terminé. Une ligne ou deux aide la coach à comprendre votre univers — mais <b>seulement si vous en avez envie</b>.",
+  "speechStep3": "Voilà votre point de départ, prêt à envoyer. <b>Plus fort commence ici</b> — quand vous serez prêt.",
+  "motiStart": "Commencez ici",
+  "motiTitle": "À quoi aimeriez-vous<br/><span class='serif-i'>faire plus de place ?</span>",
+  "motiSub": "Choisissez celle qui vous semble la plus proche. Il n'y a pas de mauvaise réponse — cela donne simplement un point de départ à la conversation.",
+  "goalAria": "Votre objectif",
+  "goal1t": "Développer ma force",
+  "goal1s": "Vous sentir capable, à la salle et en dehors",
+  "goal2t": "Bouger avec plus de confiance",
+  "goal2s": "Faire confiance à votre corps au quotidien",
+  "goal3t": "Trouver une routine plus régulière",
+  "goal3s": "Un entraînement qui s'adapte à votre vraie vie",
+  "goal4t": "Améliorer mes mouvements quotidiens",
+  "goal4s": "Énergie, posture et aisance, au quotidien",
+  "goal5t": "Explorer le coaching personnel",
+  "goal5s": "Pas encore sûr — et c'est très bien",
+  "askEyebrow": "Ou demandez ce que vous voulez à MOTI",
+  "chatPh": "Posez vos questions sur le coaching en ligne…",
+  "askMotiAria": "Demander à MOTI",
+  "askBtn": "Demander",
+  "chatNote": "Les réponses du chat en direct sont générées par Google Gemini lorsqu'il est activé. Merci de ne pas partager de données de santé sensibles.",
+  "typing": "MOTI est en train d'écrire…",
+  "chatFallback": "Le chat en direct n'est pas encore activé — mais les étapes guidées fonctionnent à merveille. Choisissez un objectif ci-dessus et je préparerai votre premier message à Dahlia.",
+  "continueBtn": "Continuer <span class='arr'>→</span>",
+  "step2Eyebrow": "Encore une chose",
+  "step2Title": "Quelque chose que la coach<br/><span class='serif-i'>devrait savoir ?</span>",
+  "step2Sub": "Facultatif — une phrase ou deux sur votre expérience, votre emploi du temps ou ce qui vous a freiné jusqu'ici.",
+  "qExp": "Expérience",
+  "qDays": "Jours par semaine",
+  "qEquip": "Équipement",
+  "qTimeline": "Délai",
+  "qLimit": "Limitations ou blessures (facultatif)",
+  "qName": "Votre nom (facultatif)",
+  "qContact": "Contact préféré (facultatif)",
+  "selectPh": "Sélectionnez…",
+  "optExp1": "Débutant complet",
+  "optExp2": "Un peu d'expérience",
+  "optExp3": "Je m'entraîne régulièrement",
+  "optExp4": "Reprise après une pause",
+  "optDays1": "2 jours",
+  "optDays2": "3 jours",
+  "optDays3": "4 jours",
+  "optDays4": "5 jours et +",
+  "optNotSure": "Pas encore sûr",
+  "optEquip1": "Salle complète",
+  "optEquip2": "Haltères à la maison",
+  "optEquip3": "Poids du corps uniquement",
+  "optTime1": "Commencer dès que possible",
+  "optTime2": "Dans un mois",
+  "optTime3": "Je me renseigne",
+  "limitPh": "Ne pas répondre, c'est très bien aussi",
+  "contactPh": "Snapchat, Instagram, e-mail…",
+  "notePh": "Ex. : je m'entraînais il y a quelques années et je veux retrouver une routine compatible avec mon travail…",
+  "seeStart": "Voir mon point de départ <span class='arr'>→</span>",
+  "backBtn": "Retour",
+  "step3Eyebrow": "Votre point de départ",
+  "step3Title": "Prêt quand<br/><span class='serif-i'>vous l'êtes.</span>",
+  "summaryEyebrow": "Votre premier message",
+  "summaryNote": "Votre message reste en anglais pour que Dahlia puisse le lire.",
+  "snapExplain": "Envoyez-le à Dahlia sur Snapchat <b>@pricilladegrant</b>. Snapchat ne prend pas en charge les messages préremplis, nous copierons donc d'abord votre message — collez-le simplement là-bas.",
+  "snapBtn": "Copier et ouvrir Snapchat",
+  "snapCopied": "Copié — collez-le dans Snapchat ✓",
+  "copyBtn": "Copier mon message",
+  "copied": "Copié ✓",
+  "restartBtn": "Recommencer",
+  "closeAria": "Fermer"
+ },
+ "pt": {
+  "docTitle": "THE / COACH — Treinamento pessoal",
+  "metaDesc": "Um coaching que encontra você onde você está e ajuda você a avançar rumo à sua versão mais forte.",
+  "brandTag": "TREINAMENTO PESSOAL",
+  "brandAria": "THE COACH — início",
+  "primaryAria": "Principal",
+  "menuAria": "Menu",
+  "navAbout": "Sobre",
+  "navTraining": "Treinamento",
+  "navMethod": "Método",
+  "navStories": "Histórias",
+  "navContact": "Contato",
+  "letsTalk": "Vamos conversar",
+  "themeDark": "Mudar para o modo escuro",
+  "themeLight": "Mudar para o modo claro",
+  "langAria": "Idioma",
+  "menuOpen": "Abrir menu",
+  "menuClose": "Fechar menu",
+  "heroEyebrow": "Treinamento pessoal · Individual e online",
+  "heroTitle": "Mais forte<span class='l2'>começa aqui<span class='dot'>.</span></span>",
+  "heroSub": "Um coaching que encontra você onde você está e ajuda você a avançar rumo à sua versão mais forte.",
+  "startJourney": "Comece sua jornada <span class='arr'>→</span>",
+  "seeHow": "Veja como funciona",
+  "meta1t": "Individual",
+  "meta1s": "Cada sessão feita<br/>para você",
+  "meta2t": "Força",
+  "meta2s": "Progresso que você pode<br/>sentir e medir",
+  "meta3t": "Online",
+  "meta3s": "Um coaching que cabe<br/>na sua vida, em qualquer lugar",
+  "heroBadgeT": "Seu ritmo. Sua força.",
+  "heroBadgeS": "Nenhum caminho é igual ao outro.",
+  "mq1": "Força",
+  "mq2": "Confiança",
+  "mq3": "Rotina",
+  "mq4": "Movimento",
+  "mq5": "Seu ritmo",
+  "mq6": "Sua força",
+  "altHero": "Treinadora em pé na academia segurando um cronômetro, pronta para uma sessão",
+  "altAbout": "Retrato em close da treinadora sorrindo na academia",
+  "altCard1": "Treinadora em uma sessão individual de consulta com uma cliente na academia",
+  "altCard2": "Atleta fazendo levantamento terra com kettlebell em uma academia com clima intimista",
+  "altCard3": "Cliente acompanhando uma sessão de coaching online no notebook em casa",
+  "altMethod": "Atleta treinando com cordas navais em uma academia escura",
+  "altStories": "Treinadora conversando sobre metas de treino com uma cliente durante uma sessão",
+  "spinText": "Suas metas · Seu ritmo · Sua força · ",
+  "aboutEyebrow": "Sobre a treinadora",
+  "aboutH": "A força tem uma cara<br/>diferente em <span class='serif-i'>cada pessoa.</span>",
+  "aboutP1": "O que quer que traga você até aqui — uma meta que você carrega há anos, uma rotina que escapou ou simplesmente a sensação de que chegou a hora — o trabalho começa <b>onde você realmente está</b>, não onde um programa supõe que você deveria estar.",
+  "aboutP2": "Sua experiência, sua agenda e sua vida moldam o plano. O treino é construído para caber neles e ajustado conforme você fica mais forte, mais constante e mais confiante em como se movimenta.",
+  "prin1t": "Encontrar você onde você está",
+  "prin1s": "Primeiro, seu ponto de partida",
+  "prin2t": "Evoluir no seu ritmo",
+  "prin2s": "Progresso, não pressão",
+  "prin3t": "Defina força do seu jeito",
+  "prin3s": "Sua meta, seus termos",
+  "aboutSign": "“Suas metas, seu ritmo.<br/>Sua própria definição de <em>forte.</em>”",
+  "trainH": "Um coaching pensado.<br/><span class='serif-i'>Feito pessoal.</span>",
+  "trainIntro": "Três formas de trabalharmos juntos — cada uma moldada às suas metas, à sua experiência e à vida na qual seu treino precisa caber.",
+  "card1num": "01 / PRESENCIAL",
+  "card1h": "Treinamento <span class='serif-i'>individual</span>",
+  "card1p": "Sessões construídas totalmente para você — seu movimento, sua energia no dia e o próximo pequeno passo rumo à sua meta. Atenção total, feedback honesto, nada genérico.",
+  "c1a": "Plano pessoal",
+  "c1b": "Coaching de técnica",
+  "c1c": "Seu ritmo",
+  "askAbout": "Pergunte sobre isso <span class='arr'>→</span>",
+  "card2num": "02 / FORÇA",
+  "card2h": "Treinamento de <span class='serif-i'>força</span>",
+  "card2p": "Um trabalho de força progressivo e bem pensado que constrói uma capacidade que você sente em todo lugar — na academia, no trabalho e na vida cotidiana. Mais forte, passo a passo.",
+  "c2a": "Carga progressiva",
+  "c2b": "Qualidade de movimento",
+  "c2c": "Confiança",
+  "card3num": "03 / ONLINE",
+  "card3h": "Coaching <span class='serif-i'>online</span>",
+  "card3p": "A mesma abordagem pessoal, onde quer que você esteja. Um plano que viaja com você, acompanhamentos que mantêm você no caminho e uma orientação que se adapta quando a vida muda.",
+  "c3a": "Treine em qualquer lugar",
+  "c3b": "Acompanhamentos regulares",
+  "c3c": "Flexível",
+  "methodCaption": "Uma prática que<br/><span class='serif-i'>cresce com você.</span>",
+  "methodEyebrow": "O método",
+  "methodH": "Progresso com<br/><span class='serif-i'>um propósito.</span>",
+  "methodIntro": "Nada de treinos aleatórios nem de buscar a exaustão por si só. Um ciclo simples que se repete conforme você evolui — toque em cada etapa para ver como funciona.",
+  "step1t": "Entender",
+  "step1p": "Começamos com uma conversa de verdade: suas metas, seu histórico, o que já funcionou e o que não funcionou. Seu ponto de partida é a base do plano.",
+  "step2t": "Construir",
+  "step2p": "O treino é construído em torno da sua vida — o tempo que você tem, o equipamento ao seu alcance, a energia que você traz. Um plano que você realmente consegue manter.",
+  "step3t": "Progredir",
+  "step3p": "Conforme você se adapta, o trabalho evolui com você — um pouco mais de carga, um pouco mais de técnica, um pouco mais de confiança. Um progresso que dá para ver.",
+  "step4t": "Refinar",
+  "step4p": "As metas mudam, a vida muda. Revisamos, ajustamos e refinamos — para que a prática continue cabendo na pessoa que você está se tornando.",
+  "storiesFig": "<b>Cada caminho é pessoal</b> Comece de onde começar, existe um caminho que cabe em você.",
+  "storiesH": "Nenhum caminho<br/>é <span class='serif-i'>igual.</span>",
+  "storiesP": "Algumas pessoas chegam prontas para perseguir uma grande meta. Outras só querem se movimentar sem duvidar de si mesmas. O coaching se adapta — escolha o ponto de partida que mais parece com você.",
+  "pathsAria": "Pontos de partida",
+  "pathBtn1": "Começando",
+  "pathBtn2": "Voltando",
+  "pathBtn3": "Subindo de nível",
+  "path1t": "<span class='serif-i'>Começando</span>",
+  "path1p": "Novo no treino, ou a academia nunca pareceu o seu lugar. Começamos pelo básico, construímos confiança em cada movimento e deixamos o embalo fazer o resto — sem experiência necessária, sem julgamentos, nunca.",
+  "path2t": "<span class='serif-i'>Voltando</span>",
+  "path2p": "A vida ficou corrida e a rotina escapou — acontece com todo mundo. Reconstruímos com constância a partir de onde você está agora, não de onde parou, para que o progresso pareça motivador, e não um castigo.",
+  "path3t": "Subindo de <span class='serif-i'>nível</span>",
+  "path3p": "Você já treina, mas estagnou, ou está perseguindo uma meta específica. Uma programação bem pensada, feedback honesto e pequenos ajustes que se acumulam em força que dá para medir.",
+  "ctaH": "Abra espaço para<br/><span class='serif-i'>sua força.</span>",
+  "ctaP": "Começa com uma conversa honesta sobre onde você está e onde gostaria de estar. Sem pressão, sem compromisso.",
+  "ctaBtn": "Vamos começar uma conversa <span class='arr'>→</span>",
+  "faqEyebrow": "Perguntas",
+  "faqH": "Antes de<br/><span class='serif-i'>começarmos.</span>",
+  "faqIntro": "O que as pessoas costumam perguntar primeiro. Mais alguma coisa em mente? O MOTI pode ajudar você a montar sua primeira mensagem.",
+  "talkMoti": "Fale com o MOTI",
+  "talkMotiArr": "Fale com o MOTI <span class='arr'>→</span>",
+  "faq1q": "Para quem é o treinamento pessoal?",
+  "faq1a": "Para qualquer pessoa que queira uma orientação feita para ela — seja iniciante no treino, voltando após uma pausa ou trabalhando rumo a uma meta específica. O coaching encontra você onde você está.",
+  "faq2q": "Preciso de experiência prévia na academia?",
+  "faq2a": "De jeito nenhum. Muita gente começa sem experiência em academia. Começamos pelo básico, construímos confiança em como você se movimenta e progredimos em um ritmo que faz sentido para você.",
+  "faq3q": "Você oferece coaching online?",
+  "faq3a": "Sim. O coaching online leva a mesma abordagem pessoal para onde quer que você treine — um plano construído em torno da sua vida, com acompanhamentos regulares e ajustes conforme você progride.",
+  "faq4q": "Como eu começo?",
+  "faq4a": "Com uma conversa. Diga ao MOTI para o que você gostaria de abrir mais espaço e use isso como início da sua primeira mensagem — ou entre em contato pelos dados abaixo, assim que forem publicados.",
+  "faq5q": "Onde acontecem as sessões?",
+  "faq5a": "Os locais das sessões são confirmados diretamente com a treinadora quando você entrar em contato, além da opção de treinar online de qualquer lugar.",
+  "contactH": "Suas metas merecem<br/><span class='serif-i'>uma conversa de verdade.</span>",
+  "contactP": "Nada de formulários que somem no vazio nem pressão para se comprometer. Só uma conversa sobre o que você quer, o que é realista e se treinar juntos é o caminho certo.",
+  "prepareMsg": "Preparar minha primeira mensagem <span class='arr'>→</span>",
+  "detailsHead": "Os detalhes",
+  "fastestReply": "Resposta mais rápida",
+  "detailsPending": "Dados da treinadora em breve",
+  "detailsNote": "<b>Mande mensagem para a Dahlia no Snapchat: @pricilladegrant.</b> O MOTI pode ajudar você a montar sua primeira mensagem, pronta para copiar e colar no Snapchat.",
+  "footBrandP": "Treinamento pessoal que encontra você onde você está — e ajuda você a avançar rumo à sua versão mais forte.",
+  "footExplore": "Explorar",
+  "footStart": "Começar",
+  "backTop": "Voltar ao topo ↑",
+  "footCopy": "THE / COACH — Treinamento pessoal",
+  "footTagline": "Suas metas · Seu ritmo · Sua força",
+  "offerAria": "Oferta de boas-vindas",
+  "offerDismissAria": "Fechar oferta",
+  "offerEyebrow": "Oferta de boas-vindas",
+  "offerText": "Uma oferta especial de boas-vindas para novos clientes — pergunte à Dahlia os detalhes de hoje.",
+  "offerExpired": "Esta janela de oferta de boas-vindas terminou — mande mensagem para a Dahlia no Snapchat e pergunte sobre as ofertas atuais.",
+  "offerClaim": "Garanta sua oferta <span class='arr'>→</span>",
+  "speechDefault": "Oi, eu sou o <b>MOTI</b> — ajudo você a encontrar as palavras para sua primeira mensagem à treinadora. Leva menos de um minuto.",
+  "speechSelected": "<b>“{goal}”</b> — um ótimo ponto de partida. Adicione qualquer outra coisa que você queira que a treinadora saiba, ou siga em frente.",
+  "speechStep2": "Quase lá. Uma linha ou duas ajuda a treinadora a entender seu mundo — mas <b>só se você quiser</b>.",
+  "speechStep3": "Esse é seu ponto de partida, pronto para enviar. <b>Mais forte começa aqui</b> — quando você estiver pronto.",
+  "motiStart": "Comece aqui",
+  "motiTitle": "Para o que você gostaria<br/><span class='serif-i'>de abrir mais espaço?</span>",
+  "motiSub": "Escolha a opção que parecer mais próxima. Não há resposta errada — ela só dá um ponto de partida para a conversa.",
+  "goalAria": "Sua meta",
+  "goal1t": "Ganhar força",
+  "goal1s": "Sentir-se capaz, dentro e fora da academia",
+  "goal2t": "Mover-me com mais confiança",
+  "goal2s": "Confiar no seu corpo no movimento do dia a dia",
+  "goal3t": "Encontrar uma rotina mais constante",
+  "goal3s": "Um treino que cabe na sua vida real",
+  "goal4t": "Melhorar o movimento do dia a dia",
+  "goal4s": "Energia, postura e leveza, dia após dia",
+  "goal5t": "Explorar o coaching pessoal",
+  "goal5s": "Ainda não tenho certeza — e tudo bem",
+  "askEyebrow": "Ou pergunte qualquer coisa ao MOTI",
+  "chatPh": "Pergunte sobre o coaching online…",
+  "askMotiAria": "Perguntar ao MOTI",
+  "askBtn": "Perguntar",
+  "chatNote": "As respostas do chat ao vivo são geradas pelo Google Gemini quando ativado. Por favor, não compartilhe dados sensíveis de saúde.",
+  "typing": "O MOTI está digitando…",
+  "chatFallback": "O chat ao vivo ainda não está ativado — mas as etapas guiadas funcionam muito bem. Escolha uma meta acima e eu preparo sua primeira mensagem para a Dahlia.",
+  "continueBtn": "Continuar <span class='arr'>→</span>",
+  "step2Eyebrow": "Mais uma coisa",
+  "step2Title": "Algo que a treinadora<br/><span class='serif-i'>deveria saber?</span>",
+  "step2Sub": "Opcional — uma frase ou duas sobre sua experiência, sua agenda ou o que já segurou você antes.",
+  "qExp": "Experiência",
+  "qDays": "Dias por semana",
+  "qEquip": "Equipamento",
+  "qTimeline": "Prazo",
+  "qLimit": "Limitações ou lesões (opcional)",
+  "qName": "Seu nome (opcional)",
+  "qContact": "Contato preferido (opcional)",
+  "selectPh": "Selecione…",
+  "optExp1": "Iniciante total",
+  "optExp2": "Alguma experiência",
+  "optExp3": "Treino regularmente",
+  "optExp4": "Voltando após uma pausa",
+  "optDays1": "2 dias",
+  "optDays2": "3 dias",
+  "optDays3": "4 dias",
+  "optDays4": "5+ dias",
+  "optNotSure": "Ainda não sei",
+  "optEquip1": "Academia completa",
+  "optEquip2": "Halteres em casa",
+  "optEquip3": "Só peso corporal",
+  "optTime1": "Começar o quanto antes",
+  "optTime2": "Dentro de um mês",
+  "optTime3": "Só estou explorando",
+  "limitPh": "Prefiro não dizer também está tudo bem",
+  "contactPh": "Snapchat, Instagram, e-mail…",
+  "notePh": "Ex.: treinei há alguns anos e quero voltar a uma rotina que caiba no meu trabalho…",
+  "seeStart": "Ver meu ponto de partida <span class='arr'>→</span>",
+  "backBtn": "Voltar",
+  "step3Eyebrow": "Seu ponto de partida",
+  "step3Title": "Pronto quando<br/><span class='serif-i'>você estiver.</span>",
+  "summaryEyebrow": "Sua primeira mensagem",
+  "summaryNote": "Sua mensagem fica em inglês para que a Dahlia possa lê-la.",
+  "snapExplain": "Envie para a Dahlia no Snapchat <b>@pricilladegrant</b>. O Snapchat não aceita mensagens pré-preenchidas, então copiaremos sua mensagem primeiro — é só colar lá.",
+  "snapBtn": "Copiar e abrir o Snapchat",
+  "snapCopied": "Copiado — cole no Snapchat ✓",
+  "copyBtn": "Copiar minha mensagem",
+  "copied": "Copiado ✓",
+  "restartBtn": "Começar de novo",
+  "closeAria": "Fechar"
+ }
+};
+
 (function(){
   "use strict";
+  var LANGS = ["en","es","fr","pt"], LANG = "en";
+  try{ var savedLang = localStorage.getItem("coach_lang");
+    if(LANGS.indexOf(savedLang) >= 0) LANG = savedLang;
+    else { var navLang = (navigator.language || "en").slice(0,2).toLowerCase();
+      if(LANGS.indexOf(navLang) >= 0) LANG = navLang; }
+  }catch(e){}
+  function t(key){ return (I18N[LANG] && I18N[LANG][key]) || I18N.en[key] || key; }
+  var rerenderDynamic = null;
+  function applyLang(lang){
+    if(LANGS.indexOf(lang) < 0) lang = "en";
+    LANG = lang;
+    document.documentElement.lang = lang;
+    try{ localStorage.setItem("coach_lang", lang); }catch(e){}
+    document.title = t("docTitle");
+    var md = document.querySelector('meta[name="description"]');
+    if(md) md.setAttribute("content", t("metaDesc"));
+    document.querySelectorAll("[data-i18n]").forEach(function(el){ el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-html]").forEach(function(el){ el.innerHTML = t(el.dataset.i18nHtml); });
+    document.querySelectorAll("[data-i18n-ph]").forEach(function(el){ el.placeholder = t(el.dataset.i18nPh); });
+    document.querySelectorAll("[data-i18n-aria]").forEach(function(el){ el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function(el){ el.alt = t(el.dataset.i18nAlt); });
+    document.querySelectorAll(".lang-switch button").forEach(function(b){
+      var on = b.dataset.lang === lang;
+      b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
+    });
+    if(rerenderDynamic) rerenderDynamic();
+  }
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   document.getElementById("year").textContent = new Date().getFullYear();
 
   /* marquee content (duplicated for seamless loop) */
-  var words = ["Strength","Confidence","Routine","Movement","Your pace","Your strong"];
-  var half = words.map(function(w){ return "<span>"+w+"<i>✦</i></span>"; }).join("");
-  document.getElementById("mq").innerHTML = half + half;
+  function renderMarquee(){
+    var half = [1,2,3,4,5,6].map(function(i){ return "<span>"+t("mq"+i)+"<i>✦</i></span>"; }).join("");
+    document.getElementById("mq").innerHTML = half + half;
+  }
+  renderMarquee();
 
   /* nav state + hero parallax */
   var nav = document.getElementById("nav"), heroImg = document.getElementById("heroImg");
@@ -32,7 +897,7 @@ var CONFIG = {
   function setMenu(open){
     menu.classList.toggle("open", open);
     burger.setAttribute("aria-expanded", open);
-    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    burger.setAttribute("aria-label", open ? t("menuClose") : t("menuOpen"));
     document.body.style.overflow = open ? "hidden" : "";
     if(open) nav.classList.remove("scrolled");
   }
@@ -70,19 +935,13 @@ var CONFIG = {
   accordion("#faqList", ".faq-item", true);
 
   /* stories paths */
-  var paths = [
-    {t:'Starting <span class="serif-i">out</span>',
-     p:"New to training, or the gym has never quite felt like your place. We begin with the fundamentals, build confidence in every movement, and let momentum do the rest — no experience needed, no judgement, ever."},
-    {t:'Coming <span class="serif-i">back</span>',
-     p:"Life got busy and the routine slipped — it happens to everyone. We rebuild steadily from where you are now, not where you left off, so progress feels encouraging instead of punishing."},
-    {t:'Levelling <span class="serif-i">up</span>',
-     p:"Already training but plateaued, or chasing a specific goal. Considered programming, honest feedback and small refinements that compound into strength you can measure."}
-  ];
+  var currentPath = 0;
   var panel = document.getElementById("pathPanel"),
       pTitle = document.getElementById("pathTitle"),
       pText = document.getElementById("pathText");
   function showPath(i){
-    pTitle.innerHTML = paths[i].t; pText.textContent = paths[i].p;
+    currentPath = i;
+    pTitle.innerHTML = t("path"+(i+1)+"t"); pText.textContent = t("path"+(i+1)+"p");
     panel.classList.remove("swap"); void panel.offsetWidth; panel.classList.add("swap");
     document.querySelectorAll(".path-btn").forEach(function(b, j){
       b.classList.toggle("active", i === j);
@@ -108,32 +967,39 @@ var CONFIG = {
       speech = document.getElementById("motiSpeech"),
       selected = null, lastFocus = null;
 
-  goals.forEach(function(g){
-    var b = document.createElement("button");
-    b.className = "opt"; b.setAttribute("role","radio"); b.setAttribute("aria-checked","false");
-    b.innerHTML = '<span class="radio"></span><span>' + g.t + "<small>" + g.s + "</small></span>";
-    b.addEventListener("click", function(){ selectGoal(g.t); });
-    b.dataset.goal = g.t;
-    optsBox.appendChild(b);
-  });
-  function selectGoal(t){
-    selected = t;
+  function renderGoals(){
+    optsBox.innerHTML = "";
+    goals.forEach(function(g, i){
+      var b = document.createElement("button");
+      b.className = "opt"; b.setAttribute("role","radio");
+      b.setAttribute("aria-checked", selected === g.t);
+      if(selected === g.t) b.classList.add("sel");
+      b.innerHTML = '<span class="radio"></span><span>' + t("goal"+(i+1)+"t") +
+        "<small>" + t("goal"+(i+1)+"s") + "</small></span>";
+      b.addEventListener("click", function(){ selectGoal(g.t); });
+      b.dataset.goal = g.t;
+      optsBox.appendChild(b);
+    });
+  }
+  renderGoals();
+  function selectGoal(goalEn){
+    selected = goalEn;
     optsBox.querySelectorAll(".opt").forEach(function(o){
-      var on = o.dataset.goal === t;
+      var on = o.dataset.goal === goalEn;
       o.classList.toggle("sel", on); o.setAttribute("aria-checked", on);
     });
     toStep2.disabled = false;
-    speech.innerHTML = "<b>“" + t + "”</b> — a great place to start. " +
-      "Add anything else you would like the coach to know, or skip straight ahead.";
+    var gi = goals.findIndex(function(g){ return g.t === goalEn; });
+    speech.innerHTML = t("speechSelected").replace("{goal}", gi >= 0 ? t("goal"+(gi+1)+"t") : goalEn);
   }
+  var currentStep = 1;
   function showStep(n){
+    currentStep = n;
     [1,2,3].forEach(function(i){
       document.getElementById("motiStep"+i).classList.toggle("hidden", i !== n);
     });
-    if(n === 2) speech.innerHTML = "Almost there. A line or two helps the coach " +
-      "understand your world — but <b>only if you feel like it</b>.";
-    if(n === 3) speech.innerHTML = "That is your starting point, ready to send. " +
-      "<b>Stronger starts here</b> — whenever you are ready.";
+    if(n === 2) speech.innerHTML = t("speechStep2");
+    if(n === 3) speech.innerHTML = t("speechStep3");
   }
   function openMoti(goal){
     lastFocus = document.activeElement;
@@ -194,13 +1060,12 @@ var CONFIG = {
     optsBox.querySelectorAll(".opt").forEach(function(o){
       o.classList.remove("sel"); o.setAttribute("aria-checked","false");
     });
-    speech.innerHTML = "Hi, I&rsquo;m <b>MOTI</b> — I help you find the words " +
-      "for your first message to the coach. It takes less than a minute.";
+    speech.innerHTML = t("speechDefault");
     showStep(1);
   });
   document.getElementById("copyBtn").addEventListener("click", function(){
     var btn = this, msg = btn.dataset.msg || "";
-    function done(){ btn.textContent = "Copied ✓"; setTimeout(function(){ btn.textContent = "Copy my message"; }, 2200); }
+    function done(){ btn.textContent = t("copied"); setTimeout(function(){ btn.textContent = t("copyBtn"); }, 2200); }
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(msg).then(done).catch(function(){ fallback(); });
     } else fallback();
@@ -217,7 +1082,7 @@ var CONFIG = {
   function paintTheme(){
     var dark = document.documentElement.dataset.theme === "dark";
     themeBtn.setAttribute("aria-pressed", dark);
-    themeBtn.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+    themeBtn.setAttribute("aria-label", dark ? t("themeLight") : t("themeDark"));
   }
   themeBtn.addEventListener("click", function(){
     var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
@@ -229,17 +1094,18 @@ var CONFIG = {
 
   /* ---------- 8-hour welcome offer ---------- */
   var offerEl = document.getElementById("offer"), offerClock = document.getElementById("offerClock");
-  document.getElementById("offerText").textContent = CONFIG.offerLabel;
+  var offerExpired = false;
+  document.getElementById("offerText").textContent = t("offerText");
   var deadline = null;
   try{
-    deadline = +localStorage.getItem("coach_offer_deadline") || null;
-    if(!deadline){ deadline = Date.now() + CONFIG.offerHours*3600*1000; localStorage.setItem("coach_offer_deadline", deadline); }
-    if(localStorage.getItem("coach_offer_dismissed") === "1") offerEl.classList.add("hidden");
+    deadline = +localStorage.getItem("coach_offer_deadline_v2") || null;
+    if(!deadline){ deadline = Date.now() + CONFIG.offerHours*3600*1000; localStorage.setItem("coach_offer_deadline_v2", deadline); }
+    if(localStorage.getItem("coach_offer_dismissed_v2") === "1") offerEl.classList.add("hidden");
   }catch(e){ deadline = Date.now() + CONFIG.offerHours*3600*1000; }
   function pad(n){ return (n<10?"0":"")+n; }
   function tickOffer(){
     var left = deadline - Date.now();
-    if(left <= 0){ offerClock.textContent = "00:00:00"; document.getElementById("offerText").textContent = "This welcome offer window has ended — message Dahlia on Snapchat and ask about current offers."; return; }
+    if(left <= 0){ offerExpired = true; offerClock.textContent = "00:00:00"; document.getElementById("offerText").textContent = t("offerExpired"); return; }
     var h = Math.floor(left/3600000), m = Math.floor(left%3600000/60000), sec = Math.floor(left%60000/1000);
     offerClock.textContent = pad(h)+":"+pad(m)+":"+pad(sec);
     setTimeout(tickOffer, 1000);
@@ -247,7 +1113,7 @@ var CONFIG = {
   tickOffer();
   document.getElementById("offerDismiss").addEventListener("click", function(){
     offerEl.classList.add("hidden");
-    try{ localStorage.setItem("coach_offer_dismissed","1"); }catch(e){}
+    try{ localStorage.setItem("coach_offer_dismissed_v2","1"); }catch(e){}
   });
   window.__offerLeft = function(){
     var left = deadline - Date.now();
@@ -268,7 +1134,7 @@ var CONFIG = {
     var text = chatInput.value.trim(); if(!text) return;
     chatInput.value = ""; bubble(text, "user");
     chatHistory.push({role:"user", content:text});
-    var typing = bubble("MOTI is typing…", "bot");
+    var typing = bubble(t("typing"), "bot");
     fetch("/api/chat", {method:"POST", headers:{"Content-Type":"application/json"},
       body: JSON.stringify({messages: chatHistory.slice(-12)})})
       .then(function(r){ return r.json().then(function(d){ return {ok:r.ok, d:d}; }); })
@@ -278,12 +1144,12 @@ var CONFIG = {
           bubble(res.d.reply, "bot");
           chatHistory.push({role:"assistant", content:res.d.reply});
         } else {
-          bubble("Live chat isn't switched on just yet — but the guided steps work beautifully. Pick a goal above and I'll prepare your first message to Dahlia.", "bot");
+          bubble(t("chatFallback"), "bot");
         }
       })
       .catch(function(){
         typing.remove();
-        bubble("Live chat isn't switched on just yet — but the guided steps work beautifully. Pick a goal above and I'll prepare your first message to Dahlia.", "bot");
+        bubble(t("chatFallback"), "bot");
       });
   });
 
@@ -293,10 +1159,34 @@ var CONFIG = {
     function open(){ window.open(CONFIG.snapchatUrl, "_blank", "noopener"); }
     if(navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(msg).then(function(){
-        btn.textContent = "Copied — paste it in Snapchat ✓"; open();
-        setTimeout(function(){ btn.innerHTML = "Copy &amp; open Snapchat"; }, 3000);
+        btn.textContent = t("snapCopied"); open();
+        setTimeout(function(){ btn.textContent = t("snapBtn"); }, 3000);
       }).catch(open);
     } else open();
   });
 
+  /* ---------- language switcher ---------- */
+  rerenderDynamic = function(){
+    renderMarquee();
+    showPath(currentPath);
+    renderGoals();
+    paintTheme();
+    burger.setAttribute("aria-label",
+      menu.classList.contains("open") ? t("menuClose") : t("menuOpen"));
+    document.getElementById("offerText").textContent =
+      offerExpired ? t("offerExpired") : t("offerText");
+    document.getElementById("copyBtn").textContent = t("copyBtn");
+    document.getElementById("snapBtn").textContent = t("snapBtn");
+    if(currentStep === 2) speech.innerHTML = t("speechStep2");
+    else if(currentStep === 3) speech.innerHTML = t("speechStep3");
+    else if(selected){
+      var gi = goals.findIndex(function(g){ return g.t === selected; });
+      speech.innerHTML = t("speechSelected").replace("{goal}",
+        gi >= 0 ? t("goal"+(gi+1)+"t") : selected);
+    } else speech.innerHTML = t("speechDefault");
+  };
+  document.querySelectorAll(".lang-switch button").forEach(function(b){
+    b.addEventListener("click", function(){ applyLang(b.dataset.lang); });
+  });
+  applyLang(LANG);
 })();

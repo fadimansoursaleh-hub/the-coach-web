@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<script>try{var t=localStorage.getItem("coach_theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}</script>
+<script>try{var t=localStorage.getItem("coach_theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}try{var l=localStorage.getItem("coach_lang");if(["en","es","fr","pt"].indexOf(l)<0){l=(navigator.language||"en").slice(0,2).toLowerCase();if(["en","es","fr","pt"].indexOf(l)<0)l="en";}document.documentElement.lang=l;}catch(e){}</script>
 <link rel="icon" href="data:," />
 <title>THE / COACH — Personal Training</title>
 <meta name="description" content="Coaching that meets you where you are, then helps you move toward the strongest version of yourself." />
@@ -36,26 +36,27 @@
 
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="#top" aria-label="THE COACH — home">
-      <b>THE <i>/</i> COACH</b><span>PERSONAL TRAINING</span>
+    <a class="brand" href="#top" aria-label="THE COACH — home" data-i18n-aria="brandAria">
+      <b>THE <i>/</i> COACH</b><span data-i18n="brandTag">PERSONAL TRAINING</span>
     </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#about">About</a><a href="#training">Training</a><a href="#method">Method</a>
-      <a href="#stories">Stories</a><a href="#contact">Contact</a>
+    <nav class="nav-links" aria-label="Primary" data-i18n-aria="primaryAria">
+      <a href="#about" data-i18n="navAbout">About</a><a href="#training" data-i18n="navTraining">Training</a><a href="#method" data-i18n="navMethod">Method</a>
+      <a href="#stories" data-i18n="navStories">Stories</a><a href="#contact" data-i18n="navContact">Contact</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">◐</span></button>
-    <button class="btn btn-talk" data-open-moti>Let&rsquo;s talk</button>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langAria"><button type="button" data-lang="en" class="on" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button><button type="button" data-lang="fr" aria-pressed="false">FR</button><button type="button" data-lang="pt" aria-pressed="false">PT</button></div>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" data-i18n-aria="themeDark" aria-pressed="false"><span aria-hidden="true">◐</span></button>
+    <button class="btn btn-talk" data-open-moti data-i18n="letsTalk">Let&rsquo;s talk</button>
+    <button class="burger" id="burger" aria-label="Open menu" data-i18n-aria="menuOpen" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
-<nav class="menu" id="menu" aria-label="Menu">
-  <a href="#about">About <small>01</small></a>
-  <a href="#training">Training <small>02</small></a>
-  <a href="#method">Method <small>03</small></a>
-  <a href="#stories">Stories <small>04</small></a>
-  <a href="#contact">Contact <small>05</small></a>
+<nav class="menu" id="menu" aria-label="Menu" data-i18n-aria="menuAria">
+  <a href="#about"><span data-i18n="navAbout">About</span> <small>01</small></a>
+  <a href="#training"><span data-i18n="navTraining">Training</span> <small>02</small></a>
+  <a href="#method"><span data-i18n="navMethod">Method</span> <small>03</small></a>
+  <a href="#stories"><span data-i18n="navStories">Stories</span> <small>04</small></a>
+  <a href="#contact"><span data-i18n="navContact">Contact</span> <small>05</small></a>
 </nav>
 
 <main id="top">
@@ -63,25 +64,25 @@
 <section class="hero">
   <div class="hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow rv in">Personal training · One-on-one &amp; online</p>
-      <h1>Stronger<span class="l2">starts here<span class="dot">.</span></span></h1>
-      <p class="hero-sub">Coaching that meets you where you are, then helps you move
+      <p class="eyebrow rv in" data-i18n="heroEyebrow">Personal training · One-on-one &amp; online</p>
+      <h1 data-i18n-html="heroTitle">Stronger<span class="l2">starts here<span class="dot">.</span></span></h1>
+      <p class="hero-sub" data-i18n="heroSub">Coaching that meets you where you are, then helps you move
         toward the strongest version of yourself.</p>
       <div class="hero-cta">
-        <button class="btn btn-terra" data-open-moti>Start your journey <span class="arr">&rarr;</span></button>
-        <a class="btn btn-ghost" href="#method">See how it works</a>
+        <button class="btn btn-terra" data-open-moti data-i18n-html="startJourney">Start your journey <span class="arr">&rarr;</span></button>
+        <a class="btn btn-ghost" href="#method" data-i18n="seeHow">See how it works</a>
       </div>
       <div class="hero-meta">
-        <div><b>One-on-one</b><span>Every session shaped<br/>around you</span></div>
-        <div><b>Strength</b><span>Progress you can<br/>feel and measure</span></div>
-        <div><b>Online</b><span>Coaching that fits<br/>your life, anywhere</span></div>
+        <div><b data-i18n="meta1t">One-on-one</b><span data-i18n-html="meta1s">Every session shaped<br/>around you</span></div>
+        <div><b data-i18n="meta2t">Strength</b><span data-i18n-html="meta2s">Progress you can<br/>feel and measure</span></div>
+        <div><b data-i18n="meta3t">Online</b><span data-i18n-html="meta3s">Coaching that fits<br/>your life, anywhere</span></div>
       </div>
     </div>
     <div class="hero-img">
-      <img id="heroImg" src="images/img1.jpg" alt="Coach standing in the gym holding a stopwatch, ready for a session" style="object-position:50% 14%" />
+      <img id="heroImg" src="images/img1.jpg" alt="Coach standing in the gym holding a stopwatch, ready for a session" data-i18n-alt="altHero" style="object-position:50% 14%" />
       <div class="hero-badge">
         <span class="pulse"></span>
-        <div><b>Your pace. Your strong.</b><span>No two paths look the same.</span></div>
+        <div><b data-i18n="heroBadgeT">Your pace. Your strong.</b><span data-i18n="heroBadgeS">No two paths look the same.</span></div>
       </div>
     </div>
   </div>
@@ -92,30 +93,30 @@
 <section class="sec" id="about">
   <div class="wrap about-grid">
     <div class="about-img rv">
-      <div class="frame"><img src="images/img2.jpg" alt="Close-up portrait of the coach smiling warmly in the gym" loading="lazy" style="object-position:50% 20%" /></div>
+      <div class="frame"><img src="images/img2.jpg" alt="Close-up portrait of the coach smiling warmly in the gym" data-i18n-alt="altAbout" loading="lazy" style="object-position:50% 20%" /></div>
       <div class="spin-badge" aria-hidden="true">
         <svg viewBox="0 0 128 128">
           <defs><path id="circ" d="M64,64 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
-          <text><textPath href="#circ">Your goals · Your pace · Your strong · </textPath></text>
+          <text><textPath href="#circ" data-i18n="spinText">Your goals · Your pace · Your strong · </textPath></text>
         </svg>
         <span class="core">&#8599;</span>
       </div>
     </div>
     <div class="about-copy">
-      <p class="eyebrow rv">About the coach</p>
-      <h2 class="rv rv-d1">Strength looks<br/>different on <span class="serif-i">everyone.</span></h2>
-      <p class="rv rv-d2">Whatever brings you here — a goal you have carried for years, a routine
+      <p class="eyebrow rv" data-i18n="aboutEyebrow">About the coach</p>
+      <h2 class="rv rv-d1" data-i18n-html="aboutH">Strength looks<br/>different on <span class="serif-i">everyone.</span></h2>
+      <p class="rv rv-d2" data-i18n-html="aboutP1">Whatever brings you here — a goal you have carried for years, a routine
         that slipped, or simply the feeling that it is time — the work starts with
         <b>where you actually are</b>, not where a programme assumes you should be.</p>
-      <p class="rv rv-d2">Your experience, your schedule and your life all shape the plan.
+      <p class="rv rv-d2" data-i18n="aboutP2">Your experience, your schedule and your life all shape the plan.
         Training is built to fit around them, then adjusted as you grow stronger,
         steadier and more confident in how you move.</p>
       <div class="principles rv rv-d3">
-        <div><b>01</b><span>Meet you where you are</span><small>Starting point first</small></div>
-        <div><b>02</b><span>Build at your pace</span><small>Progress, not pressure</small></div>
-        <div><b>03</b><span>Define strong your way</span><small>Your goal, your terms</small></div>
+        <div><b>01</b><span data-i18n="prin1t">Meet you where you are</span><small data-i18n="prin1s">Starting point first</small></div>
+        <div><b>02</b><span data-i18n="prin2t">Build at your pace</span><small data-i18n="prin2s">Progress, not pressure</small></div>
+        <div><b>03</b><span data-i18n="prin3t">Define strong your way</span><small data-i18n="prin3s">Your goal, your terms</small></div>
       </div>
-      <p class="about-sign rv rv-d3">&ldquo;Your goals, your pace.<br/>Your own definition of <em>strong.</em>&rdquo;</p>
+      <p class="about-sign rv rv-d3" data-i18n-html="aboutSign">&ldquo;Your goals, your pace.<br/>Your own definition of <em>strong.</em>&rdquo;</p>
     </div>
   </div>
 </section>
@@ -125,45 +126,45 @@
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <p class="eyebrow rv">Training</p>
-        <h2 class="rv rv-d1">Considered coaching.<br/><span class="serif-i">Made personal.</span></h2>
+        <p class="eyebrow rv" data-i18n="navTraining">Training</p>
+        <h2 class="rv rv-d1" data-i18n-html="trainH">Considered coaching.<br/><span class="serif-i">Made personal.</span></h2>
       </div>
-      <p class="rv rv-d2">Three ways to work together — each one shaped around your goals,
+      <p class="rv rv-d2" data-i18n="trainIntro">Three ways to work together — each one shaped around your goals,
         your experience and the life your training has to fit into.</p>
     </div>
     <div class="cards">
       <article class="card rv">
-        <div class="card-img"><img src="images/img3.jpg" alt="Coach having a one-on-one consultation session with a client in the gym" loading="lazy" style="object-position:50% 26%" />
-          <span class="card-num">01 / IN PERSON</span></div>
+        <div class="card-img"><img src="images/img3.jpg" alt="Coach having a one-on-one consultation session with a client in the gym" data-i18n-alt="altCard1" loading="lazy" style="object-position:50% 26%" />
+          <span class="card-num" data-i18n="card1num">01 / IN PERSON</span></div>
         <div class="card-body">
-          <h3>One-on-one <span class="serif-i">training</span></h3>
-          <p>Sessions built entirely around you — your movement, your energy on the day,
+          <h3 data-i18n-html="card1h">One-on-one <span class="serif-i">training</span></h3>
+          <p data-i18n="card1p">Sessions built entirely around you — your movement, your energy on the day,
             and the next small step toward your goal. Full attention, honest feedback,
             nothing generic.</p>
-          <ul><li>Personal plan</li><li>Technique coaching</li><li>Your pace</li></ul>
-          <button class="ask" data-open-moti data-goal="Explore personal coaching">Ask about this <span class="arr">&rarr;</span></button>
+          <ul><li data-i18n="c1a">Personal plan</li><li data-i18n="c1b">Technique coaching</li><li data-i18n="c1c">Your pace</li></ul>
+          <button class="ask" data-open-moti data-i18n-html="askAbout" data-goal="Explore personal coaching">Ask about this <span class="arr">&rarr;</span></button>
         </div>
       </article>
       <article class="card rv rv-d1">
-        <div class="card-img"><img src="images/img4.jpg" alt="Athlete performing a kettlebell deadlift in a moody gym" loading="lazy" />
-          <span class="card-num">02 / STRENGTH</span></div>
+        <div class="card-img"><img src="images/img4.jpg" alt="Athlete performing a kettlebell deadlift in a moody gym" data-i18n-alt="altCard2" loading="lazy" />
+          <span class="card-num" data-i18n="card2num">02 / STRENGTH</span></div>
         <div class="card-body">
-          <h3>Strength <span class="serif-i">training</span></h3>
-          <p>Progressive, considered strength work that builds capability you can feel
+          <h3 data-i18n-html="card2h">Strength <span class="serif-i">training</span></h3>
+          <p data-i18n="card2p">Progressive, considered strength work that builds capability you can feel
             everywhere — in the gym, at work, and in everyday life. Stronger, step by step.</p>
-          <ul><li>Progressive load</li><li>Movement quality</li><li>Confidence</li></ul>
-          <button class="ask" data-open-moti data-goal="Build strength">Ask about this <span class="arr">&rarr;</span></button>
+          <ul><li data-i18n="c2a">Progressive load</li><li data-i18n="c2b">Movement quality</li><li data-i18n="c2c">Confidence</li></ul>
+          <button class="ask" data-open-moti data-i18n-html="askAbout" data-goal="Build strength">Ask about this <span class="arr">&rarr;</span></button>
         </div>
       </article>
       <article class="card dark rv rv-d2">
-        <div class="card-img"><img src="images/img5.jpg" alt="Client following an online coaching session on a laptop at home" loading="lazy" />
-          <span class="card-num">03 / ONLINE</span></div>
+        <div class="card-img"><img src="images/img5.jpg" alt="Client following an online coaching session on a laptop at home" data-i18n-alt="altCard3" loading="lazy" />
+          <span class="card-num" data-i18n="card3num">03 / ONLINE</span></div>
         <div class="card-body">
-          <h3>Online <span class="serif-i">coaching</span></h3>
-          <p>The same personal approach, wherever you are. A plan that travels with you,
+          <h3 data-i18n-html="card3h">Online <span class="serif-i">coaching</span></h3>
+          <p data-i18n="card3p">The same personal approach, wherever you are. A plan that travels with you,
             check-ins that keep you honest, and guidance that adapts as life changes.</p>
-          <ul><li>Train anywhere</li><li>Regular check-ins</li><li>Flexible</li></ul>
-          <button class="ask" data-open-moti data-goal="Find a steadier routine">Ask about this <span class="arr">&rarr;</span></button>
+          <ul><li data-i18n="c3a">Train anywhere</li><li data-i18n="c3b">Regular check-ins</li><li data-i18n="c3c">Flexible</li></ul>
+          <button class="ask" data-open-moti data-i18n-html="askAbout" data-goal="Find a steadier routine">Ask about this <span class="arr">&rarr;</span></button>
         </div>
       </article>
     </div>
@@ -174,33 +175,33 @@
 <section class="method" id="method">
   <div class="method-grid">
     <div class="method-img">
-      <img src="images/img6.jpg" alt="Athlete training with battle ropes in a dark gym" loading="lazy" />
-      <p class="method-caption">A practice that<br/><span class="serif-i">grows with you.</span></p>
+      <img src="images/img6.jpg" alt="Athlete training with battle ropes in a dark gym" data-i18n-alt="altMethod" loading="lazy" />
+      <p class="method-caption" data-i18n-html="methodCaption">A practice that<br/><span class="serif-i">grows with you.</span></p>
     </div>
     <div class="method-copy">
-      <p class="eyebrow rv">The method</p>
-      <h2 class="rv rv-d1">Progress with<br/><span class="serif-i">a purpose.</span></h2>
-      <p class="rv rv-d2">No random workouts, no chasing exhaustion for its own sake.
+      <p class="eyebrow rv" data-i18n="methodEyebrow">The method</p>
+      <h2 class="rv rv-d1" data-i18n-html="methodH">Progress with<br/><span class="serif-i">a purpose.</span></h2>
+      <p class="rv rv-d2" data-i18n="methodIntro">No random workouts, no chasing exhaustion for its own sake.
         A simple cycle that repeats as you grow — tap each step to see how it works.</p>
       <div class="steps rv rv-d2" id="steps">
         <div class="step open">
-          <button aria-expanded="true"><span class="n">01</span><span class="t">Understand</span><span class="plus">+</span></button>
-          <div class="step-body"><p>We start with a real conversation: your goals, your history,
+          <button aria-expanded="true"><span class="n">01</span><span class="t" data-i18n="step1t">Understand</span><span class="plus">+</span></button>
+          <div class="step-body"><p data-i18n="step1p">We start with a real conversation: your goals, your history,
             what has worked before and what has not. Your starting point is the plan&rsquo;s foundation.</p></div>
         </div>
         <div class="step">
-          <button aria-expanded="false"><span class="n">02</span><span class="t">Build</span><span class="plus">+</span></button>
-          <div class="step-body"><p>Training is built around your life — the time you have, the
+          <button aria-expanded="false"><span class="n">02</span><span class="t" data-i18n="step2t">Build</span><span class="plus">+</span></button>
+          <div class="step-body"><p data-i18n="step2p">Training is built around your life — the time you have, the
             equipment you can reach, the energy you bring. A plan you can actually keep.</p></div>
         </div>
         <div class="step">
-          <button aria-expanded="false"><span class="n">03</span><span class="t">Progress</span><span class="plus">+</span></button>
-          <div class="step-body"><p>As you adapt, the work evolves with you — a little more load,
+          <button aria-expanded="false"><span class="n">03</span><span class="t" data-i18n="step3t">Progress</span><span class="plus">+</span></button>
+          <div class="step-body"><p data-i18n="step3p">As you adapt, the work evolves with you — a little more load,
             a little more skill, a little more confidence. Progress you can point to.</p></div>
         </div>
         <div class="step">
-          <button aria-expanded="false"><span class="n">04</span><span class="t">Refine</span><span class="plus">+</span></button>
-          <div class="step-body"><p>Goals change, life changes. We review, adjust and refine —
+          <button aria-expanded="false"><span class="n">04</span><span class="t" data-i18n="step4t">Refine</span><span class="plus">+</span></button>
+          <div class="step-body"><p data-i18n="step4p">Goals change, life changes. We review, adjust and refine —
             so the practice keeps fitting the person you are becoming.</p></div>
         </div>
       </div>
@@ -212,21 +213,21 @@
 <section class="sec" id="stories">
   <div class="wrap stories-grid">
     <figure class="stories-img rv" style="margin:0">
-      <img src="images/img7.jpg" alt="Coach discussing training goals with a client during a session" loading="lazy" style="object-position:50% 24%" />
-      <figcaption><b>Every path is personal</b>
+      <img src="images/img7.jpg" alt="Coach discussing training goals with a client during a session" data-i18n-alt="altStories" loading="lazy" style="object-position:50% 24%" />
+      <figcaption data-i18n-html="storiesFig"><b>Every path is personal</b>
         Wherever you are starting from, there is a way forward that fits you.</figcaption>
     </figure>
     <div>
       <span class="quote-mark rv">&ldquo;</span>
-      <h2 class="rv rv-d1">No two paths<br/>look the <span class="serif-i">same.</span></h2>
-      <p class="rv rv-d2" style="color:var(--mut);font-size:16.5px;line-height:1.78;max-width:560px;margin:26px 0 0">
+      <h2 class="rv rv-d1" data-i18n-html="storiesH">No two paths<br/>look the <span class="serif-i">same.</span></h2>
+      <p class="rv rv-d2" style="color:var(--mut);font-size:16.5px;line-height:1.78;max-width:560px;margin:26px 0 0" data-i18n="storiesP">
         Some people arrive ready to chase a big goal. Others just want to move without
         second-guessing themselves. The coaching adapts — pick the starting point
         that sounds most like you.</p>
-      <div class="paths rv rv-d2" role="tablist" aria-label="Starting points">
-        <button class="path-btn active" data-path="0" role="tab" aria-selected="true">Starting out</button>
-        <button class="path-btn" data-path="1" role="tab" aria-selected="false">Coming back</button>
-        <button class="path-btn" data-path="2" role="tab" aria-selected="false">Levelling up</button>
+      <div class="paths rv rv-d2" role="tablist" aria-label="Starting points" data-i18n-aria="pathsAria">
+        <button class="path-btn active" data-path="0" role="tab" aria-selected="true" data-i18n="pathBtn1">Starting out</button>
+        <button class="path-btn" data-path="1" role="tab" aria-selected="false" data-i18n="pathBtn2">Coming back</button>
+        <button class="path-btn" data-path="2" role="tab" aria-selected="false" data-i18n="pathBtn3">Levelling up</button>
       </div>
       <div class="path-panel rv rv-d3" id="pathPanel">
         <h3 id="pathTitle"></h3><p id="pathText"></p>
@@ -245,10 +246,10 @@
       <circle cx="550" cy="550" r="535" stroke="rgba(255,255,255,.1)"/>
     </svg>
   </div>
-  <h2 class="rv">Make room for<br/><span class="serif-i">your strength.</span></h2>
-  <p class="rv rv-d1">It starts with one honest conversation about where you are
+  <h2 class="rv" data-i18n-html="ctaH">Make room for<br/><span class="serif-i">your strength.</span></h2>
+  <p class="rv rv-d1" data-i18n="ctaP">It starts with one honest conversation about where you are
     and where you would like to be. No pressure, no obligation.</p>
-  <button class="btn btn-white rv rv-d2" data-open-moti>Let&rsquo;s start a conversation <span class="arr">&rarr;</span></button>
+  <button class="btn btn-white rv rv-d2" data-open-moti data-i18n-html="ctaBtn">Let&rsquo;s start a conversation <span class="arr">&rarr;</span></button>
 </section>
 
 <!-- ============ FAQ ============ -->
@@ -256,40 +257,40 @@
   <div class="wrap faq-grid">
     <div class="faq-side">
       <p class="eyebrow rv" style="color:var(--terra);display:flex;align-items:center;gap:14px;margin-bottom:22px">
-        <span style="width:44px;height:1px;background:var(--terra);display:inline-block"></span>Questions</p>
-      <h2 class="rv rv-d1">Before we<br/><span class="serif-i">get started.</span></h2>
-      <p class="rv rv-d2">The things people usually ask first. Anything else on your mind?
+        <span style="width:44px;height:1px;background:var(--terra);display:inline-block"></span><span data-i18n="faqEyebrow">Questions</span></p>
+      <h2 class="rv rv-d1" data-i18n-html="faqH">Before we<br/><span class="serif-i">get started.</span></h2>
+      <p class="rv rv-d2" data-i18n="faqIntro">The things people usually ask first. Anything else on your mind?
         MOTI can help you shape your first message.</p>
-      <button class="btn btn-ink rv rv-d3" style="margin-top:32px" data-open-moti>Talk to MOTI <span class="arr">&rarr;</span></button>
+      <button class="btn btn-ink rv rv-d3" style="margin-top:32px" data-open-moti data-i18n-html="talkMotiArr">Talk to MOTI <span class="arr">&rarr;</span></button>
     </div>
     <div class="rv rv-d1" id="faqList">
       <div class="faq-item open">
-        <button aria-expanded="true"><span class="qn">01</span>Who is personal training for?<span class="plus">+</span></button>
-        <div class="faq-body"><p>Anyone who wants guidance that fits them personally — whether
+        <button aria-expanded="true"><span class="qn">01</span><span data-i18n="faq1q">Who is personal training for?</span><span class="plus">+</span></button>
+        <div class="faq-body"><p data-i18n="faq1a">Anyone who wants guidance that fits them personally — whether
           you are brand new to training, returning after a break, or working toward a specific
           goal. The coaching meets you where you are.</p></div>
       </div>
       <div class="faq-item">
-        <button aria-expanded="false"><span class="qn">02</span>Do I need previous gym experience?<span class="plus">+</span></button>
-        <div class="faq-body"><p>Not at all. Many people start with no gym background. We begin
+        <button aria-expanded="false"><span class="qn">02</span><span data-i18n="faq2q">Do I need previous gym experience?</span><span class="plus">+</span></button>
+        <div class="faq-body"><p data-i18n="faq2a">Not at all. Many people start with no gym background. We begin
           with the fundamentals, build confidence in how you move, and progress at a pace
           that feels right for you.</p></div>
       </div>
       <div class="faq-item">
-        <button aria-expanded="false"><span class="qn">03</span>Do you offer online coaching?<span class="plus">+</span></button>
-        <div class="faq-body"><p>Yes. Online coaching brings the same personal approach to
+        <button aria-expanded="false"><span class="qn">03</span><span data-i18n="faq3q">Do you offer online coaching?</span><span class="plus">+</span></button>
+        <div class="faq-body"><p data-i18n="faq3a">Yes. Online coaching brings the same personal approach to
           wherever you train — a plan built around your life, with regular check-ins
           and adjustments as you progress.</p></div>
       </div>
       <div class="faq-item">
-        <button aria-expanded="false"><span class="qn">04</span>How do I get started?<span class="plus">+</span></button>
-        <div class="faq-body"><p>With a conversation. Tell MOTI what you would like more room
+        <button aria-expanded="false"><span class="qn">04</span><span data-i18n="faq4q">How do I get started?</span><span class="plus">+</span></button>
+        <div class="faq-body"><p data-i18n="faq4a">With a conversation. Tell MOTI what you would like more room
           for, and use that as the start of your first message — or reach out through the
           contact details below once they are published.</p></div>
       </div>
       <div class="faq-item">
-        <button aria-expanded="false"><span class="qn">05</span>Where are sessions held?<span class="plus">+</span></button>
-        <div class="faq-body"><p>Session locations are confirmed directly with the coach
+        <button aria-expanded="false"><span class="qn">05</span><span data-i18n="faq5q">Where are sessions held?</span><span class="plus">+</span></button>
+        <div class="faq-body"><p data-i18n="faq5a">Session locations are confirmed directly with the coach
           when you get in touch, alongside the option of training online from anywhere.</p></div>
       </div>
     </div>
@@ -301,16 +302,16 @@
   <div class="wrap contact-grid">
     <div class="contact-copy">
       <p class="eyebrow rv" style="color:var(--terra);display:flex;align-items:center;gap:14px;margin-bottom:22px">
-        <span style="width:44px;height:1px;background:var(--terra);display:inline-block"></span>Contact</p>
-      <h2 class="rv rv-d1">Your goals deserve<br/><span class="serif-i">a real conversation.</span></h2>
-      <p class="rv rv-d2">No forms that disappear into the void, no pressure to commit.
+        <span style="width:44px;height:1px;background:var(--terra);display:inline-block"></span><span data-i18n="navContact">Contact</span></p>
+      <h2 class="rv rv-d1" data-i18n-html="contactH">Your goals deserve<br/><span class="serif-i">a real conversation.</span></h2>
+      <p class="rv rv-d2" data-i18n="contactP">No forms that disappear into the void, no pressure to commit.
         Just a conversation about what you want, what is realistic, and whether
         coaching together is the right fit.</p>
-      <button class="btn btn-terra rv rv-d3" style="margin-top:34px" data-open-moti>
+      <button class="btn btn-terra rv rv-d3" style="margin-top:34px" data-open-moti data-i18n-html="prepareMsg">
         Prepare my first message <span class="arr">&rarr;</span></button>
     </div>
     <div class="details rv rv-d1">
-      <div class="details-head"><span class="eyebrow">The details</span><span>Fastest reply</span></div>
+      <div class="details-head"><span class="eyebrow" data-i18n="detailsHead">The details</span><span data-i18n="fastestReply">Fastest reply</span></div>
       <div class="detail-row">
         <a class="detail detail-snap" href="https://www.snapchat.com/add/pricilladegrant" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24"><path d="M12 3c2.8 0 4.5 2 4.5 4.8 0 1 .2 2 .7 2.8.4.7 1.2 1 1.9 1.2-.3 1-1.2 1.6-2.2 1.9.2.8.8 1.4 1.6 1.7-.7.8-1.9 1-3 .7-.8-.2-1.6-.4-2.5-.4s-1.7.2-2.5.4c-1.1.3-2.3.1-3-.7.8-.3 1.4-.9 1.6-1.7-1-.3-1.9-.9-2.2-1.9.7-.2 1.5-.5 1.9-1.2.5-.8.7-1.8.7-2.8C7.5 5 9.2 3 12 3Z"/></svg>
@@ -318,14 +319,14 @@
         </a>
         <div class="detail">
           <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
-          <b>Instagram</b><span>Coach details pending</span>
+          <b>Instagram</b><span data-i18n="detailsPending">Coach details pending</span>
         </div>
         <div class="detail">
           <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-16.6 4.6L3 21l4.5-1.3A9 9 0 0 1 21 12Z"/><path d="M8.5 10.5c.5 2.5 2.5 4.5 5 5l1.5-1.5 2.5 1c-.3 1.7-1.6 2.5-3.2 2.3C9.6 16.7 7.3 14.4 6.7 9.7 6.5 8.1 7.3 6.8 9 6.5l1 2.5-1.5 1.5Z"/></svg>
-          <b>WhatsApp</b><span>Coach details pending</span>
+          <b>WhatsApp</b><span data-i18n="detailsPending">Coach details pending</span>
         </div>
       </div>
-      <p class="details-note"><b>Message Dahlia on Snapchat: @pricilladegrant.</b>
+      <p class="details-note" data-i18n-html="detailsNote"><b>Message Dahlia on Snapchat: @pricilladegrant.</b>
         MOTI can help you draft your first message so it is ready to copy and paste
         into Snapchat.</p>
     </div>
@@ -339,45 +340,45 @@
     <div class="foot-grid">
       <div class="foot-brand">
         <b>THE <i>/</i> COACH</b>
-        <p>Personal training that meets you where you are — and helps you move
+        <p data-i18n="footBrandP">Personal training that meets you where you are — and helps you move
           toward the strongest version of yourself.</p>
       </div>
       <div>
-        <h4>Explore</h4>
+        <h4 data-i18n="footExplore">Explore</h4>
         <nav class="foot-links">
-          <a href="#about">About</a><a href="#training">Training</a><a href="#method">Method</a>
-          <a href="#stories">Stories</a><a href="#faq">Questions</a>
+          <a href="#about" data-i18n="navAbout">About</a><a href="#training" data-i18n="navTraining">Training</a><a href="#method" data-i18n="navMethod">Method</a>
+          <a href="#stories" data-i18n="navStories">Stories</a><a href="#faq" data-i18n="faqEyebrow">Questions</a>
         </nav>
       </div>
       <div>
-        <h4>Start</h4>
+        <h4 data-i18n="footStart">Start</h4>
         <nav class="foot-links">
-          <a href="#contact">Contact</a>
-          <a href="#" data-open-moti>Talk to MOTI</a>
-          <a href="#top">Back to top &uarr;</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
+          <a href="#" data-open-moti data-i18n="talkMoti">Talk to MOTI</a>
+          <a href="#top" data-i18n-html="backTop">Back to top &uarr;</a>
         </nav>
       </div>
     </div>
     <div class="foot-word" aria-hidden="true">The / Coach</div>
     <div class="foot-bar">
-      <span>&copy; <span id="year"></span> THE / COACH — Personal Training</span>
-      <span>Your goals · Your pace · Your strong</span>
+      <span>&copy; <span id="year"></span> <span data-i18n="footCopy">THE / COACH — Personal Training</span></span>
+      <span data-i18n="footTagline">Your goals · Your pace · Your strong</span>
     </div>
   </div>
 </footer>
 
-<aside class="offer" id="offer" aria-label="Welcome offer">
-  <button class="offer-x" id="offerDismiss" type="button" aria-label="Dismiss offer">&times;</button>
-  <p class="eyebrow">Welcome offer</p>
-  <p class="offer-text" id="offerText">A special welcome offer for new clients — ask Dahlia for today's details.</p>
+<aside class="offer" id="offer" aria-label="Welcome offer" data-i18n-aria="offerAria">
+  <button class="offer-x" id="offerDismiss" type="button" aria-label="Dismiss offer" data-i18n-aria="offerDismissAria">&times;</button>
+  <p class="eyebrow" data-i18n="offerEyebrow">Welcome offer</p>
+  <p class="offer-text" id="offerText" data-i18n="offerText">A special welcome offer for new clients — ask Dahlia for today's details.</p>
   <p class="offer-clock" id="offerClock" role="timer" aria-live="off">08:00:00</p>
-  <button class="btn btn-terra offer-cta" type="button" data-open-moti>Claim your offer <span class="arr">&rarr;</span></button>
+  <button class="btn btn-terra offer-cta" type="button" data-open-moti data-i18n-html="offerClaim">Claim your offer <span class="arr">&rarr;</span></button>
 </aside>
 
 <!-- ============ MOTI ============ -->
 <button class="moti-fab" id="motiFab" data-open-moti aria-haspopup="dialog">
   <svg class="robot" aria-hidden="true"><use href="#moti"/></svg>
-  Talk to MOTI <span class="dot"></span>
+  <span data-i18n="talkMoti">Talk to MOTI</span> <span class="dot"></span>
 </button>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="motiTitle" aria-hidden="true">
@@ -389,64 +390,65 @@
         for your first message to the coach. It takes less than a minute.</div>
     </div>
     <div class="modal-main">
-      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <button class="modal-close" id="modalClose" aria-label="Close" data-i18n-aria="closeAria">&times;</button>
 
       <div id="motiStep1">
-        <p class="eyebrow">Start here</p>
-        <h3 id="motiTitle">What would you like<br/><span class="serif-i">more room for?</span></h3>
-        <p class="modal-sub">Pick the one that feels closest. There is no wrong answer —
+        <p class="eyebrow" data-i18n="motiStart">Start here</p>
+        <h3 id="motiTitle" data-i18n-html="motiTitle">What would you like<br/><span class="serif-i">more room for?</span></h3>
+        <p class="modal-sub" data-i18n="motiSub">Pick the one that feels closest. There is no wrong answer —
           it simply gives the conversation a starting point.</p>
-        <div class="opts" id="opts" role="radiogroup" aria-label="Your goal"></div>
+        <div class="opts" id="opts" role="radiogroup" aria-label="Your goal" data-i18n-aria="goalAria"></div>
         <div class="moti-chat">
-          <p class="eyebrow">Or ask MOTI anything</p>
+          <p class="eyebrow" data-i18n="askEyebrow">Or ask MOTI anything</p>
           <div class="chat-log" id="chatLog" aria-live="polite"></div>
           <form class="chat-form" id="chatForm">
-            <input id="chatInput" type="text" maxlength="1000" autocomplete="off" placeholder="Ask about online coaching…" aria-label="Ask MOTI" />
-            <button class="btn btn-ink" type="submit">Ask</button>
+            <input id="chatInput" type="text" maxlength="1000" autocomplete="off" placeholder="Ask about online coaching…" data-i18n-ph="chatPh" aria-label="Ask MOTI" data-i18n-aria="askMotiAria" />
+            <button class="btn btn-ink" type="submit" data-i18n="askBtn">Ask</button>
           </form>
-          <p class="chat-note">Live chat replies are generated by Google Gemini when switched on. Please don't share sensitive health details.</p>
+          <p class="chat-note" data-i18n="chatNote">Live chat replies are generated by Google Gemini when switched on. Please don't share sensitive health details.</p>
         </div>
         <div class="modal-actions">
-          <button class="btn btn-ink" id="toStep2" disabled>Continue <span class="arr">&rarr;</span></button>
+          <button class="btn btn-ink" id="toStep2" disabled data-i18n-html="continueBtn">Continue <span class="arr">&rarr;</span></button>
         </div>
         <div class="step-dots"><i class="on"></i><i></i><i></i></div>
       </div>
 
       <div id="motiStep2" class="hidden">
-        <p class="eyebrow">One more thing</p>
-        <h3>Anything the coach<br/><span class="serif-i">should know?</span></h3>
-        <p class="modal-sub">Optional — a sentence or two about your experience, your
+        <p class="eyebrow" data-i18n="step2Eyebrow">One more thing</p>
+        <h3 data-i18n-html="step2Title">Anything the coach<br/><span class="serif-i">should know?</span></h3>
+        <p class="modal-sub" data-i18n="step2Sub">Optional — a sentence or two about your experience, your
           schedule, or what has held you back before.</p>
                 <div class="q-grid">
-          <label>Experience<select id="qExperience"><option value="">Select…</option><option>Complete beginner</option><option>Some experience</option><option>Training regularly</option><option>Returning after a break</option></select></label>
-          <label>Days per week<select id="qDays"><option value="">Select…</option><option>2 days</option><option>3 days</option><option>4 days</option><option>5+ days</option><option>Not sure yet</option></select></label>
-          <label>Equipment<select id="qEquipment"><option value="">Select…</option><option>Full gym</option><option>Dumbbells at home</option><option>Bodyweight only</option><option>Not sure yet</option></select></label>
-          <label>Timeline<select id="qTimeline"><option value="">Select…</option><option>Start as soon as possible</option><option>Within a month</option><option>Just exploring</option></select></label>
-          <label>Limitations or injuries (optional)<input id="qLimitations" type="text" maxlength="200" placeholder="Prefer not to say is fine" /></label>
-          <label>Your name (optional)<input id="qName" type="text" maxlength="80" autocomplete="name" /></label>
-          <label>Preferred contact (optional)<input id="qContact" type="text" maxlength="120" placeholder="Snapchat, Instagram, email…" /></label>
+          <label><span data-i18n="qExp">Experience</span><select id="qExperience"><option value="" data-i18n="selectPh">Select…</option><option value="Complete beginner" data-i18n="optExp1">Complete beginner</option><option value="Some experience" data-i18n="optExp2">Some experience</option><option value="Training regularly" data-i18n="optExp3">Training regularly</option><option value="Returning after a break" data-i18n="optExp4">Returning after a break</option></select></label>
+          <label><span data-i18n="qDays">Days per week</span><select id="qDays"><option value="" data-i18n="selectPh">Select…</option><option value="2 days" data-i18n="optDays1">2 days</option><option value="3 days" data-i18n="optDays2">3 days</option><option value="4 days" data-i18n="optDays3">4 days</option><option value="5+ days" data-i18n="optDays4">5+ days</option><option value="Not sure yet" data-i18n="optNotSure">Not sure yet</option></select></label>
+          <label><span data-i18n="qEquip">Equipment</span><select id="qEquipment"><option value="" data-i18n="selectPh">Select…</option><option value="Full gym" data-i18n="optEquip1">Full gym</option><option value="Dumbbells at home" data-i18n="optEquip2">Dumbbells at home</option><option value="Bodyweight only" data-i18n="optEquip3">Bodyweight only</option><option value="Not sure yet" data-i18n="optNotSure">Not sure yet</option></select></label>
+          <label><span data-i18n="qTimeline">Timeline</span><select id="qTimeline"><option value="" data-i18n="selectPh">Select…</option><option value="Start as soon as possible" data-i18n="optTime1">Start as soon as possible</option><option value="Within a month" data-i18n="optTime2">Within a month</option><option value="Just exploring" data-i18n="optTime3">Just exploring</option></select></label>
+          <label><span data-i18n="qLimit">Limitations or injuries (optional)</span><input id="qLimitations" type="text" maxlength="200" placeholder="Prefer not to say is fine" data-i18n-ph="limitPh" /></label>
+          <label><span data-i18n="qName">Your name (optional)</span><input id="qName" type="text" maxlength="80" autocomplete="name" /></label>
+          <label><span data-i18n="qContact">Preferred contact (optional)</span><input id="qContact" type="text" maxlength="120" placeholder="Snapchat, Instagram, email…" data-i18n-ph="contactPh" /></label>
         </div>
-<textarea id="motiNote" placeholder="e.g. I trained a few years ago and want to get back into a routine that fits around work…"></textarea>
+<textarea id="motiNote" data-i18n-ph="notePh" placeholder="e.g. I trained a few years ago and want to get back into a routine that fits around work…"></textarea>
         <div class="modal-actions">
-          <button class="btn btn-ink" id="toStep3">See my starting point <span class="arr">&rarr;</span></button>
-          <button class="btn btn-line" id="backStep1">Back</button>
+          <button class="btn btn-ink" id="toStep3" data-i18n-html="seeStart">See my starting point <span class="arr">&rarr;</span></button>
+          <button class="btn btn-line" id="backStep1" data-i18n="backBtn">Back</button>
         </div>
         <div class="step-dots"><i class="on"></i><i class="on"></i><i></i></div>
       </div>
 
       <div id="motiStep3" class="hidden">
-        <p class="eyebrow">Your starting point</p>
-        <h3>Ready when<br/><span class="serif-i">you are.</span></h3>
+        <p class="eyebrow" data-i18n="step3Eyebrow">Your starting point</p>
+        <h3 data-i18n-html="step3Title">Ready when<br/><span class="serif-i">you are.</span></h3>
         <div class="summary">
-          <p class="eyebrow">Your first message</p>
+          <p class="eyebrow" data-i18n="summaryEyebrow">Your first message</p>
           <p id="summaryText"></p>
         </div>
-        <p class="modal-sub">Send it to Dahlia on Snapchat <b>@pricilladegrant</b>. Snapchat
+        <p class="chat-note" data-i18n="summaryNote">Your message stays in English so Dahlia can read it.</p>
+        <p class="modal-sub" data-i18n-html="snapExplain">Send it to Dahlia on Snapchat <b>@pricilladegrant</b>. Snapchat
           doesn't support pre-filled messages, so we'll copy your message first — just paste it there.</p>
         <div class="modal-actions">
-          <button class="btn btn-terra" id="snapBtn" type="button">Copy &amp; open Snapchat</button>
-          <button class="btn btn-line" id="copyBtn">Copy my message</button>
-          <button class="btn btn-line" id="restartBtn">Start again</button>
+          <button class="btn btn-terra" id="snapBtn" type="button" data-i18n="snapBtn">Copy &amp; open Snapchat</button>
+          <button class="btn btn-line" id="copyBtn" data-i18n="copyBtn">Copy my message</button>
+          <button class="btn btn-line" id="restartBtn" data-i18n="restartBtn">Start again</button>
         </div>
         <div class="step-dots"><i class="on"></i><i class="on"></i><i class="on"></i></div>
       </div>

@@ -461,3 +461,10 @@ html[data-theme="dark"] .step-dots i{background:#3a342c}
 html[data-theme="dark"] .step-dots i.on{background:var(--terra)}
 html[data-theme="dark"] .moti-fab{background:#131210;color:#f5f1ea}
 html[data-theme="dark"] .offer{background:#131210;color:#f5f1ea}
+
+/* ===== Language switcher (matches nav design) ===== */
+.lang-switch{display:flex;align-items:center;gap:2px;flex:none}
+.lang-switch button{background:none;border:0;color:inherit;font-family:inherit;font-size:12px;font-weight:800;letter-spacing:.08em;padding:8px 5px;opacity:.55;cursor:pointer;transition:.35s var(--ease)}
+.lang-switch button:hover{opacity:1}
+.lang-switch button.on{opacity:1;color:var(--terra);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:560px){.lang-switch button{font-size:11px;padding:6px 3px}}
