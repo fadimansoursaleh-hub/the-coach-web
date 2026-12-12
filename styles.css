@@ -517,3 +517,93 @@ html[data-theme="dark"] .modal{--d-bg:#1e1a16;--d-ink:#f5f1ea;--d-mut:#c9c1b4;
 /* chat is its own tab panel now, not below the fold */
 .moti-chat{margin-top:26px;border-top:0;padding-top:0}
 @media(max-width:560px){.moti-tab{padding:9px 13px;font-size:12.5px}}
+
+/* ===== MOTI dialog layout/scroll fix =====
+   Root cause of the clipped, unscrollable dialog: grid items default to
+   min-height:auto, so .modal-main refused to shrink below its content
+   height, the modal overflowed the viewport, and overflow:hidden on
+   .modal clipped the bottom (incl. the chat Send button) with no scroll.
+   Fix: cap the modal, let grid children shrink (min-height:0), and give
+   each panel its own internal scroll region with sticky action bars. */
+.overlay{padding:clamp(10px,2.5dvh,24px) clamp(10px,3vw,24px);
+  overscroll-behavior:contain}
+.modal{width:min(880px,100%);max-height:min(92dvh,820px);
+  grid-template-rows:minmax(0,1fr);min-height:0;overflow:hidden}
+.modal-side{min-height:0;min-width:0;overflow:hidden}
+.modal-main{display:flex;flex-direction:column;min-height:0;min-width:0;
+  overflow:hidden;position:relative;
+  padding:clamp(24px,4vw,46px)}
+/* close + tabs stay put: the scroll regions are below them */
+.modal-close{position:absolute;top:16px;right:16px;margin:0;z-index:7;
+  background:var(--d-bg);color:var(--d-ink);border-color:var(--d-line)}
+.moti-tabs{flex:none}
+/* guided steps scroll internally; actions stick to the panel bottom */
+#motiGuided{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;
+  overscroll-behavior:contain;scrollbar-gutter:stable;
+  padding-right:6px;margin-right:-6px}
+#motiGuided.hidden{display:none!important}
+.modal-actions{position:sticky;bottom:0;z-index:4;background:var(--d-bg);
+  margin-top:26px;padding:14px 0 calc(10px + env(safe-area-inset-bottom,0px));
+  box-shadow:0 -14px 18px -14px rgba(0,0,0,.35)}
+.step-dots{margin-top:6px;padding-bottom:4px}
+/* chat: header fixed, message list scrolls, input+Send pinned at bottom */
+#motiAsk{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+#motiAsk.hidden{display:none!important}
+#motiAsk>.eyebrow,#motiAsk>h3,#motiAsk>.modal-sub{flex:none}
+.moti-chat{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;margin-top:18px}
+.chat-log{flex:1 1 auto;min-height:72px;overflow-y:auto;overflow-x:hidden;
+  overscroll-behavior:contain;scrollbar-gutter:stable;
+  align-content:start;padding:2px 6px 8px 0;margin-top:0}
+.chat-form{flex:none;align-items:center;margin-top:10px;
+  padding-bottom:calc(2px + env(safe-area-inset-bottom,0px))}
+.chat-form .btn{flex:none;white-space:nowrap}
+.chat-note{flex:none}
+.bubble{overflow-wrap:anywhere}
+/* visible, styled scrollbars in the dialog scroll regions */
+#motiGuided,.chat-log{scrollbar-width:thin;
+  scrollbar-color:var(--terra) transparent}
+#motiGuided::-webkit-scrollbar,.chat-log::-webkit-scrollbar{width:8px}
+#motiGuided::-webkit-scrollbar-thumb,.chat-log::-webkit-scrollbar-thumb{
+  background:var(--terra);border-radius:99px}
+#motiGuided::-webkit-scrollbar-track,.chat-log::-webkit-scrollbar-track{
+  background:transparent}
+/* shorter desktop windows: slim the decorative side, compact the panel */
+@media(min-width:1021px) and (max-height:780px){
+  .modal{grid-template-columns:.6fr 1.4fr}
+  .modal-side{padding:28px 26px}
+  .robot-big{width:84px;height:84px;margin-top:2px}
+  .modal-side .speech{margin-top:16px;padding:14px 16px;font-size:13.5px}
+  .modal-main{padding:26px 34px}
+  .modal-main h3{font-size:clamp(26px,3.4vw,36px)}
+  .opts{margin-top:20px;gap:9px}
+  .opt{padding:13px 16px;min-height:48px}
+  .moti-tabs{margin-bottom:20px}
+}
+@media(min-width:1021px) and (max-height:620px){
+  .modal-side .speech{display:none}
+  .robot-big{width:62px;height:62px}
+  .modal-sub{display:none}
+}
+/* tablet/phone: side becomes a compact header, main keeps the rest */
+@media(max-width:1020px){
+  .modal{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);
+    overflow:hidden;max-height:min(94dvh,820px)}
+  .modal-side{padding:16px 20px 12px;flex-direction:row;align-items:center;
+    justify-content:center;gap:14px}
+  .robot-big{width:52px;height:52px;margin:0}
+  .modal-side .name{margin:0}
+  .modal-side .speech{display:none}
+  .modal-main{padding:22px 20px 18px}
+  .modal-main h3{font-size:clamp(26px,7vw,34px)}
+  .moti-tabs{max-width:calc(100% - 52px);margin:0 52px 18px 0}
+  .opts{margin-top:20px}
+  .opt{padding:14px 16px}
+  .opt:hover{transform:none}
+}
+@media(max-width:420px){
+  .overlay{padding:8px}
+  .modal{border-radius:20px;max-height:calc(100dvh - 16px)}
+  .chat-form{gap:8px}
+  .chat-form input{padding:12px 14px}
+  .moti-tab{padding:9px 11px}
+}

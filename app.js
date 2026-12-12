@@ -1030,6 +1030,8 @@ var I18N = {
   function scrollDialogTop(){
     if(modalMain) modalMain.scrollTop = 0;
     if(modalEl) modalEl.scrollTop = 0;
+    var guided = document.getElementById("motiGuided");
+    if(guided) guided.scrollTop = 0;
   }
   function showPanel(which){
     var ask = which === "ask";
@@ -1063,12 +1065,14 @@ var I18N = {
     overlay.classList.add("open");
     overlay.setAttribute("aria-hidden","false");
     document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
     document.getElementById("modalClose").focus();
   }
   function closeMoti(){
     overlay.classList.remove("open");
     overlay.setAttribute("aria-hidden","true");
     document.body.style.overflow = "";
+    document.documentElement.style.overflow = "";
     if(lastFocus) lastFocus.focus();
   }
   document.querySelectorAll("[data-open-moti]").forEach(function(el){
@@ -1189,7 +1193,9 @@ var I18N = {
   function esc(t){ return t.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
   function bubble(text, who){
     var d = document.createElement("div"); d.className = "bubble " + who; d.textContent = text;
-    chatLog.appendChild(d); return d;
+    chatLog.appendChild(d);
+    chatLog.scrollTop = chatLog.scrollHeight;
+    return d;
   }
   chatForm.addEventListener("submit", function(e){
     e.preventDefault();
