@@ -1358,3 +1358,10 @@ body.moti-open .moti-teaser{opacity:0;pointer-events:none;
   .hero-copy .offer{position:relative}
   .cards{position:relative}
 }
+
+/* Mobile: STRONGER on one line, never break the R */
+@media(max-width:768px){
+  .hero-copy h1,.hero h1{font-size:clamp(38px,11.5vw,54px);letter-spacing:-.01em}
+  .hero-copy h1 .line,.hero h1 .line{white-space:nowrap}
+}
+@media(max-width:768px){.hero-copy h1{white-space:nowrap}.hero-copy h1 .l2{display:block;white-space:nowrap}}
