@@ -298,7 +298,145 @@ var I18N = {
   "leadPrivacy": "🔒 Your details are only used to reply to your question.",
   "leadInvalid": "Please add your name, a valid email and your question 🙏",
   "leadSuccessWhats": "Done! 🎉 Your question is ready in WhatsApp — just press send there and we’ll get back to you.",
-  "leadSuccessSnap": "Done! 🎉 I copied your question — paste it in Snapchat and we’ll get back to you."
+  "leadSuccessSnap": "Done! 🎉 I copied your question — paste it in Snapchat and we’ll get back to you.",
+  "toolsEyebrow": "Your pocket coach",
+  "toolsH": "Small tools,<br/><span class='serif-i'>every day.</span>",
+  "todayTitle": "Today",
+  "streakDays": "day streak",
+  "checkinBtn": "Check in for today ✅",
+  "checkinDone": "Checked in — see you tomorrow 💪",
+  "welcomeBack": "Welcome back, {name}! 👋",
+  "welcomeBackNoName": "Welcome back! 👋",
+  "resumeBtn": "Resume with MOTI",
+  "sendAgainBtn": "Copy & open Snapchat",
+  "bmiTitle": "BMI calculator",
+  "bmiUnitsAria": "Units",
+  "bmiMetric": "Metric",
+  "bmiImperial": "Imperial",
+  "bmiHeightCm": "Height (cm)",
+  "bmiWeightKg": "Weight (kg)",
+  "bmiHeightFt": "Height (ft)",
+  "bmiHeightIn": "Height (in)",
+  "bmiWeightLb": "Weight (lb)",
+  "bmiResult": "Your BMI is {bmi} — {cat}",
+  "bmiUnder": "below the typical range",
+  "bmiTypical": "within the typical range",
+  "bmiOver": "above the typical range",
+  "bmiHigh": "well above the typical range",
+  "bmiNote": "BMI is a general guide only, not medical advice. Talk to Dahlia or a health professional about what is right for you.",
+  "timerTitle": "Workout timer",
+  "timerPresetsAria": "Timer presets",
+  "timerStart": "Start ▶️",
+  "timerPause": "Pause ⏸️",
+  "timerResume": "Resume ▶️",
+  "timerReset": "Reset",
+  "timerWork": "Work 💪",
+  "timerRest": "Rest 😮‍💨",
+  "timerReady": "Get ready…",
+  "timerDone": "Done! 🎉 Great work!",
+  "timerRound": "Round {r} of {n}",
+  "timerPreset": "{w}s work · {r}s rest × {n}",
+  "installTitle": "Get the app 📱",
+  "installText": "Install THE / COACH on your home screen for one-tap access, offline tools and MOTI anytime.",
+  "installBtn": "Install app",
+  "installIos": "On iPhone: tap Share, then “Add to Home Screen”.",
+  "installDone": "Installed — find COACH on your home screen 🎉",
+  "installUnavailable": "Use your browser menu and choose “Install app” or “Add to Home Screen”.",
+  "installBannerT": "Install THE / COACH",
+  "installBannerS": "One tap, straight from your home screen.",
+  "installDismissAria": "Dismiss install suggestion",
+  "updateReady": "A new version is ready ✨",
+  "updateBtn": "Update",
+  "tabBarAria": "App navigation",
+  "tabHome": "Home",
+  "tabTools": "Tools",
+  "tabContact": "Contact",
+  "tabWorkouts": "Workouts",
+  "tabProgress": "Progress",
+  "tabProfile": "Profile",
+  "woEyebrow": "Train today",
+  "woH": "Your workout,<br/><span class='serif-i'>your pace.</span>",
+  "woBeginnerT": "New here? Start light 🌱",
+  "woBeginnerP": "Form first, always. Pick a weight that feels easy, add a little each week, and ask MOTI or Dahlia whenever you are unsure. Small steps done often beat one huge day.",
+  "woTemplates": "Start from a template",
+  "tplBeginner": "Beginner · full body",
+  "tplIntermediate": "Intermediate · strength",
+  "tplAdvanced": "Advanced · push & pull",
+  "tplSuggested": "Suggested for you ✨",
+  "woSession": "Today's session",
+  "woAddExercise": "Add exercise",
+  "woCustomPh": "Or type your own exercise…",
+  "woAdd": "Add",
+  "woSets": "Sets",
+  "woReps": "Reps",
+  "woWeight": "Weight",
+  "woAddSet": "+ Set",
+  "woRemove": "Remove",
+  "woFinish": "Finish workout 🎉",
+  "woDiscard": "Discard",
+  "woEmpty": "No exercises yet. Pick a template above or add your first exercise 💪",
+  "woRest": "Rest timer",
+  "woSaved": "Workout saved 🎉 Great work!",
+  "woNeedSet": "Add at least one set with reps first 💪",
+  "woUnitKg": "kg",
+  "woUnitLb": "lb",
+  "woDiscardConfirm": "Discard this workout?",
+  "exSquat": "Squat",
+  "exBench": "Bench press",
+  "exDeadlift": "Deadlift",
+  "exRow": "Bent-over row",
+  "exOhp": "Overhead press",
+  "exLat": "Lat pulldown",
+  "exLegPress": "Leg press",
+  "exCurl": "Bicep curl",
+  "exTriceps": "Triceps pushdown",
+  "exLunge": "Lunges",
+  "exPushup": "Push-ups",
+  "exPlank": "Plank",
+  "exHipThrust": "Hip thrust",
+  "exRdl": "Romanian deadlift",
+  "pgEyebrow": "Your progress",
+  "pgH": "Small steps,<br/><span class='serif-i'>real proof.</span>",
+  "pgWeek": "Workouts this week",
+  "pgTotal": "Total workouts",
+  "pgVolume": "Training volume",
+  "pgPRs": "Personal records 🏆",
+  "pgHistory": "History",
+  "pgNoHistory": "No workouts yet — your first one will appear here 🌱",
+  "pgNoPR": "Finish a workout to set your first record 🏆",
+  "pgSets": "sets",
+  "pgDelete": "Delete",
+  "pgVolumeUnit": "kg total",
+  "waterTitle": "Water 💧",
+  "waterGoal": "Daily goal (glasses)",
+  "waterOf": "{n} of {goal} glasses",
+  "waterWeek": "Last 7 days",
+  "waterDone": "Goal reached 💧🎉",
+  "bwTitle": "Body weight ⚖️",
+  "bwPh": "Today's weight",
+  "bwSave": "Save",
+  "bwAvg": "7-day average",
+  "bwNoData": "Log your weight to see your trend ⚖️",
+  "bwLatest": "Latest",
+  "bwSaved": "Weight saved ⚖️",
+  "pfEyebrow": "Your profile",
+  "pfH": "Everything,<br/><span class='serif-i'>in one place.</span>",
+  "pfName": "Name",
+  "pfGoal": "Goal",
+  "pfLevel": "Level",
+  "pfGuide": "MOTI guide",
+  "pfLanguage": "Language",
+  "pfTheme": "Theme",
+  "pfThemeBtn": "Switch light / dark ◐",
+  "pfContact": "Message Dahlia on Snapchat",
+  "pfExport": "Export my data (JSON)",
+  "pfClear": "Clear my app data",
+  "pfClearConfirm": "Clear workouts, water, weight and profile from this device?",
+  "pfCleared": "App data cleared",
+  "pfNoProfile": "Chat with MOTI so we can personalize your plan 👋",
+  "pfStartMoti": "Start with MOTI",
+  "pfDataNote": "Your data lives only on this device. Export it anytime, or clear it whenever you like 🔒",
+  "pfNotSet": "Not set yet",
  },
  "es": {
   "docTitle": "THE / COACH — Entrenamiento personal",
@@ -584,7 +722,145 @@ var I18N = {
   "leadPrivacy": "🔒 Tus datos solo se usan para responder a tu pregunta.",
   "leadInvalid": "Añade tu nombre, un correo válido y tu pregunta 🙏",
   "leadSuccessWhats": "¡Listo! 🎉 Tu pregunta está preparada en WhatsApp: solo pulsa enviar allí y te responderemos.",
-  "leadSuccessSnap": "¡Listo! 🎉 Copié tu pregunta: pégala en Snapchat y te responderemos."
+  "leadSuccessSnap": "¡Listo! 🎉 Copié tu pregunta: pégala en Snapchat y te responderemos.",
+  "toolsEyebrow": "Tu coach de bolsillo",
+  "toolsH": "Herramientas pequeñas,<br/><span class='serif-i'>cada día.</span>",
+  "todayTitle": "Hoy",
+  "streakDays": "días de racha",
+  "checkinBtn": "Registrar hoy ✅",
+  "checkinDone": "Registrado — hasta mañana 💪",
+  "welcomeBack": "¡Hola de nuevo, {name}! 👋",
+  "welcomeBackNoName": "¡Hola de nuevo! 👋",
+  "resumeBtn": "Continuar con MOTI",
+  "sendAgainBtn": "Copiar y abrir Snapchat",
+  "bmiTitle": "Calculadora de IMC",
+  "bmiUnitsAria": "Unidades",
+  "bmiMetric": "Métrico",
+  "bmiImperial": "Imperial",
+  "bmiHeightCm": "Altura (cm)",
+  "bmiWeightKg": "Peso (kg)",
+  "bmiHeightFt": "Altura (pies)",
+  "bmiHeightIn": "Altura (pulgadas)",
+  "bmiWeightLb": "Peso (lb)",
+  "bmiResult": "Tu IMC es {bmi} — {cat}",
+  "bmiUnder": "por debajo del rango típico",
+  "bmiTypical": "dentro del rango típico",
+  "bmiOver": "por encima del rango típico",
+  "bmiHigh": "muy por encima del rango típico",
+  "bmiNote": "El IMC es solo una guía general, no consejo médico. Habla con Dahlia o un profesional de salud sobre lo adecuado para ti.",
+  "timerTitle": "Temporizador de entrenamiento",
+  "timerPresetsAria": "Ajustes del temporizador",
+  "timerStart": "Empezar ▶️",
+  "timerPause": "Pausar ⏸️",
+  "timerResume": "Seguir ▶️",
+  "timerReset": "Reiniciar",
+  "timerWork": "Trabaja 💪",
+  "timerRest": "Descansa 😮‍💨",
+  "timerReady": "Prepárate…",
+  "timerDone": "¡Listo! 🎉 ¡Gran trabajo!",
+  "timerRound": "Ronda {r} de {n}",
+  "timerPreset": "{w}s trabajo · {r}s descanso × {n}",
+  "installTitle": "Descarga la app 📱",
+  "installText": "Instala THE / COACH en tu pantalla de inicio para acceso con un toque, herramientas sin conexión y MOTI cuando quieras.",
+  "installBtn": "Instalar app",
+  "installIos": "En iPhone: toca Compartir y luego «Añadir a pantalla de inicio».",
+  "installDone": "Instalada — busca COACH en tu pantalla de inicio 🎉",
+  "installUnavailable": "Usa el menú del navegador y elige «Instalar app» o «Añadir a pantalla de inicio».",
+  "installBannerT": "Instala THE / COACH",
+  "installBannerS": "Un toque, desde tu pantalla de inicio.",
+  "installDismissAria": "Descartar sugerencia de instalación",
+  "updateReady": "Hay una versión nueva ✨",
+  "updateBtn": "Actualizar",
+  "tabBarAria": "Navegación de la app",
+  "tabHome": "Inicio",
+  "tabTools": "Herramientas",
+  "tabContact": "Contacto",
+  "tabWorkouts": "Entrenos",
+  "tabProgress": "Progreso",
+  "tabProfile": "Perfil",
+  "woEyebrow": "Entrena hoy",
+  "woH": "Tu entrenamiento,<br/><span class='serif-i'>a tu ritmo.</span>",
+  "woBeginnerT": "¿Nuevo aquí? Empieza ligero 🌱",
+  "woBeginnerP": "La técnica primero, siempre. Elige un peso que se sienta fácil, suma un poco cada semana y pregunta a MOTI o a Dahlia cuando dudes. Pasos pequeños y frecuentes vencen a un solo día enorme.",
+  "woTemplates": "Empieza con una plantilla",
+  "tplBeginner": "Principiante · cuerpo completo",
+  "tplIntermediate": "Intermedio · fuerza",
+  "tplAdvanced": "Avanzado · empuje y tirón",
+  "tplSuggested": "Sugerido para ti ✨",
+  "woSession": "Sesión de hoy",
+  "woAddExercise": "Añadir ejercicio",
+  "woCustomPh": "O escribe tu propio ejercicio…",
+  "woAdd": "Añadir",
+  "woSets": "Series",
+  "woReps": "Reps",
+  "woWeight": "Peso",
+  "woAddSet": "+ Serie",
+  "woRemove": "Quitar",
+  "woFinish": "Terminar entreno 🎉",
+  "woDiscard": "Descartar",
+  "woEmpty": "Aún no hay ejercicios. Elige una plantilla o añade el primero 💪",
+  "woRest": "Descanso",
+  "woSaved": "Entreno guardado 🎉 ¡Gran trabajo!",
+  "woNeedSet": "Añade al menos una serie con repeticiones 💪",
+  "woUnitKg": "kg",
+  "woUnitLb": "lb",
+  "woDiscardConfirm": "¿Descartar este entrenamiento?",
+  "exSquat": "Sentadilla",
+  "exBench": "Press de banca",
+  "exDeadlift": "Peso muerto",
+  "exRow": "Remo inclinado",
+  "exOhp": "Press militar",
+  "exLat": "Jalón al pecho",
+  "exLegPress": "Prensa de piernas",
+  "exCurl": "Curl de bíceps",
+  "exTriceps": "Extensión de tríceps",
+  "exLunge": "Zancadas",
+  "exPushup": "Flexiones",
+  "exPlank": "Plancha",
+  "exHipThrust": "Empuje de cadera",
+  "exRdl": "Peso muerto rumano",
+  "pgEyebrow": "Tu progreso",
+  "pgH": "Pasos pequeños,<br/><span class='serif-i'>prueba real.</span>",
+  "pgWeek": "Entrenos esta semana",
+  "pgTotal": "Entrenos totales",
+  "pgVolume": "Volumen de entrenamiento",
+  "pgPRs": "Récords personales 🏆",
+  "pgHistory": "Historial",
+  "pgNoHistory": "Aún no hay entrenos: el primero aparecerá aquí 🌱",
+  "pgNoPR": "Termina un entreno para tu primer récord 🏆",
+  "pgSets": "series",
+  "pgDelete": "Borrar",
+  "pgVolumeUnit": "kg en total",
+  "waterTitle": "Agua 💧",
+  "waterGoal": "Meta diaria (vasos)",
+  "waterOf": "{n} de {goal} vasos",
+  "waterWeek": "Últimos 7 días",
+  "waterDone": "Meta alcanzada 💧🎉",
+  "bwTitle": "Peso corporal ⚖️",
+  "bwPh": "Peso de hoy",
+  "bwSave": "Guardar",
+  "bwAvg": "Promedio de 7 días",
+  "bwNoData": "Registra tu peso para ver tu tendencia ⚖️",
+  "bwLatest": "Último",
+  "bwSaved": "Peso guardado ⚖️",
+  "pfEyebrow": "Tu perfil",
+  "pfH": "Todo,<br/><span class='serif-i'>en un solo lugar.</span>",
+  "pfName": "Nombre",
+  "pfGoal": "Meta",
+  "pfLevel": "Nivel",
+  "pfGuide": "Guía MOTI",
+  "pfLanguage": "Idioma",
+  "pfTheme": "Tema",
+  "pfThemeBtn": "Cambiar claro / oscuro ◐",
+  "pfContact": "Escribir a Dahlia en Snapchat",
+  "pfExport": "Exportar mis datos (JSON)",
+  "pfClear": "Borrar mis datos",
+  "pfClearConfirm": "¿Borrar entrenos, agua, peso y perfil de este dispositivo?",
+  "pfCleared": "Datos borrados",
+  "pfNoProfile": "Habla con MOTI para personalizar tu plan 👋",
+  "pfStartMoti": "Empezar con MOTI",
+  "pfDataNote": "Tus datos viven solo en este dispositivo. Expórtalos o bórralos cuando quieras 🔒",
+  "pfNotSet": "Aún no definido",
  },
  "fr": {
   "docTitle": "THE / COACH — Entraînement personnel",
@@ -870,7 +1146,145 @@ var I18N = {
   "leadPrivacy": "🔒 Vos coordonnées servent uniquement à répondre à votre question.",
   "leadInvalid": "Ajoutez votre nom, un e-mail valide et votre question 🙏",
   "leadSuccessWhats": "C’est fait ! 🎉 Votre question est prête dans WhatsApp — appuyez sur envoyer là-bas et nous vous répondrons.",
-  "leadSuccessSnap": "C’est fait ! 🎉 J’ai copié votre question — collez-la dans Snapchat et nous vous répondrons."
+  "leadSuccessSnap": "C’est fait ! 🎉 J’ai copié votre question — collez-la dans Snapchat et nous vous répondrons.",
+  "toolsEyebrow": "Votre coach de poche",
+  "toolsH": "De petits outils,<br/><span class='serif-i'>chaque jour.</span>",
+  "todayTitle": "Aujourd’hui",
+  "streakDays": "jours d’affilée",
+  "checkinBtn": "Valider aujourd’hui ✅",
+  "checkinDone": "Validé — à demain 💪",
+  "welcomeBack": "Bon retour, {name} ! 👋",
+  "welcomeBackNoName": "Bon retour ! 👋",
+  "resumeBtn": "Reprendre avec MOTI",
+  "sendAgainBtn": "Copier et ouvrir Snapchat",
+  "bmiTitle": "Calculateur d’IMC",
+  "bmiUnitsAria": "Unités",
+  "bmiMetric": "Métrique",
+  "bmiImperial": "Impérial",
+  "bmiHeightCm": "Taille (cm)",
+  "bmiWeightKg": "Poids (kg)",
+  "bmiHeightFt": "Taille (pi)",
+  "bmiHeightIn": "Taille (po)",
+  "bmiWeightLb": "Poids (lb)",
+  "bmiResult": "Votre IMC est de {bmi} — {cat}",
+  "bmiUnder": "en dessous de la fourchette habituelle",
+  "bmiTypical": "dans la fourchette habituelle",
+  "bmiOver": "au-dessus de la fourchette habituelle",
+  "bmiHigh": "bien au-dessus de la fourchette habituelle",
+  "bmiNote": "L’IMC n’est qu’un repère général, pas un avis médical. Parlez-en à Dahlia ou à un professionnel de santé.",
+  "timerTitle": "Minuteur d’entraînement",
+  "timerPresetsAria": "Préréglages du minuteur",
+  "timerStart": "Démarrer ▶️",
+  "timerPause": "Pause ⏸️",
+  "timerResume": "Reprendre ▶️",
+  "timerReset": "Réinitialiser",
+  "timerWork": "Effort 💪",
+  "timerRest": "Repos 😮‍💨",
+  "timerReady": "Préparez-vous…",
+  "timerDone": "Terminé ! 🎉 Beau travail !",
+  "timerRound": "Tour {r} sur {n}",
+  "timerPreset": "{w}s effort · {r}s repos × {n}",
+  "installTitle": "Obtenir l’app 📱",
+  "installText": "Installez THE / COACH sur votre écran d’accueil pour un accès en un toucher, des outils hors ligne et MOTI à tout moment.",
+  "installBtn": "Installer l’app",
+  "installIos": "Sur iPhone : touchez Partager, puis « Sur l’écran d’accueil ».",
+  "installDone": "Installée — retrouvez COACH sur votre écran d’accueil 🎉",
+  "installUnavailable": "Utilisez le menu du navigateur et choisissez « Installer l’app » ou « Ajouter à l’écran d’accueil ».",
+  "installBannerT": "Installez THE / COACH",
+  "installBannerS": "Un toucher, depuis votre écran d’accueil.",
+  "installDismissAria": "Ignorer la suggestion d’installation",
+  "updateReady": "Une nouvelle version est prête ✨",
+  "updateBtn": "Mettre à jour",
+  "tabBarAria": "Navigation de l’app",
+  "tabHome": "Accueil",
+  "tabTools": "Outils",
+  "tabContact": "Contact",
+  "tabWorkouts": "Séances",
+  "tabProgress": "Progrès",
+  "tabProfile": "Profil",
+  "woEyebrow": "Entraînez-vous",
+  "woH": "Votre séance,<br/><span class='serif-i'>votre rythme.</span>",
+  "woBeginnerT": "Nouveau ici ? Commencez léger 🌱",
+  "woBeginnerP": "La technique d'abord, toujours. Choisissez une charge facile, ajoutez un peu chaque semaine et demandez à MOTI ou Dahlia en cas de doute. De petits pas réguliers valent mieux qu'une seule énorme journée.",
+  "woTemplates": "Partir d'un modèle",
+  "tplBeginner": "Débutant · corps entier",
+  "tplIntermediate": "Intermédiaire · force",
+  "tplAdvanced": "Avancé · poussée et tirage",
+  "tplSuggested": "Suggéré pour vous ✨",
+  "woSession": "Séance du jour",
+  "woAddExercise": "Ajouter un exercice",
+  "woCustomPh": "Ou écrivez votre exercice…",
+  "woAdd": "Ajouter",
+  "woSets": "Séries",
+  "woReps": "Reps",
+  "woWeight": "Charge",
+  "woAddSet": "+ Série",
+  "woRemove": "Retirer",
+  "woFinish": "Terminer la séance 🎉",
+  "woDiscard": "Abandonner",
+  "woEmpty": "Aucun exercice. Choisissez un modèle ou ajoutez le premier 💪",
+  "woRest": "Repos",
+  "woSaved": "Séance enregistrée 🎉 Beau travail !",
+  "woNeedSet": "Ajoutez au moins une série avec des répétitions 💪",
+  "woUnitKg": "kg",
+  "woUnitLb": "lb",
+  "woDiscardConfirm": "Abandonner cette séance ?",
+  "exSquat": "Squat",
+  "exBench": "Développé couché",
+  "exDeadlift": "Soulevé de terre",
+  "exRow": "Rowing penché",
+  "exOhp": "Développé militaire",
+  "exLat": "Tirage vertical",
+  "exLegPress": "Presse à jambes",
+  "exCurl": "Curl biceps",
+  "exTriceps": "Extension triceps",
+  "exLunge": "Fentes",
+  "exPushup": "Pompes",
+  "exPlank": "Gainage",
+  "exHipThrust": "Hip thrust",
+  "exRdl": "Soulevé roumain",
+  "pgEyebrow": "Vos progrès",
+  "pgH": "Petits pas,<br/><span class='serif-i'>preuve réelle.</span>",
+  "pgWeek": "Séances cette semaine",
+  "pgTotal": "Séances totales",
+  "pgVolume": "Volume d'entraînement",
+  "pgPRs": "Records personnels 🏆",
+  "pgHistory": "Historique",
+  "pgNoHistory": "Aucune séance : la première apparaîtra ici 🌱",
+  "pgNoPR": "Terminez une séance pour votre premier record 🏆",
+  "pgSets": "séries",
+  "pgDelete": "Supprimer",
+  "pgVolumeUnit": "kg au total",
+  "waterTitle": "Eau 💧",
+  "waterGoal": "Objectif quotidien (verres)",
+  "waterOf": "{n} sur {goal} verres",
+  "waterWeek": "7 derniers jours",
+  "waterDone": "Objectif atteint 💧🎉",
+  "bwTitle": "Poids du corps ⚖️",
+  "bwPh": "Poids du jour",
+  "bwSave": "Enregistrer",
+  "bwAvg": "Moyenne 7 jours",
+  "bwNoData": "Notez votre poids pour voir la tendance ⚖️",
+  "bwLatest": "Dernier",
+  "bwSaved": "Poids enregistré ⚖️",
+  "pfEyebrow": "Votre profil",
+  "pfH": "Tout,<br/><span class='serif-i'>au même endroit.</span>",
+  "pfName": "Nom",
+  "pfGoal": "Objectif",
+  "pfLevel": "Niveau",
+  "pfGuide": "Guide MOTI",
+  "pfLanguage": "Langue",
+  "pfTheme": "Thème",
+  "pfThemeBtn": "Basculer clair / sombre ◐",
+  "pfContact": "Écrire à Dahlia sur Snapchat",
+  "pfExport": "Exporter mes données (JSON)",
+  "pfClear": "Effacer mes données",
+  "pfClearConfirm": "Effacer séances, eau, poids et profil de cet appareil ?",
+  "pfCleared": "Données effacées",
+  "pfNoProfile": "Discutez avec MOTI pour personnaliser votre plan 👋",
+  "pfStartMoti": "Commencer avec MOTI",
+  "pfDataNote": "Vos données restent sur cet appareil. Exportez-les ou effacez-les quand vous voulez 🔒",
+  "pfNotSet": "Pas encore défini",
  },
  "pt": {
   "docTitle": "THE / COACH — Treinamento pessoal",
@@ -1156,7 +1570,145 @@ var I18N = {
   "leadPrivacy": "🔒 Seus dados são usados apenas para responder à sua pergunta.",
   "leadInvalid": "Adicione seu nome, um e-mail válido e sua pergunta 🙏",
   "leadSuccessWhats": "Pronto! 🎉 Sua pergunta está pronta no WhatsApp — é só apertar enviar lá e responderemos.",
-  "leadSuccessSnap": "Pronto! 🎉 Copiei sua pergunta — cole no Snapchat e responderemos."
+  "leadSuccessSnap": "Pronto! 🎉 Copiei sua pergunta — cole no Snapchat e responderemos.",
+  "toolsEyebrow": "Seu coach de bolso",
+  "toolsH": "Ferramentas pequenas,<br/><span class='serif-i'>todos os dias.</span>",
+  "todayTitle": "Hoje",
+  "streakDays": "dias de sequência",
+  "checkinBtn": "Registrar hoje ✅",
+  "checkinDone": "Registrado — até amanhã 💪",
+  "welcomeBack": "Que bom te ver de novo, {name}! 👋",
+  "welcomeBackNoName": "Que bom te ver de novo! 👋",
+  "resumeBtn": "Continuar com a MOTI",
+  "sendAgainBtn": "Copiar e abrir o Snapchat",
+  "bmiTitle": "Calculadora de IMC",
+  "bmiUnitsAria": "Unidades",
+  "bmiMetric": "Métrico",
+  "bmiImperial": "Imperial",
+  "bmiHeightCm": "Altura (cm)",
+  "bmiWeightKg": "Peso (kg)",
+  "bmiHeightFt": "Altura (pés)",
+  "bmiHeightIn": "Altura (polegadas)",
+  "bmiWeightLb": "Peso (lb)",
+  "bmiResult": "Seu IMC é {bmi} — {cat}",
+  "bmiUnder": "abaixo da faixa típica",
+  "bmiTypical": "dentro da faixa típica",
+  "bmiOver": "acima da faixa típica",
+  "bmiHigh": "bem acima da faixa típica",
+  "bmiNote": "O IMC é apenas um guia geral, não é orientação médica. Fale com a Dahlia ou um profissional de saúde sobre o ideal para você.",
+  "timerTitle": "Timer de treino",
+  "timerPresetsAria": "Predefinições do timer",
+  "timerStart": "Começar ▶️",
+  "timerPause": "Pausar ⏸️",
+  "timerResume": "Continuar ▶️",
+  "timerReset": "Reiniciar",
+  "timerWork": "Treina 💪",
+  "timerRest": "Descansa 😮‍💨",
+  "timerReady": "Prepara-te…",
+  "timerDone": "Pronto! 🎉 Ótimo trabalho!",
+  "timerRound": "Rodada {r} de {n}",
+  "timerPreset": "{w}s treino · {r}s descanso × {n}",
+  "installTitle": "Baixe o app 📱",
+  "installText": "Instale o THE / COACH na sua tela inicial para acesso com um toque, ferramentas offline e a MOTI a qualquer hora.",
+  "installBtn": "Instalar app",
+  "installIos": "No iPhone: toque em Compartilhar e depois «Adicionar à Tela de Início».",
+  "installDone": "Instalado — encontre o COACH na sua tela inicial 🎉",
+  "installUnavailable": "Use o menu do navegador e escolha «Instalar app» ou «Adicionar à tela inicial».",
+  "installBannerT": "Instale o THE / COACH",
+  "installBannerS": "Um toque, direto da tela inicial.",
+  "installDismissAria": "Dispensar sugestão de instalação",
+  "updateReady": "Uma nova versão está pronta ✨",
+  "updateBtn": "Atualizar",
+  "tabBarAria": "Navegação do app",
+  "tabHome": "Início",
+  "tabTools": "Ferramentas",
+  "tabContact": "Contato",
+  "tabWorkouts": "Treinos",
+  "tabProgress": "Progresso",
+  "tabProfile": "Perfil",
+  "woEyebrow": "Treine hoje",
+  "woH": "Seu treino,<br/><span class='serif-i'>seu ritmo.</span>",
+  "woBeginnerT": "Novo aqui? Comece leve 🌱",
+  "woBeginnerP": "Técnica primeiro, sempre. Escolha um peso fácil, some um pouco a cada semana e pergunte ao MOTI ou à Dahlia quando tiver dúvida. Passos pequenos e frequentes vencem um único dia enorme.",
+  "woTemplates": "Comece com um modelo",
+  "tplBeginner": "Iniciante · corpo todo",
+  "tplIntermediate": "Intermediário · força",
+  "tplAdvanced": "Avançado · empurrar e puxar",
+  "tplSuggested": "Sugerido para você ✨",
+  "woSession": "Sessão de hoje",
+  "woAddExercise": "Adicionar exercício",
+  "woCustomPh": "Ou escreva seu exercício…",
+  "woAdd": "Adicionar",
+  "woSets": "Séries",
+  "woReps": "Reps",
+  "woWeight": "Peso",
+  "woAddSet": "+ Série",
+  "woRemove": "Remover",
+  "woFinish": "Terminar treino 🎉",
+  "woDiscard": "Descartar",
+  "woEmpty": "Nenhum exercício ainda. Escolha um modelo ou adicione o primeiro 💪",
+  "woRest": "Descanso",
+  "woSaved": "Treino salvo 🎉 Ótimo trabalho!",
+  "woNeedSet": "Adicione pelo menos uma série com repetições 💪",
+  "woUnitKg": "kg",
+  "woUnitLb": "lb",
+  "woDiscardConfirm": "Descartar este treino?",
+  "exSquat": "Agachamento",
+  "exBench": "Supino",
+  "exDeadlift": "Levantamento terra",
+  "exRow": "Remada curvada",
+  "exOhp": "Desenvolvimento",
+  "exLat": "Puxada alta",
+  "exLegPress": "Leg press",
+  "exCurl": "Rosca bíceps",
+  "exTriceps": "Tríceps na polia",
+  "exLunge": "Avanço",
+  "exPushup": "Flexões",
+  "exPlank": "Prancha",
+  "exHipThrust": "Elevação pélvica",
+  "exRdl": "Terra romeno",
+  "pgEyebrow": "Seu progresso",
+  "pgH": "Passos pequenos,<br/><span class='serif-i'>prova real.</span>",
+  "pgWeek": "Treinos esta semana",
+  "pgTotal": "Treinos totais",
+  "pgVolume": "Volume de treino",
+  "pgPRs": "Recordes pessoais 🏆",
+  "pgHistory": "Histórico",
+  "pgNoHistory": "Nenhum treino ainda — o primeiro aparece aqui 🌱",
+  "pgNoPR": "Termine um treino para seu primeiro recorde 🏆",
+  "pgSets": "séries",
+  "pgDelete": "Excluir",
+  "pgVolumeUnit": "kg no total",
+  "waterTitle": "Água 💧",
+  "waterGoal": "Meta diária (copos)",
+  "waterOf": "{n} de {goal} copos",
+  "waterWeek": "Últimos 7 dias",
+  "waterDone": "Meta alcançada 💧🎉",
+  "bwTitle": "Peso corporal ⚖️",
+  "bwPh": "Peso de hoje",
+  "bwSave": "Salvar",
+  "bwAvg": "Média de 7 dias",
+  "bwNoData": "Registre seu peso para ver a tendência ⚖️",
+  "bwLatest": "Último",
+  "bwSaved": "Peso salvo ⚖️",
+  "pfEyebrow": "Seu perfil",
+  "pfH": "Tudo,<br/><span class='serif-i'>em um só lugar.</span>",
+  "pfName": "Nome",
+  "pfGoal": "Meta",
+  "pfLevel": "Nível",
+  "pfGuide": "Guia MOTI",
+  "pfLanguage": "Idioma",
+  "pfTheme": "Tema",
+  "pfThemeBtn": "Alternar claro / escuro ◐",
+  "pfContact": "Falar com Dahlia no Snapchat",
+  "pfExport": "Exportar meus dados (JSON)",
+  "pfClear": "Apagar meus dados",
+  "pfClearConfirm": "Apagar treinos, água, peso e perfil deste aparelho?",
+  "pfCleared": "Dados apagados",
+  "pfNoProfile": "Converse com o MOTI para personalizar seu plano 👋",
+  "pfStartMoti": "Começar com o MOTI",
+  "pfDataNote": "Seus dados ficam só neste aparelho. Exporte ou apague quando quiser 🔒",
+  "pfNotSet": "Ainda não definido",
  }
 };
 
@@ -1507,7 +2059,7 @@ var I18N = {
       displayKey:ans.key, displayText:ans.text,
       reactKey:reactKey,
       nameVal:(step.id === "name" && ans.text) ? ans.text : null};
-    gTrail.push(entry);
+    gTrail.push(entry); saveProfile();
     gBubble(ans.skipped ? t("gSkip")
       : (ans.key ? t(ans.key) : ans.text), "user",
       ans.skipped ? "skipped" : "");
@@ -1544,7 +2096,7 @@ var I18N = {
     if(entry.stepId === "goal") selected = null;
     if(entry.stepId === "limitations") delete gAnswers.limitNote;
     gIdx = gSteps.findIndex(function(s){ return s.id === entry.stepId; });
-    gDone = false;
+    gDone = false; saveProfile();
     renderGuidedInstant();
   }
   gBackBtn.addEventListener("click", gBack);
@@ -1626,7 +2178,7 @@ var I18N = {
       buildSummary();
       gControls.classList.add("hidden");
       gSummary.classList.remove("hidden");
-      gProgress(); gScroll();
+      gProgress(); gScroll(); saveProfile();
     };
     if(animate){ gBusy = true; gTyping(function(){ gBusy = false; show(); }); }
     else show();
@@ -1964,6 +2516,709 @@ var I18N = {
     });
   }
 
+
+  /* ---------- saved MOTI profile (returning users) ---------- */
+  function saveProfile(){
+    try{
+      if(!gTrail.length) return;
+      localStorage.setItem("coach_profile", JSON.stringify({
+        answers:gAnswers, trail:gTrail, selected:selected,
+        done:gDone, idx:gIdx, savedAt:Date.now()
+      }));
+    }catch(e){}
+    renderToday();
+  }
+  function loadProfile(){
+    try{ return JSON.parse(localStorage.getItem("coach_profile") || "null"); }
+    catch(e){ return null; }
+  }
+  function restoreProfile(){
+    var p = loadProfile(); if(!p) return false;
+    gAnswers = p.answers || {}; gTrail = p.trail || [];
+    selected = p.selected || null; gDone = !!p.done;
+    gIdx = Math.min(p.idx || 0, gSteps.length - 1);
+    gStarted = true; gBusy = false; gGen++;
+    speech.innerHTML = gDone ? t("speechStep3") : t("speechDefault");
+    renderGuidedInstant();
+    return true;
+  }
+
+  /* ---------- Today: daily check-in + streak ---------- */
+  function dayKey(d){
+    return d.getFullYear() + "-" + pad(d.getMonth()+1) + "-" + pad(d.getDate());
+  }
+  function checkins(){
+    try{ return JSON.parse(localStorage.getItem("coach_checkins") || "[]"); }
+    catch(e){ return []; }
+  }
+  function streakCount(list){
+    var set = {}; list.forEach(function(d){ set[d] = 1; });
+    var d = new Date(); 
+    if(!set[dayKey(d)]) d.setDate(d.getDate() - 1);
+    var n = 0;
+    while(set[dayKey(d)]){ n++; d.setDate(d.getDate() - 1); }
+    return n;
+  }
+  function renderToday(){
+    var list = checkins(), today = dayKey(new Date());
+    var doneToday = list.indexOf(today) >= 0;
+    document.getElementById("streakNum").textContent = streakCount(list);
+    var btn = document.getElementById("checkinBtn");
+    btn.disabled = doneToday;
+    btn.textContent = doneToday ? t("checkinDone") : t("checkinBtn");
+    var dots = document.getElementById("weekDots"); dots.innerHTML = "";
+    for(var i = 6; i >= 0; i--){
+      var d = new Date(); d.setDate(d.getDate() - i);
+      var dot = document.createElement("i");
+      if(list.indexOf(dayKey(d)) >= 0) dot.className = "on";
+      if(i === 0) dot.className += " today";
+      dots.appendChild(dot);
+    }
+    var p = loadProfile(), wb = document.getElementById("welcomeBack"),
+        pa = document.getElementById("profileActions");
+    if(p && p.trail && p.trail.length){
+      var nm = p.answers && p.answers.name && p.answers.name.text;
+      wb.hidden = false;
+      wb.textContent = nm ? t("welcomeBack").replace("{name}", nm)
+                          : t("welcomeBackNoName");
+      pa.hidden = false;
+      document.getElementById("sendAgainBtn").style.display = p.done ? "" : "none";
+    } else { wb.hidden = true; pa.hidden = true; }
+  }
+  document.getElementById("checkinBtn").addEventListener("click", function(){
+    var list = checkins(), today = dayKey(new Date());
+    if(list.indexOf(today) < 0){ list.push(today);
+      try{ localStorage.setItem("coach_checkins", JSON.stringify(list.slice(-400))); }catch(e){} }
+    if(navigator.vibrate) navigator.vibrate(30);
+    renderToday();
+  });
+  document.getElementById("resumeBtn").addEventListener("click", function(){
+    openMoti(null);
+    if(restoreProfile()) showPanel("guided");
+  });
+  document.getElementById("sendAgainBtn").addEventListener("click", function(){
+    if(restoreProfile()){ openMoti(null); showPanel("guided");
+      document.getElementById("snapBtn").click(); }
+  });
+
+  /* ---------- BMI calculator ---------- */
+  var bmiImperial = false;
+  function bmiCalc(){
+    var out = document.getElementById("bmiResult"), bmi = null;
+    if(bmiImperial){
+      var ft = parseFloat(document.getElementById("bmiHeightFt").value) || 0,
+          inch = parseFloat(document.getElementById("bmiHeightIn").value) || 0,
+          lb = parseFloat(document.getElementById("bmiWeightLb").value) || 0,
+          totalIn = ft * 12 + inch;
+      if(totalIn > 0 && lb > 0) bmi = 703 * lb / (totalIn * totalIn);
+    } else {
+      var cm = parseFloat(document.getElementById("bmiHeightCm").value) || 0,
+          kg = parseFloat(document.getElementById("bmiWeightKg").value) || 0;
+      if(cm > 0 && kg > 0) bmi = kg / Math.pow(cm / 100, 2);
+    }
+    if(!bmi || bmi < 10 || bmi > 80){ out.textContent = ""; return; }
+    var cat = bmi < 18.5 ? t("bmiUnder") : bmi < 25 ? t("bmiTypical")
+            : bmi < 30 ? t("bmiOver") : t("bmiHigh");
+    out.textContent = t("bmiResult").replace("{bmi}", bmi.toFixed(1))
+                                   .replace("{cat}", cat);
+  }
+  function setBmiUnits(imp){
+    bmiImperial = imp;
+    document.getElementById("bmiMetricFields").classList.toggle("hidden", imp);
+    document.getElementById("bmiImperialFields").classList.toggle("hidden", !imp);
+    [["unitMetric", !imp], ["unitImperial", imp]].forEach(function(p){
+      var b = document.getElementById(p[0]);
+      b.classList.toggle("on", p[1]); b.setAttribute("aria-pressed", p[1]);
+    });
+    bmiCalc();
+  }
+  document.getElementById("unitMetric").addEventListener("click", function(){ setBmiUnits(false); });
+  document.getElementById("unitImperial").addEventListener("click", function(){ setBmiUnits(true); });
+  ["bmiHeightCm","bmiWeightKg","bmiHeightFt","bmiHeightIn","bmiWeightLb"]
+    .forEach(function(id){
+      document.getElementById(id).addEventListener("input", bmiCalc);
+    });
+
+  /* ---------- workout interval timer ---------- */
+  var timerPresets = [
+    {w:30, r:15, n:8}, {w:40, r:20, n:6},
+    {w:20, r:10, n:8}, {w:60, r:30, n:5}
+  ];
+  var tm = {preset:0, phase:"idle", round:1, left:0, total:0,
+            running:false, endAt:0, raf:0, wake:null};
+  var tmClock = document.getElementById("timerClock"),
+      tmPhase = document.getElementById("timerPhase"),
+      tmRound = document.getElementById("timerRound"),
+      tmBar = document.getElementById("timerBarFill"),
+      tmStart = document.getElementById("timerStart");
+  function tmFmt(sec){
+    sec = Math.max(0, Math.ceil(sec));
+    return pad(Math.floor(sec/60)) + ":" + pad(sec % 60);
+  }
+  function tmBeep(freq, ms){
+    try{
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if(!AC) return;
+      tmBeep.ctx = tmBeep.ctx || new AC();
+      var o = tmBeep.ctx.createOscillator(), g = tmBeep.ctx.createGain();
+      o.frequency.value = freq; o.connect(g); g.connect(tmBeep.ctx.destination);
+      g.gain.setValueAtTime(.18, tmBeep.ctx.currentTime);
+      g.gain.exponentialRampToValueAtTime(.001, tmBeep.ctx.currentTime + ms/1000);
+      o.start(); o.stop(tmBeep.ctx.currentTime + ms/1000);
+    }catch(e){}
+    if(navigator.vibrate) navigator.vibrate(ms > 400 ? [120,60,120] : 80);
+  }
+  function tmRender(){
+    var p = timerPresets[tm.preset];
+    tmClock.textContent = tmFmt(tm.phase === "idle" ? p.w : tm.left);
+    tmPhase.textContent = tm.phase === "work" ? t("timerWork")
+      : tm.phase === "rest" ? t("timerRest")
+      : tm.phase === "ready" ? t("timerReady")
+      : tm.phase === "done" ? t("timerDone") : "";
+    tmRound.textContent = (tm.phase === "idle" || tm.phase === "done") ? ""
+      : t("timerRound").replace("{r}", tm.round).replace("{n}", p.n);
+    tmBar.style.width = tm.total
+      ? Math.max(0, Math.min(100, (1 - tm.left / tm.total) * 100)) + "%" : "0%";
+    tmStart.textContent = tm.running ? t("timerPause")
+      : (tm.phase === "idle" || tm.phase === "done") ? t("timerStart")
+      : t("timerResume");
+    document.querySelectorAll("#timerPresets button").forEach(function(b, i){
+      b.classList.toggle("on", i === tm.preset);
+      b.setAttribute("aria-pressed", i === tm.preset);
+    });
+  }
+  function tmSetPhase(phase, secs){
+    tm.phase = phase; tm.left = secs; tm.total = secs;
+    tm.endAt = Date.now() + secs * 1000;
+    tmRender();
+  }
+  function tmAdvance(){
+    var p = timerPresets[tm.preset];
+    if(tm.phase === "ready"){ tmBeep(880, 250); tmSetPhase("work", p.w); }
+    else if(tm.phase === "work"){
+      if(tm.round >= p.n){
+        tm.running = false; tm.phase = "done"; tm.left = 0; tm.total = 1;
+        tmBeep(1046, 600); tmReleaseWake(); tmRender(); return;
+      }
+      tmBeep(523, 250); tmSetPhase("rest", p.r);
+    } else if(tm.phase === "rest"){
+      tm.round++; tmBeep(880, 250); tmSetPhase("work", p.w);
+    }
+  }
+  function tmTick(){
+    if(!tm.running) return;
+    tm.left = (tm.endAt - Date.now()) / 1000;
+    if(tm.left <= 0){ tmAdvance(); }
+    else tmRender();
+    if(tm.running) tm.raf = requestAnimationFrame(tmTick);
+  }
+  function tmWake(){
+    try{
+      if(navigator.wakeLock) navigator.wakeLock.request("screen")
+        .then(function(w){ tm.wake = w; }).catch(function(){});
+    }catch(e){}
+  }
+  function tmReleaseWake(){
+    try{ if(tm.wake) tm.wake.release(); }catch(e){}
+    tm.wake = null;
+  }
+  function tmReset(){
+    tm.running = false; cancelAnimationFrame(tm.raf);
+    tm.phase = "idle"; tm.round = 1; tm.left = 0; tm.total = 0;
+    tmReleaseWake(); tmRender();
+  }
+  (function buildPresets(){
+    var host = document.getElementById("timerPresets");
+    timerPresets.forEach(function(p, i){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "timer-preset";
+      b.dataset.i = i;
+      b.addEventListener("click", function(){
+        tm.preset = i; tmReset();
+      });
+      host.appendChild(b);
+    });
+  })();
+  function renderPresetLabels(){
+    document.querySelectorAll("#timerPresets button").forEach(function(b, i){
+      var p = timerPresets[i];
+      b.textContent = t("timerPreset").replace("{w}", p.w)
+        .replace("{r}", p.r).replace("{n}", p.n);
+    });
+  }
+  tmStart.addEventListener("click", function(){
+    if(tm.running){
+      tm.running = false; cancelAnimationFrame(tm.raf);
+      tm.left = Math.max(0, (tm.endAt - Date.now()) / 1000);
+      tmReleaseWake(); tmRender(); return;
+    }
+    tm.running = true; tmWake();
+    if(tm.phase === "idle" || tm.phase === "done"){
+      tm.round = 1; tmSetPhase("ready", 3);
+    } else tm.endAt = Date.now() + tm.left * 1000;
+    tmTick();
+  });
+  document.getElementById("timerReset").addEventListener("click", tmReset);
+
+  /* ---------- PWA: service worker, install, updates ---------- */
+  var deferredInstall = null;
+  var isStandalone = window.matchMedia("(display-mode: standalone)").matches ||
+                     window.navigator.standalone === true;
+  var isIos = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  function renderInstall(){
+    var hint = document.getElementById("installHint"),
+        btn = document.getElementById("installBtn");
+    if(isStandalone){
+      btn.style.display = "none"; hint.textContent = t("installDone");
+    } else if(deferredInstall){
+      btn.style.display = ""; hint.textContent = "";
+    } else {
+      btn.style.display = "";
+      hint.textContent = isIos ? t("installIos") : t("installUnavailable");
+    }
+  }
+  function promptInstall(){
+    if(deferredInstall){
+      deferredInstall.prompt();
+      deferredInstall.userChoice.then(function(){
+        deferredInstall = null; renderInstall();
+        document.getElementById("installBanner").classList.add("hidden"); document.body.classList.remove("install-on");
+      });
+    } else {
+      document.getElementById("tools").scrollIntoView({behavior:"smooth"});
+      renderInstall();
+    }
+  }
+  window.addEventListener("beforeinstallprompt", function(e){
+    e.preventDefault(); deferredInstall = e; renderInstall();
+    var dismissed = false;
+    try{ dismissed = localStorage.getItem("coach_install_dismissed") === "1"; }catch(err){}
+    if(!dismissed && !isStandalone)
+      setTimeout(function(){
+        if(!document.body.classList.contains("moti-open"))
+          document.getElementById("installBanner").classList.remove("hidden"); document.body.classList.add("install-on");
+      }, 4000);
+  });
+  window.addEventListener("appinstalled", function(){
+    isStandalone = true; deferredInstall = null; renderInstall();
+    document.getElementById("installBanner").classList.add("hidden");
+  });
+  document.getElementById("installBtn").addEventListener("click", promptInstall);
+  document.getElementById("installBannerBtn").addEventListener("click", promptInstall);
+  document.getElementById("installBannerX").addEventListener("click", function(){
+    document.getElementById("installBanner").classList.add("hidden");
+    try{ localStorage.setItem("coach_install_dismissed", "1"); }catch(e){}
+  });
+  if("serviceWorker" in navigator &&
+     (location.protocol === "https:" || location.hostname === "localhost")){
+    window.addEventListener("load", function(){
+      navigator.serviceWorker.register("sw.js").then(function(reg){
+        reg.addEventListener("updatefound", function(){
+          var nw = reg.installing;
+          if(!nw) return;
+          nw.addEventListener("statechange", function(){
+            if(nw.state === "installed" && navigator.serviceWorker.controller)
+              document.getElementById("updateToast").classList.remove("hidden");
+          });
+        });
+        document.getElementById("updateBtn").addEventListener("click", function(){
+          if(reg.waiting) reg.waiting.postMessage({type:"SKIP_WAITING"});
+          else location.reload();
+        });
+      }).catch(function(){});
+      var refreshing = false;
+      navigator.serviceWorker.addEventListener("controllerchange", function(){
+        if(refreshing) return; refreshing = true; location.reload();
+      });
+    });
+  }
+  function renderTools(){
+    renderToday(); bmiCalc(); renderPresetLabels(); tmRender(); renderInstall();
+  }
+
+
+  /* ================= APP: views, workouts, progress, profile ================= */
+  var VIEWS = ["home","workouts","progress","profile"];
+  var curView = "home", viewScroll = {};
+  function showView(v, push){
+    if(VIEWS.indexOf(v) < 0) v = "home";
+    viewScroll[curView] = window.scrollY;
+    curView = v;
+    document.body.dataset.view = v;
+    VIEWS.forEach(function(x){
+      if(x === "home") return;
+      var el = document.getElementById("view-" + x);
+      if(el){ el.hidden = x !== v; if(x === v){ el.classList.remove("view-in"); void el.offsetWidth; el.classList.add("view-in"); } }
+    });
+    document.querySelectorAll("[data-view-link]").forEach(function(a){
+      var on = a.dataset.viewLink === v;
+      a.classList.toggle("on", on);
+      if(on) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");
+    });
+    if(push !== false && location.hash !== "#" + v){
+      try{ history.pushState(null,"","#" + v); }catch(e){ location.hash = v; }
+    }
+    window.scrollTo(0, viewScroll[v] || 0);
+    if(v !== "home") renderApp();
+  }
+  function routeFromHash(){
+    var h = (location.hash || "").replace("#","");
+    if(VIEWS.indexOf(h) >= 0){ showView(h, false); return true; }
+    return false;
+  }
+  window.addEventListener("hashchange", function(){ if(!routeFromHash()) showView("home", false); });
+  window.addEventListener("popstate", function(){ if(!routeFromHash()) showView("home", false); });
+  document.addEventListener("click", function(e){
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if(!a) return;
+    var h = a.getAttribute("href").slice(1);
+    if(VIEWS.indexOf(h) >= 0){ e.preventDefault(); showView(h); return; }
+    if(h === "top" || h === ""){ e.preventDefault(); showView("home"); window.scrollTo({top:0,behavior:reduced?"auto":"smooth"}); return; }
+    var target = document.getElementById(h);
+    if(target && curView !== "home"){
+      e.preventDefault(); showView("home");
+      setTimeout(function(){ target.scrollIntoView({behavior:reduced?"auto":"smooth"}); }, 30);
+    }
+  });
+
+  function appToast(msg){
+    var el = document.getElementById("appToast");
+    el.textContent = msg; el.classList.remove("hidden"); el.classList.add("show");
+    clearTimeout(appToast._t);
+    appToast._t = setTimeout(function(){ el.classList.remove("show"); el.classList.add("hidden"); }, 3200);
+  }
+  function lsGet(k, fb){ try{ var v = JSON.parse(localStorage.getItem(k) || "null"); return v == null ? fb : v; }catch(e){ return fb; } }
+  function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+
+  var EXERCISES = ["exSquat","exBench","exDeadlift","exRow","exOhp","exLat","exLegPress","exCurl","exTriceps","exLunge","exPushup","exPlank","exHipThrust","exRdl"];
+  var TEMPLATES = {
+    beginner:[["exSquat",3,10],["exPushup",3,8],["exRow",3,10],["exLunge",2,10],["exPlank",2,1]],
+    intermediate:[["exSquat",4,6],["exBench",4,6],["exRow",4,8],["exOhp",3,8],["exCurl",3,12]],
+    advanced:[["exDeadlift",4,5],["exBench",4,5],["exLat",4,8],["exHipThrust",3,8],["exTriceps",3,12]]
+  };
+  var unit = lsGet("coach_unit","kg") === "lb" ? "lb" : "kg";
+  function toDisplay(kg){ return unit === "lb" ? Math.round(kg * 2.20462 * 10) / 10 : kg; }
+  function toKg(v){ return unit === "lb" ? Math.round(v / 2.20462 * 100) / 100 : v; }
+  var session = lsGet("coach_draft", null) || {exercises:[]};
+  function saveDraft(){ lsSet("coach_draft", session); }
+  function exName(ex){ return ex.key ? t(ex.key) : ex.name; }
+
+  function suggestedTemplate(){
+    var p = loadProfile();
+    var exp = p && p.answers && p.answers.experience && p.answers.experience.en;
+    if(exp === "Training regularly") return "advanced";
+    if(exp === "Some experience") return "intermediate";
+    return "beginner";
+  }
+  function renderTemplates(){
+    var host = document.getElementById("tplRow"); if(!host) return;
+    var sug = suggestedTemplate();
+    host.innerHTML = "";
+    [["beginner","tplBeginner"],["intermediate","tplIntermediate"],["advanced","tplAdvanced"]].forEach(function(pair){
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "tpl-card" + (pair[0] === sug ? " suggested" : "");
+      b.innerHTML = "<b>" + esc(t(pair[1])) + "</b>" +
+        (pair[0] === sug ? "<small>" + esc(t("tplSuggested")) + "</small>" : "") +
+        "<span>" + TEMPLATES[pair[0]].map(function(x){ return esc(t(x[0])); }).join(" · ") + "</span>";
+      b.addEventListener("click", function(){
+        session = {exercises: TEMPLATES[pair[0]].map(function(x){
+          return {key:x[0], name:null, sets:Array.from({length:x[1]}, function(){ return {reps:x[2], weightKg:0}; })};
+        })};
+        saveDraft(); renderSession();
+        if(navigator.vibrate) navigator.vibrate(20);
+      });
+      host.appendChild(b);
+    });
+  }
+  function renderSession(){
+    var host = document.getElementById("sessionList"); if(!host) return;
+    document.getElementById("unitKg").classList.toggle("on", unit === "kg");
+    document.getElementById("unitLb").classList.toggle("on", unit === "lb");
+    if(!session.exercises.length){
+      host.innerHTML = '<p class="empty-state">🏋️<br/>' + esc(t("woEmpty")) + "</p>"; return;
+    }
+    host.innerHTML = "";
+    session.exercises.forEach(function(ex, ei){
+      var card = document.createElement("div"); card.className = "ex-card";
+      var head = document.createElement("div"); head.className = "ex-head";
+      head.innerHTML = "<b>" + esc(exName(ex)) + "</b>";
+      var rm = document.createElement("button"); rm.type = "button"; rm.className = "mini-btn";
+      rm.textContent = t("woRemove");
+      rm.addEventListener("click", function(){ session.exercises.splice(ei,1); saveDraft(); renderSession(); });
+      head.appendChild(rm); card.appendChild(head);
+      var table = document.createElement("div"); table.className = "sets";
+      table.innerHTML = '<div class="set-row set-head"><span>#</span><span>' + esc(t("woReps")) +
+        '</span><span>' + esc(t("woWeight")) + " (" + unit + ')</span><span></span></div>';
+      ex.sets.forEach(function(s, si){
+        var row = document.createElement("div"); row.className = "set-row";
+        row.innerHTML = "<span>" + (si+1) + "</span>";
+        var reps = document.createElement("input");
+        reps.type = "number"; reps.inputMode = "numeric"; reps.min = "0"; reps.max = "999";
+        reps.value = s.reps || ""; reps.setAttribute("aria-label", t("woReps"));
+        reps.addEventListener("input", function(){ s.reps = parseInt(reps.value,10) || 0; saveDraft(); });
+        var wt = document.createElement("input");
+        wt.type = "number"; wt.inputMode = "decimal"; wt.min = "0"; wt.step = "0.5";
+        wt.value = s.weightKg ? toDisplay(s.weightKg) : ""; wt.setAttribute("aria-label", t("woWeight"));
+        wt.addEventListener("input", function(){ s.weightKg = toKg(parseFloat(wt.value) || 0); saveDraft(); });
+        var del = document.createElement("button"); del.type = "button"; del.className = "mini-btn";
+        del.textContent = "×"; del.setAttribute("aria-label", t("woRemove"));
+        del.addEventListener("click", function(){ ex.sets.splice(si,1); saveDraft(); renderSession(); });
+        row.appendChild(reps); row.appendChild(wt); row.appendChild(del);
+        table.appendChild(row);
+      });
+      card.appendChild(table);
+      var add = document.createElement("button"); add.type = "button"; add.className = "mini-btn add-set";
+      add.textContent = t("woAddSet");
+      add.addEventListener("click", function(){
+        var last = ex.sets[ex.sets.length-1] || {reps:10, weightKg:0};
+        ex.sets.push({reps:last.reps, weightKg:last.weightKg}); saveDraft(); renderSession();
+      });
+      card.appendChild(add);
+      host.appendChild(card);
+    });
+  }
+  function renderExSelect(){
+    var sel = document.getElementById("exSelect"); if(!sel) return;
+    var cur = sel.value;
+    sel.innerHTML = EXERCISES.map(function(k){
+      return '<option value="' + k + '">' + esc(t(k)) + "</option>";
+    }).join("");
+    if(cur) sel.value = cur;
+  }
+  document.getElementById("exAddBtn").addEventListener("click", function(){
+    var custom = document.getElementById("exCustom").value.trim();
+    var key = document.getElementById("exSelect").value;
+    session.exercises.push(custom
+      ? {key:null, name:custom, sets:[{reps:10,weightKg:0},{reps:10,weightKg:0},{reps:10,weightKg:0}]}
+      : {key:key, name:null, sets:[{reps:10,weightKg:0},{reps:10,weightKg:0},{reps:10,weightKg:0}]});
+    document.getElementById("exCustom").value = "";
+    saveDraft(); renderSession();
+  });
+  [["unitKg","kg"],["unitLb","lb"]].forEach(function(pair){
+    document.getElementById(pair[0]).addEventListener("click", function(){
+      unit = pair[1]; lsSet("coach_unit", unit); renderSession(); renderProgress();
+    });
+  });
+  var restTimer = null;
+  document.querySelectorAll("[data-rest]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var left = parseInt(b.dataset.rest,10), clock = document.getElementById("restClock");
+      clearInterval(restTimer);
+      clock.textContent = tmFmt(left);
+      restTimer = setInterval(function(){
+        left--; clock.textContent = tmFmt(Math.max(0,left));
+        if(left <= 0){ clearInterval(restTimer); clock.textContent = "✅"; tmBeep(880, 500); }
+      }, 1000);
+    });
+  });
+  document.getElementById("discardBtn").addEventListener("click", function(){
+    if(!session.exercises.length || confirm(t("woDiscardConfirm"))){
+      session = {exercises:[]}; saveDraft(); renderSession();
+    }
+  });
+  document.getElementById("finishBtn").addEventListener("click", function(){
+    var clean = session.exercises.map(function(ex){
+      return {key:ex.key, name:ex.name, sets:ex.sets.filter(function(s){ return s.reps > 0; })};
+    }).filter(function(ex){ return ex.sets.length; });
+    if(!clean.length){ appToast(t("woNeedSet")); return; }
+    var workouts = lsGet("coach_workouts", []);
+    workouts.push({id:Date.now(), date:dayKey(new Date()), exercises:clean});
+    lsSet("coach_workouts", workouts.slice(-500));
+    var list = checkins(), today = dayKey(new Date());
+    if(list.indexOf(today) < 0){ list.push(today); lsSet("coach_checkins", list.slice(-400)); }
+    session = {exercises:[]}; saveDraft(); renderSession(); renderToday();
+    appToast(t("woSaved"));
+    if(navigator.vibrate) navigator.vibrate([60,40,120]);
+    showView("progress");
+  });
+
+  /* ----- progress: stats, charts, PRs, history, water, body weight ----- */
+  function workoutVolume(w){
+    return w.exercises.reduce(function(sum, ex){
+      return sum + ex.sets.reduce(function(s2, s){ return s2 + s.reps * (s.weightKg || 0); }, 0);
+    }, 0);
+  }
+  function lineChart(points, fmt){
+    if(points.length < 2) return '<p class="empty-state">📈</p>';
+    var w = 320, h = 110, pad = 14;
+    var vals = points.map(function(p){ return p.v; });
+    var min = Math.min.apply(null, vals), max = Math.max.apply(null, vals);
+    if(max === min){ max += 1; min -= 1; }
+    var pts = points.map(function(p, i){
+      var x = pad + i * (w - pad*2) / (points.length - 1);
+      var y = h - pad - (p.v - min) / (max - min) * (h - pad*2);
+      return [Math.round(x*10)/10, Math.round(y*10)/10];
+    });
+    var line = pts.map(function(p){ return p.join(","); }).join(" ");
+    var area = pad + "," + (h-pad) + " " + line + " " + (w-pad) + "," + (h-pad);
+    var dots = pts.map(function(p){ return '<circle cx="'+p[0]+'" cy="'+p[1]+'" r="3.5"/>'; }).join("");
+    return '<svg viewBox="0 0 '+w+' '+h+'" class="line-chart" role="img" aria-label="' +
+      esc(fmt(max)) + '"><defs><linearGradient id="cg'+Math.floor(Math.random()*1e6)+
+      '" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c7502b" stop-opacity=".45"/>' +
+      '<stop offset="1" stop-color="#c7502b" stop-opacity="0"/></linearGradient></defs>' +
+      '<polygon points="'+area+'" fill="rgba(199,80,43,.18)"/>' +
+      '<polyline points="'+line+'" fill="none" stroke="#c7502b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' +
+      '<g fill="#eda27c" stroke="#c7502b" stroke-width="1.5">' + dots + "</g></svg>" +
+      '<p class="chart-max">' + esc(fmt(points[points.length-1].v)) + "</p>";
+  }
+  function renderProgress(){
+    var workouts = lsGet("coach_workouts", []);
+    var now = new Date(), weekAgo = new Date(now); weekAgo.setDate(now.getDate() - 6);
+    var week = workouts.filter(function(w){ return w.date >= dayKey(weekAgo); }).length;
+    document.getElementById("statWeek").textContent = week;
+    document.getElementById("statTotal").textContent = workouts.length;
+    document.getElementById("statStreak").textContent = streakCount(checkins()) + " 🔥";
+    document.getElementById("volChart").innerHTML = lineChart(
+      workouts.slice(-10).map(function(w){ return {v:Math.round(workoutVolume(w))}; }),
+      function(v){ return v + " " + t("pgVolumeUnit"); });
+    var prs = {};
+    workouts.forEach(function(w){ w.exercises.forEach(function(ex){
+      var name = exName(ex);
+      ex.sets.forEach(function(s){
+        if(s.weightKg > 0 && (!prs[name] || s.weightKg > prs[name])) prs[name] = s.weightKg;
+      });
+    }); });
+    var prNames = Object.keys(prs).sort(function(a,b){ return prs[b]-prs[a]; });
+    document.getElementById("prList").innerHTML = prNames.length
+      ? prNames.map(function(n){
+          return '<div class="pr-row"><span>🏆 ' + esc(n) + "</span><b>" +
+            toDisplay(prs[n]) + " " + unit + "</b></div>";
+        }).join("")
+      : '<p class="empty-state">' + esc(t("pgNoPR")) + "</p>";
+    var hist = document.getElementById("historyList");
+    if(!workouts.length){ hist.innerHTML = '<p class="empty-state">' + esc(t("pgNoHistory")) + "</p>"; }
+    else {
+      hist.innerHTML = "";
+      workouts.slice().reverse().slice(0, 30).forEach(function(w){
+        var sets = w.exercises.reduce(function(s, ex){ return s + ex.sets.length; }, 0);
+        var row = document.createElement("div"); row.className = "history-row";
+        row.innerHTML = "<div><b>" + esc(w.date) + "</b><span>" +
+          esc(w.exercises.map(exName).join(" · ")) + "</span></div>" +
+          "<span>" + sets + " " + esc(t("pgSets")) + " · " +
+          Math.round(workoutVolume(w)) + " " + esc(t("pgVolumeUnit")) + "</span>";
+        var del = document.createElement("button"); del.type = "button"; del.className = "mini-btn";
+        del.textContent = t("pgDelete");
+        del.addEventListener("click", function(){
+          lsSet("coach_workouts", lsGet("coach_workouts", []).filter(function(x){ return x.id !== w.id; }));
+          renderProgress();
+        });
+        row.appendChild(del); hist.appendChild(row);
+      });
+    }
+    renderWater(); renderBodyWeight();
+  }
+  function waterData(){ return lsGet("coach_water", {goal:8, days:{}}); }
+  function renderWater(){
+    var data = waterData(), today = dayKey(new Date());
+    var n = data.days[today] || 0, goal = data.goal || 8;
+    var host = document.getElementById("waterGlasses"); host.innerHTML = "";
+    for(var i = 1; i <= goal; i++){
+      (function(i){
+        var b = document.createElement("button"); b.type = "button";
+        b.className = "glass" + (i <= n ? " full" : "");
+        b.textContent = "💧"; b.setAttribute("aria-label", i + "/" + goal);
+        b.setAttribute("aria-pressed", i <= n);
+        b.addEventListener("click", function(){
+          var d = waterData();
+          d.days[today] = (d.days[today] === i) ? i - 1 : i;
+          lsSet("coach_water", d);
+          if(d.days[today] >= d.goal) appToast(t("waterDone"));
+          if(navigator.vibrate) navigator.vibrate(15);
+          renderWater();
+        });
+        host.appendChild(b);
+      })(i);
+    }
+    document.getElementById("waterLabel").textContent =
+      t("waterOf").replace("{n}", n).replace("{goal}", goal);
+    var goalInput = document.getElementById("waterGoal");
+    if(document.activeElement !== goalInput) goalInput.value = goal;
+    var week = [];
+    for(var j = 6; j >= 0; j--){
+      var d = new Date(); d.setDate(d.getDate() - j);
+      week.push((data.days[dayKey(d)] || 0) + "💧");
+    }
+    document.getElementById("waterWeek").textContent = week.join("  ");
+  }
+  document.getElementById("waterGoal").addEventListener("change", function(){
+    var d = waterData();
+    d.goal = Math.max(1, Math.min(20, parseInt(this.value,10) || 8));
+    lsSet("coach_water", d); renderWater();
+  });
+  function renderBodyWeight(){
+    var list = lsGet("coach_bodyweight", []);
+    document.getElementById("bwChart").innerHTML = lineChart(
+      list.slice(-14).map(function(x){ return {v:toDisplay(x.kg)}; }),
+      function(v){ return v + " " + unit; });
+    var sum = document.getElementById("bwSummary");
+    if(!list.length){ sum.textContent = t("bwNoData"); return; }
+    var last7 = list.slice(-7);
+    var avg = last7.reduce(function(s,x){ return s + x.kg; }, 0) / last7.length;
+    sum.textContent = t("bwLatest") + ": " + toDisplay(list[list.length-1].kg) + " " + unit +
+      " · " + t("bwAvg") + ": " + (Math.round(toDisplay(avg)*10)/10) + " " + unit;
+  }
+  document.getElementById("bwSave").addEventListener("click", function(){
+    var v = parseFloat(document.getElementById("bwInput").value);
+    if(!v || v < 20 || v > 1100) return;
+    var list = lsGet("coach_bodyweight", []), today = dayKey(new Date());
+    list = list.filter(function(x){ return x.date !== today; });
+    list.push({date:today, kg:toKg(v)});
+    list.sort(function(a,b){ return a.date < b.date ? -1 : 1; });
+    lsSet("coach_bodyweight", list.slice(-400));
+    document.getElementById("bwInput").value = "";
+    appToast(t("bwSaved")); renderBodyWeight();
+  });
+
+  /* ----- profile ----- */
+  function renderProfile(){
+    var p = loadProfile(), a = (p && p.answers) || {};
+    function val(id){ var x = a[id]; return x && !x.skipped ? (x.key ? t(x.key) : x.text) : null; }
+    var rows = [[t("pfName"), val("name")], [t("pfGoal"), val("goal")], [t("pfLevel"), val("experience")]];
+    var host = document.getElementById("profileCard");
+    if(!p || !p.trail || !p.trail.length){
+      host.innerHTML = '<p class="empty-state">👋<br/>' + esc(t("pfNoProfile")) + "</p>" +
+        '<button class="btn btn-terra" type="button" data-open-moti>' + esc(t("pfStartMoti")) + "</button>";
+      var sb = host.querySelector('[data-open-moti]');
+      if(sb) sb.addEventListener('click', function(){ openMoti(null); });
+    } else {
+      host.innerHTML = rows.map(function(r){
+        return '<div class="pr-row"><span>' + esc(r[0]) + "</span><b>" +
+          esc(r[1] || t("pfNotSet")) + "</b></div>";
+      }).join("");
+    }
+    document.querySelectorAll(".pf-lang button").forEach(function(b){
+      b.classList.toggle("on", b.dataset.lang === LANG);
+    });
+  }
+  document.getElementById("pfThemeBtn").addEventListener("click", function(){
+    document.getElementById("themeToggle").click();
+  });
+  document.getElementById("pfInstallBtn").addEventListener("click", promptInstall);
+  document.getElementById("pfExportBtn").addEventListener("click", function(){
+    var data = {};
+    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_unit"]
+      .forEach(function(k){ data[k] = lsGet(k, null); });
+    var blob = new Blob([JSON.stringify(data, null, 2)], {type:"application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = "the-coach-my-data.json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+  });
+  document.getElementById("pfClearBtn").addEventListener("click", function(){
+    if(!confirm(t("pfClearConfirm"))) return;
+    ["coach_workouts","coach_water","coach_bodyweight","coach_checkins","coach_profile","coach_draft"]
+      .forEach(function(k){ try{ localStorage.removeItem(k); }catch(e){} });
+    session = {exercises:[]};
+    renderApp(); renderToday(); appToast(t("pfCleared"));
+  });
+
+  function renderApp(){
+    renderTemplates(); renderExSelect(); renderSession();
+    renderProgress(); renderProfile();
+  }
+  if(!routeFromHash()) showView("home", false);
+
+
   /* ---------- language switcher ---------- */
   rerenderDynamic = function(){
     applyContactConfig();
@@ -1978,6 +3233,8 @@ var I18N = {
     document.getElementById("snapBtn").textContent = t("snapBtn");
     speech.innerHTML = gDone ? t("speechStep3") : t("speechDefault");
     renderGuidedInstant();
+    renderTools();
+    renderApp();
   };
   document.querySelectorAll(".lang-switch button").forEach(function(b){
     b.addEventListener("click", function(){ applyLang(b.dataset.lang); });

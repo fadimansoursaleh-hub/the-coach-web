@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <script>try{var t=localStorage.getItem("coach_theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme="light";}try{var l=localStorage.getItem("coach_lang");if(["en","es","fr","pt"].indexOf(l)<0){l=(navigator.language||"en").slice(0,2).toLowerCase();if(["en","es","fr","pt"].indexOf(l)<0)l="en";}document.documentElement.lang=l;}catch(e){}</script>
-<link rel="icon" href="data:," />
+<meta name="theme-color" content="#131210" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="COACH" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png" />
 <title>THE / COACH — Personal Training</title>
 <meta name="description" content="Coaching that meets you where you are, then helps you move toward the strongest version of yourself." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -297,6 +304,76 @@
   </div>
 </section>
 
+
+<!-- ============ APP TOOLS ============ -->
+<section class="sec tools" id="tools">
+  <div class="wrap">
+    <p class="eyebrow rv" style="color:var(--terra)" data-i18n="toolsEyebrow">Your pocket coach</p>
+    <h2 class="rv rv-d1" data-i18n-html="toolsH">Small tools,<br/><span class="serif-i">every day.</span></h2>
+    <div class="tools-grid">
+      <article class="tool-card rv" id="todayCard">
+        <h3 data-i18n="todayTitle">Today</h3>
+        <p class="tool-sub" id="welcomeBack" hidden></p>
+        <div class="streak-row">
+          <span class="streak-flame" aria-hidden="true">🔥</span>
+          <b id="streakNum">0</b>
+          <span id="streakLabel" data-i18n="streakDays">day streak</span>
+        </div>
+        <div class="week-dots" id="weekDots" aria-hidden="true"></div>
+        <button class="btn btn-terra tool-btn" id="checkinBtn" type="button" data-i18n="checkinBtn">Check in for today ✅</button>
+        <div class="profile-actions" id="profileActions" hidden>
+          <button class="btn btn-line tool-btn" id="resumeBtn" type="button" data-i18n="resumeBtn">Resume with MOTI</button>
+          <button class="btn btn-line tool-btn" id="sendAgainBtn" type="button" data-i18n="sendAgainBtn">Copy &amp; open Snapchat</button>
+        </div>
+      </article>
+
+      <article class="tool-card rv rv-d1">
+        <h3 data-i18n="bmiTitle">BMI calculator</h3>
+        <div class="unit-toggle" role="group" aria-label="Units" data-i18n-aria="bmiUnitsAria">
+          <button type="button" id="unitMetric" class="on" aria-pressed="true" data-i18n="bmiMetric">Metric</button>
+          <button type="button" id="unitImperial" aria-pressed="false" data-i18n="bmiImperial">Imperial</button>
+        </div>
+        <div class="bmi-fields" id="bmiMetricFields">
+          <label><span data-i18n="bmiHeightCm">Height (cm)</span>
+            <input id="bmiHeightCm" type="number" inputmode="decimal" min="80" max="260" placeholder="170" /></label>
+          <label><span data-i18n="bmiWeightKg">Weight (kg)</span>
+            <input id="bmiWeightKg" type="number" inputmode="decimal" min="25" max="400" placeholder="70" /></label>
+        </div>
+        <div class="bmi-fields hidden" id="bmiImperialFields">
+          <label><span data-i18n="bmiHeightFt">Height (ft)</span>
+            <input id="bmiHeightFt" type="number" inputmode="numeric" min="3" max="8" placeholder="5" /></label>
+          <label><span data-i18n="bmiHeightIn">Height (in)</span>
+            <input id="bmiHeightIn" type="number" inputmode="decimal" min="0" max="11.9" placeholder="7" /></label>
+          <label><span data-i18n="bmiWeightLb">Weight (lb)</span>
+            <input id="bmiWeightLb" type="number" inputmode="decimal" min="55" max="880" placeholder="155" /></label>
+        </div>
+        <p class="bmi-result" id="bmiResult" aria-live="polite"></p>
+        <p class="tool-note" data-i18n="bmiNote">BMI is a general guide only, not medical advice. Talk to Dahlia or a health professional about what is right for you.</p>
+      </article>
+
+      <article class="tool-card rv rv-d2">
+        <h3 data-i18n="timerTitle">Workout timer</h3>
+        <div class="timer-presets" id="timerPresets" role="group" aria-label="Timer presets" data-i18n-aria="timerPresetsAria"></div>
+        <p class="timer-phase" id="timerPhase" aria-live="polite"></p>
+        <p class="timer-clock" id="timerClock">00:30</p>
+        <div class="timer-bar" aria-hidden="true"><i id="timerBarFill"></i></div>
+        <p class="tool-sub" id="timerRound"></p>
+        <div class="timer-actions">
+          <button class="btn btn-terra tool-btn" id="timerStart" type="button" data-i18n="timerStart">Start ▶️</button>
+          <button class="btn btn-line tool-btn" id="timerReset" type="button" data-i18n="timerReset">Reset</button>
+        </div>
+      </article>
+
+      <article class="tool-card rv rv-d3" id="installCard">
+        <h3 data-i18n="installTitle">Get the app 📱</h3>
+        <p class="tool-sub" data-i18n="installText">Install THE / COACH on your home screen for one-tap access, offline tools and MOTI anytime.</p>
+        <button class="btn btn-terra tool-btn" id="installBtn" type="button" data-i18n="installBtn">Install app</button>
+        <p class="tool-note" id="installHint"></p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACT ============ -->
 <section class="sec contact" id="contact">
   <div class="wrap contact-grid">
@@ -333,6 +410,95 @@
   </div>
 </section>
 </main>
+
+
+<!-- ============ APP VIEWS ============ -->
+<section class="app-view" id="view-workouts" hidden>
+ <div class="wrap app-wrap">
+  <p class="eyebrow" style="color:var(--terra)" data-i18n="woEyebrow">Train today</p>
+  <h2 data-i18n-html="woH">Your workout,<br/><span class="serif-i">your pace.</span></h2>
+  <div class="beginner-banner"><b data-i18n="woBeginnerT">New here? Start light 🌱</b><p data-i18n="woBeginnerP"></p></div>
+  <h3 class="app-h3" data-i18n="woTemplates">Start from a template</h3>
+  <div class="tpl-row" id="tplRow"></div>
+  <div class="app-card">
+    <div class="app-card-head"><h3 data-i18n="woSession">Today's session</h3>
+      <div class="unit-toggle" role="group" aria-label="Units">
+        <button type="button" id="unitKg" class="on">kg</button><button type="button" id="unitLb">lb</button>
+      </div></div>
+    <div id="sessionList"></div>
+    <div class="add-ex-row">
+      <select id="exSelect" aria-label="Exercise"></select>
+      <input id="exCustom" type="text" maxlength="60" data-i18n-ph="woCustomPh" placeholder="Or type your own exercise…" />
+      <button class="btn btn-terra" id="exAddBtn" type="button" data-i18n="woAdd">Add</button>
+    </div>
+    <div class="rest-row"><span data-i18n="woRest">Rest timer</span>
+      <button type="button" class="chip-btn" data-rest="60">60s</button>
+      <button type="button" class="chip-btn" data-rest="90">90s</button>
+      <button type="button" class="chip-btn" data-rest="120">120s</button>
+      <b id="restClock" aria-live="polite"></b></div>
+    <div class="session-actions">
+      <button class="btn btn-terra" id="finishBtn" type="button" data-i18n="woFinish">Finish workout 🎉</button>
+      <button class="btn btn-line" id="discardBtn" type="button" data-i18n="woDiscard">Discard</button>
+    </div>
+  </div>
+ </div>
+</section>
+<section class="app-view" id="view-progress" hidden>
+ <div class="wrap app-wrap">
+  <p class="eyebrow" style="color:var(--terra)" data-i18n="pgEyebrow">Your progress</p>
+  <h2 data-i18n-html="pgH">Small steps,<br/><span class="serif-i">real proof.</span></h2>
+  <div class="stat-row">
+    <div class="stat-card"><b id="statWeek">0</b><span data-i18n="pgWeek">Workouts this week</span></div>
+    <div class="stat-card"><b id="statTotal">0</b><span data-i18n="pgTotal">Total workouts</span></div>
+    <div class="stat-card"><b id="statStreak">0 🔥</b><span data-i18n="streakDays">day streak</span></div>
+  </div>
+  <div class="app-grid">
+   <div class="app-card"><h3 data-i18n="waterTitle">Water 💧</h3>
+     <div class="water-glasses" id="waterGlasses" role="group" aria-label="Water"></div>
+     <p class="tool-sub" id="waterLabel"></p>
+     <label class="goal-label"><span data-i18n="waterGoal">Daily goal (glasses)</span>
+       <input id="waterGoal" type="number" min="1" max="20" inputmode="numeric" /></label>
+     <p class="tool-note"><span data-i18n="waterWeek">Last 7 days</span>: <span id="waterWeek"></span></p></div>
+   <div class="app-card"><h3 data-i18n="bwTitle">Body weight ⚖️</h3>
+     <div id="bwChart" class="chart"></div>
+     <p class="tool-sub" id="bwSummary"></p>
+     <div class="bw-row"><input id="bwInput" type="number" inputmode="decimal" step="0.1" min="20" max="500" data-i18n-ph="bwPh" placeholder="Today's weight" />
+     <button class="btn btn-terra" id="bwSave" type="button" data-i18n="bwSave">Save</button></div></div>
+   <div class="app-card"><h3 data-i18n="pgVolume">Training volume</h3><div id="volChart" class="chart"></div></div>
+   <div class="app-card"><h3 data-i18n="pgPRs">Personal records 🏆</h3><div id="prList"></div></div>
+  </div>
+  <h3 class="app-h3" data-i18n="pgHistory">History</h3>
+  <div id="historyList"></div>
+ </div>
+</section>
+<section class="app-view" id="view-profile" hidden>
+ <div class="wrap app-wrap">
+  <p class="eyebrow" style="color:var(--terra)" data-i18n="pfEyebrow">Your profile</p>
+  <h2 data-i18n-html="pfH">Everything,<br/><span class="serif-i">in one place.</span></h2>
+  <div class="app-card" id="profileCard"></div>
+  <div class="app-card">
+    <div class="pf-row"><span data-i18n="pfGuide">MOTI guide</span>
+      <div class="gender-toggle pf-gender" role="group" aria-label="MOTI">
+        <button type="button" data-moti-gender="female" aria-label="Female MOTI"><img src="images/moti.jpg" alt="" /><span aria-hidden="true">&#9792;</span></button>
+        <button type="button" data-moti-gender="male" aria-label="Male MOTI"><img src="images/moti-male.jpg" alt="" /><span aria-hidden="true">&#9794;</span></button>
+      </div></div>
+    <div class="pf-row"><span data-i18n="pfLanguage">Language</span>
+      <div class="lang-switch pf-lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button><button type="button" data-lang="es">ES</button><button type="button" data-lang="fr">FR</button><button type="button" data-lang="pt">PT</button>
+      </div></div>
+    <div class="pf-row"><span data-i18n="pfTheme">Theme</span>
+      <button class="btn btn-line" id="pfThemeBtn" type="button" data-i18n="pfThemeBtn">Switch light / dark ◐</button></div>
+    <div class="pf-actions">
+      <button class="btn btn-terra" id="pfInstallBtn" type="button" data-i18n="installBtn">Install app</button>
+      <a class="btn btn-ink" href="https://www.snapchat.com/add/pricilladegrant" target="_blank" rel="noopener" data-i18n="pfContact">Message Dahlia on Snapchat</a>
+      <button class="btn btn-line" id="pfExportBtn" type="button" data-i18n="pfExport">Export my data (JSON)</button>
+      <button class="btn btn-line danger" id="pfClearBtn" type="button" data-i18n="pfClear">Clear my app data</button>
+    </div>
+    <p class="tool-note" data-i18n="pfDataNote"></p>
+  </div>
+ </div>
+</section>
+<div class="app-toast hidden" id="appToast" role="status"></div>
 
 <!-- ============ FOOTER ============ -->
 <footer>
@@ -391,6 +557,28 @@
 <div class="mobile-cta" id="mobileCta">
   <button class="btn btn-terra" type="button" data-open-moti data-i18n="ctaStartMoti">Start with MOTI</button>
   <a class="btn btn-ink" href="https://www.snapchat.com/add/pricilladegrant" target="_blank" rel="noopener" data-i18n="ctaSnapchat">Snapchat</a>
+</div>
+
+
+<!-- Mobile app tab bar (replaces the floating MOTI button on phones) -->
+<nav class="tab-bar" id="tabBar" aria-label="App" data-i18n-aria="tabBarAria">
+  <a href="#home" class="tab-item" data-view-link="home"><span aria-hidden="true">🏠</span><small data-i18n="tabHome">Home</small></a>
+  <a href="#workouts" class="tab-item" data-view-link="workouts"><span aria-hidden="true">🏋️</span><small data-i18n="tabWorkouts">Workouts</small></a>
+  <button type="button" class="tab-item tab-moti" data-open-moti aria-haspopup="dialog" aria-label="Talk to MOTI" data-i18n-aria="talkMoti">
+    <img class="moti-avatar-img" src="images/moti.jpg" alt="" aria-hidden="true" /><small>MOTI</small></button>
+  <a href="#progress" class="tab-item" data-view-link="progress"><span aria-hidden="true">📈</span><small data-i18n="tabProgress">Progress</small></a>
+  <a href="#profile" class="tab-item" data-view-link="profile"><span aria-hidden="true">👤</span><small data-i18n="tabProfile">Profile</small></a>
+</nav>
+<div class="install-banner hidden" id="installBanner" role="dialog" aria-label="Install app" data-i18n-aria="installTitle">
+  <img src="icons/icon-192.png" alt="" aria-hidden="true" />
+  <div><b data-i18n="installBannerT">Install THE / COACH</b>
+  <span data-i18n="installBannerS">One tap, straight from your home screen.</span></div>
+  <button class="btn btn-terra" id="installBannerBtn" type="button" data-i18n="installBtn">Install app</button>
+  <button class="install-x" id="installBannerX" type="button" aria-label="Dismiss" data-i18n-aria="installDismissAria">&times;</button>
+</div>
+<div class="update-toast hidden" id="updateToast" role="status">
+  <span data-i18n="updateReady">A new version is ready ✨</span>
+  <button class="btn btn-terra" id="updateBtn" type="button" data-i18n="updateBtn">Update</button>
 </div>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="motiTitle" aria-hidden="true">
