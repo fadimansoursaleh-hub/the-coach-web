@@ -13,7 +13,7 @@ window.COACH_CONFIG = {
   whatsappNumber: "",
 
   // Snapchat username (without @) shown across the site and used by MOTI.
-  snapchatUsername: "pricilladegrant",
+  snapchatUsername: "000000",
 
   // Welcome-offer countdown length, in hours, from a visitor's first visit.
   offerHours: 8,
