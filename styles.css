@@ -1078,3 +1078,6 @@ body.moti-open .moti-teaser{opacity:0;pointer-events:none;
   .moti-teaser{max-width:min(232px,calc(100vw - 24px))}
   .hero-meta div{min-width:78px}
 }
+
+/* Contact: Snapchat only until other links are ready */
+.detail-row{grid-template-columns:minmax(0,420px)}
