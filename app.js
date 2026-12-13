@@ -229,6 +229,7 @@ var I18N = {
   "gChipsAria": "Choose an answer",
   "gGuidedTitle": "Let’s find your starting point",
   "teaserText": "Hi! I’m MOTI 👋 Want help getting started?",
+  "cardsDot": "Training card",
   "teaserCloseAria": "Dismiss MOTI message",
   "motiAlt": "MOTI, your friendly coaching assistant",
   "gSummaryIntroName": "That’s everything, {name} 🎉 I’ve drafted your first message to Dahlia — have a read:",
@@ -476,6 +477,7 @@ var I18N = {
   "gChipsAria": "Elige una respuesta",
   "gGuidedTitle": "Encontremos tu punto de partida",
   "teaserText": "¡Hola! Soy MOTI 👋 ¿Quieres ayuda para empezar?",
+  "cardsDot": "Tarjeta de entrenamiento",
   "teaserCloseAria": "Cerrar el mensaje de MOTI",
   "motiAlt": "MOTI, tu asistente amable de coaching",
   "gSummaryIntroName": "Eso es todo, {name} 🎉 Preparé tu primer mensaje para Dahlia: échale un vistazo:",
@@ -723,6 +725,7 @@ var I18N = {
   "gChipsAria": "Choisis une réponse",
   "gGuidedTitle": "Trouvons ton point de départ",
   "teaserText": "Salut ! Je suis MOTI 👋 Besoin d’aide pour commencer ?",
+  "cardsDot": "Carte d’entraînement",
   "teaserCloseAria": "Fermer le message de MOTI",
   "motiAlt": "MOTI, ton assistante coaching bienveillante",
   "gSummaryIntroName": "C’est tout, {name} 🎉 J’ai préparé ton premier message pour Dahlia : jette un œil :",
@@ -970,6 +973,7 @@ var I18N = {
   "gChipsAria": "Escolha uma resposta",
   "gGuidedTitle": "Vamos encontrar seu ponto de partida",
   "teaserText": "Oi! Eu sou o MOTI 👋 Quer ajuda para começar?",
+  "cardsDot": "Cartão de treino",
   "teaserCloseAria": "Fechar a mensagem do MOTI",
   "motiAlt": "MOTI, sua assistente simpática de coaching",
   "gSummaryIntroName": "É isso, {name} 🎉 Preparei sua primeira mensagem para a Dahlia: dá uma olhada:",
@@ -1646,7 +1650,7 @@ var I18N = {
      stops covering content; tapping the pill expands it again. */
   var offerMiniTimer = null;
   function offerCollapse(){
-    if(window.matchMedia("(max-width:640px)").matches &&
+    if(window.matchMedia("(max-width:640px)").matches && !window.matchMedia("(max-width:768px)").matches &&
        !offerEl.classList.contains("hidden"))
       offerEl.classList.add("offer-mini");
   }
@@ -1792,6 +1796,7 @@ var I18N = {
           teaser.classList.remove("hidden");
           document.body.classList.add("teaser-on");
           markTeaserSeen();
+          setTimeout(hideTeaser, 8000); /* auto-hide: no floating clutter */
         }
       }, 6000);
     }
@@ -1809,6 +1814,83 @@ var I18N = {
   }
 
 
+  /* ---------- premium mobile: lang dropdown, integrated offer, carousel dots ---------- */
+  var mqMobile = window.matchMedia("(max-width:768px)");
+  /* FAB must be visible from load: clear any stuck dialog state */
+  if(!overlay.classList.contains("open")) document.body.classList.remove("moti-open");
+  var fabEl = document.getElementById("motiFab");
+  if(fabEl){ fabEl.classList.remove("hidden"); fabEl.removeAttribute("hidden"); }
+  /* compact EN▾ language selector on mobile */
+  var langSwitch = document.querySelector(".lang-switch");
+  if(langSwitch){
+    langSwitch.addEventListener("click", function(e){
+      if(!mqMobile.matches) return;
+      var btn = e.target.closest("button"); if(!btn) return;
+      if(!langSwitch.classList.contains("open")){
+        e.preventDefault(); e.stopPropagation();
+        langSwitch.classList.add("open");
+        var slot = 0;
+        langSwitch.querySelectorAll("button").forEach(function(b){
+          if(!b.classList.contains("on")){
+            b.style.top = "calc(100% + " + (8 + slot * 46) + "px)"; slot++;
+          } else b.style.top = "";
+        });
+      } else {
+        setTimeout(function(){ langSwitch.classList.remove("open"); }, 0);
+      }
+    }, true);
+    document.addEventListener("click", function(e){
+      if(!langSwitch.contains(e.target)) langSwitch.classList.remove("open");
+    });
+  }
+  /* offer becomes a slim banner inside the hero sheet on mobile */
+  var heroCta = document.querySelector(".hero-cta");
+  function placeOffer(){
+    if(!offerEl || !heroCta) return;
+    if(mqMobile.matches){
+      offerEl.classList.remove("offer-mini");
+      heroCta.after(offerEl);
+    } else if(teaser && offerEl.parentNode !== document.body){
+      document.body.insertBefore(offerEl, teaser);
+    }
+  }
+  placeOffer();
+  if(mqMobile.addEventListener) mqMobile.addEventListener("change", placeOffer);
+  window.addEventListener("resize", placeOffer);
+  /* training carousel dots (mobile) */
+  var cardsEl = document.querySelector(".cards"), cardDots = [];
+  function refreshCardDots(){
+    cardDots.forEach(function(d, i){ d.setAttribute("aria-label", t("cardsDot") + " " + (i + 1)); });
+  }
+  if(cardsEl){
+    var dotsWrap = document.createElement("div");
+    dotsWrap.className = "cards-dots";
+    Array.prototype.forEach.call(cardsEl.children, function(card, i){
+      var d = document.createElement("button");
+      d.type = "button"; d.innerHTML = "<i></i>";
+      if(i === 0) d.classList.add("on");
+      d.addEventListener("click", function(){
+        cardsEl.scrollTo({left: card.offsetLeft - 20, behavior: reduced ? "auto" : "smooth"});
+      });
+      dotsWrap.appendChild(d); cardDots.push(d);
+    });
+    cardsEl.after(dotsWrap);
+    refreshCardDots();
+    var dotsTick = false;
+    cardsEl.addEventListener("scroll", function(){
+      if(dotsTick) return; dotsTick = true;
+      requestAnimationFrame(function(){
+        dotsTick = false;
+        var center = cardsEl.scrollLeft + cardsEl.clientWidth / 2, best = 0, dist = 1e9;
+        Array.prototype.forEach.call(cardsEl.children, function(card, i){
+          var c = card.offsetLeft + card.clientWidth / 2, dd = Math.abs(c - center);
+          if(dd < dist){ dist = dd; best = i; }
+        });
+        cardDots.forEach(function(d, i){ d.classList.toggle("on", i === best); });
+      });
+    }, {passive:true});
+  }
+
   /* ---------- language switcher ---------- */
   rerenderDynamic = function(){
     applyContactConfig();
@@ -1823,6 +1905,7 @@ var I18N = {
     document.getElementById("snapBtn").textContent = t("snapBtn");
     speech.innerHTML = gDone ? t("speechStep3") : t("speechDefault");
     renderGuidedInstant();
+    refreshCardDots();
   };
   document.querySelectorAll(".lang-switch button").forEach(function(b){
     b.addEventListener("click", function(){ applyLang(b.dataset.lang); });
